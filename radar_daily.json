@@ -1,22 +1,27 @@
 {
- "updated": "30-nov",
+ "updated": "1-dic",
  "source": "IBKR opciones + social + analistas",
- "note": "Lunes 30-nov (sesion de rebote de fin de mes, volumen de opciones por debajo del promedio): NINGUN subyacente alcanzo 2x su volumen promedio de calls/puts ni IV anual / HV anual > 1.3, por lo que no hay senales de opciones hoy (los mayores de call volume quedaron por debajo del umbral: GOOGL ~1.94x, FSLR ~1.99x, WYFI ~1.90x, APP ~1.80x). Sin spikes sociales/meme confirmados en 48h. Senales del dia: cambios de analista (COIN y NVDA).",
+ "note": "Martes 1-dic (rebote del 'AI trade'): dos senales de opciones por volumen inusual de calls, ambas con catalizador confirmado. MRVL con calls ~2.7x su promedio de cara a sus resultados del 3T (reportados tras el cierre) y BE (Bloom Energy) con calls ~2.4x su promedio en el dia de su salto de ~+18% por el contrato de energia para el data center de ~$24,000M en Texas. Ningun subyacente supero el umbral IV anual / HV anual > 1.3 (los mayores por volumen de calls que quedaron por debajo del umbral de 2x: SNDK ~1.74x, UBER ~1.25x). Sin spikes sociales/meme confirmados de forma independiente en 48h. Senal de analista: Morgan Stanley recorto el PT de MRVL a $196 (30-nov).",
  "tickers": {
-  "COIN": [
+  "MRVL": [
+   {
+    "type": "Opciones",
+    "t": "Volumen de calls ~2.7x su promedio (221,563 vs ~81,759) — fuerte apetito alcista de cara a los resultados del 3T reportados tras el cierre",
+    "d": "1-dic"
+   },
    {
     "type": "Analista",
-    "t": "Jefferies sube a 'Buy' con precio objetivo $151 (upgrade)",
+    "t": "Morgan Stanley recorta el PT a $196 (desde $300) por dudas de capacidad de IA",
     "d": "30-nov",
-    "u": "https://www.gurufocus.com/news/9229971/coin-upgraded-to-buy-by-jefferies-price-target-set-at-151"
+    "u": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-marvell-technology-surges-6-ahead-of-earnings-on-ai-infrastructure-demand/"
    }
   ],
-  "NVDA": [
+  "BE": [
    {
-    "type": "Analista",
-    "t": "Morgan Stanley nombra a Broadcom (AVGO) su nuevo top pick en semiconductores, desplazando a NVIDIA",
-    "d": "30-nov",
-    "u": "https://www.tokenpost.com/news/investing/65182"
+    "type": "Opciones",
+    "t": "Volumen de calls ~2.4x su promedio (190,154 vs ~78,133) — apetito alcista en el dia de su salto de ~+18% por el contrato de energia para el data center de ~$24,000M en Texas",
+    "d": "1-dic",
+    "u": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
    }
   ]
  }

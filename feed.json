@@ -1,11 +1,17 @@
 {
- "updated": "30-nov",
- "note": "Lunes 30-nov: el 'AI trade' rebota y cierra noviembre en verde, pero el S&P 500 y el Nasdaq firman su PEOR noviembre desde 2008. S&P 500 +0.65% a 7,344.73; Nasdaq Composite +1.45% a 24,479.21; Dow +0.10% a 50,823.73. Lideran industriales y el complejo de semis/memoria; CAE el software por temor a disrupcion por IA tras comentarios de Dario Amodei (Anthropic) sobre reemplazar herramientas externas por desarrollos internos. VIX -8.8% a 21.72; Treasury 10a ~4.92%; Bitcoin ~$58,500 (-1.5%, encaminado a su peor mes desde jun-2022). Atencion a la Fed (8-9 dic, se descuenta +25pb) y al reporte de empleo de noviembre (4-dic, ~80k esperado). Las entradas sin novedad confirmada hoy se conservan del research previo. El radar SEC (EDGAR) se conservo del proceso automatico del repo (host SEC bloqueado por red en esta sesion).",
+ "updated": "1-dic",
+ "note": "Martes 1-dic: Wall Street rebota tras el peor noviembre desde 2008 y el 'AI trade' lidera la recuperacion. S&P 500 +0.81% a 7,404.20; Nasdaq Composite +1.31% a 24,800; Dow +0.22% a 50,935. Al frente, semiconductores e infraestructura de IA (NVDA +2.7% ~$156.67 con la alianza Cerebras-NVIDIA, AMD +8.4% a $463.70 por el acuerdo con Waymo, AVGO +5.4%), mientras el software sigue rezagado (MSFT -2.4%). Bloom Energy (BE) se dispara ~+18% por un contrato de sistemas de energia para un proyecto de data center de ~$24,000M en Texas (ligado a SpaceX). Datos macro firmes (ISM manufacturero 55.4; vacantes JOLTS de oct ~7.74M, maximo desde may-2024) refuerzan a una Fed restrictiva de cara al 9-dic (se descuenta +25pb). Bitcoin ~$60,225 (+2.3%); Treasury 10a ~4.93%; oro -0.82% a $3,635.60. Atencion al reporte de empleo del viernes 4-dic. Las entradas sin novedad confirmada hoy se conservan del research previo. El radar SEC (EDGAR) se conservo del proceso automatico del repo del 1-dic (host SEC bloqueado por red en esta sesion).",
  "tickers": {
   "NVDA": {
    "trend": "Vaiven extremo: tras el salto del lunes por el regreso de Jensen Huang (+31.5%), devuelve terreno con la resaca del 'AI trade'; el 25-nov cae con el PCE caliente pero recorta en la remontada de la tarde.",
    "peak": "23-nov: ~+31.5% (~$165) por la reincorporacion de Jensen Huang como CEO",
    "news": [
+    {
+     "t": "Sube ~+2.7% (a ~$156.67) con el rebote del 'AI trade'; impulsada ademas por una alianza estrategica Cerebras-NVIDIA para acelerar el rendimiento de IA (Cerebras +24.9%). De fondo, la gira de Jensen Huang en Washington.",
+     "s": "The Motley Fool",
+     "d": "1-dic",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-midday-dec-1-markets-edge-higher-as-stocks-attempt-recovery-from-worst-november-since-2008/"
+    },
     {
      "t": "Cierra casi plana (~$152.5) tras cotizar a la baja temprano, de cara a la gira de Jensen Huang en Washington: briefing a puerta cerrada en la Camara el martes y comparecencia publica ante el Comite Bancario del Senado el jueves. NVIDIA amplio sus programas de cumplimiento de controles de exportacion. Cierra noviembre ~-25% (peor mes desde abr-2022).",
      "s": "Vista Partners / Techi",
@@ -23,12 +29,6 @@
      "s": "The Company Chronicle",
      "d": "25-nov",
      "u": "https://thecompanychronicle.com/story/stocks-close-dow-erases-1100-point-loss-nasdaq-sp500-slip-november-25-2026"
-    },
-    {
-     "t": "Cae ~8% (a ~$152, devolviendo ~$240,000M de valor) mientras el rebote historico del lunes pierde impulso y vuelve la presion sobre los semiconductores. En paralelo, Melius Research la SUBE a 'Buy' (upgrade).",
-     "s": "The Motley Fool / Defense World",
-     "d": "24-nov",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/11/24/stock-market-midday-nov-24-nvidia-drops-9-as-wall-street-s-historic-ai-rally-loses-momentum/"
     }
    ]
   },
@@ -97,6 +97,12 @@
    "peak": "20-nov: -13.26% (segundo dia, ~-20% en dos dias) por el reporte corto de Hunterbrook",
    "news": [
     {
+     "t": "Salta +8.40% (a $463.70), liderando el rebote de chips, tras anunciar una alianza plurianual con Waymo (Alphabet) para usar sus procesadores embebidos en las computadoras de a bordo de sus robotaxis.",
+     "s": "The Motley Fool",
+     "d": "1-dic",
+     "u": "https://fool.com/investing/2026/12/01/why-amd-stock-is-up-today"
+    },
+    {
      "t": "Rebota con el complejo de semiconductores en el rebote del 'AI trade' del 30-nov (Nasdaq +1.45%).",
      "s": "Vista Partners / The Motley Fool",
      "d": "30-nov",
@@ -113,19 +119,19 @@
      "s": "Yahoo Finance",
      "d": "23-nov",
      "u": "https://finance.yahoo.com/markets/stocks/articles/u-chip-neocloud-stocks-rally-102133642.html"
-    },
-    {
-     "t": "Extiende el desplome -13.26% en el segundo dia del selloff de chips (SOX -10.73%): se suma la preocupacion por la seguridad de su firmware y supuestos vinculos con firmas chinas vetadas, sobre el reporte corto de Hunterbrook del 19-nov. Perdida acumulada de dos dias ~-20%.",
-     "s": "TradingKey / 24-7 Wall St.",
-     "d": "20-nov",
-     "u": "https://www.tradingkey.com/analysis/stocks/us-stocks/262316111-nasdaq-falls-ai-stock-selloff-nvidia-sec-probe-tradingkey"
     }
    ]
   },
   "MRVL": {
-   "trend": "Reporta 3T FY2026 el MARTES 2-dic (AMC); run-up ~+7% el 30-nov. Acuerdo para ADQUIRIR Lumentum (~$115B en acciones, cierre esperado 1S2028); 'custom silicon' y optica para IA",
-   "peak": "2-dic: resultados del 3T FY2026 (catalizador proximo)",
+   "trend": "Reporto el 3T FY2026 tras el cierre del 1-dic (ingresos $3,155M, BPA $1.11 en linea) con reaccion negativa en el after-hours (~-2.6%) por la dilucion de la compra de Lumentum (~$115B en acciones). Morgan Stanley recorto el PT a $196 (30-nov).",
+   "peak": "1-dic: +6.03% a $153.67 (run-up a resultados); 2-dic: reaccion a los numeros del 3T",
    "news": [
+    {
+     "t": "Sube +6.03% (a $153.67, volumen ~71% sobre su promedio) de cara a sus resultados; reporta el 3T FY2026 tras el cierre: ingresos $3,155M y BPA ajustado $1.11 (en linea). Cae ~2.6% en el after-hours por temor a dilucion por la compra de Lumentum. El 30-nov Morgan Stanley recorto su PT a $196 (desde $300) por dudas de capacidad de IA.",
+     "s": "The Motley Fool",
+     "d": "1-dic",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-marvell-technology-surges-6-ahead-of-earnings-on-ai-infrastructure-demand/"
+    },
     {
      "t": "Sube ~+7% de cara a sus resultados: reporta el 3T del ano fiscal 2026 el MARTES 2-dic (AMC). Lider en conectividad optica/silicio a medida para IA.",
      "s": "Vista Partners / Marvell IR",
@@ -143,12 +149,6 @@
      "s": "The Motley Fool",
      "d": "23-nov",
      "u": "https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-markets-rebound-from-correction-on-ai-relief-rally/"
-    },
-    {
-     "t": "Acompana el desplome del complejo de semiconductores (SOX -10.73%, sus 30 componentes en rojo) en el segundo dia de la venta del 'AI trade'.",
-     "s": "TradingKey / Yahoo Finance",
-     "d": "20-nov",
-     "u": "https://www.tradingkey.com/analysis/stocks/us-stocks/262316111-nasdaq-falls-ai-stock-selloff-nvidia-sec-probe-tradingkey"
     }
    ]
   },
@@ -311,6 +311,12 @@
    "peak": "Resultados 28-oct (AMC): Azure +48%",
    "news": [
     {
+     "t": "Cae ~-2.4%, rezagada del rebote general: el software sigue presionado tras los comentarios de Amodei (Anthropic) sobre reemplazar herramientas externas por desarrollos internos.",
+     "s": "The Motley Fool",
+     "d": "1-dic",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+    },
+    {
      "t": "Cae ~1.1% (~$487.20) en la venta de software: Dario Amodei (Anthropic) dijo que planea reemplazar muchas herramientas de software externas por desarrollos internos, avivando el temor a disrupcion de SaaS por IA.",
      "s": "The Motley Fool / Vista Partners",
      "d": "30-nov",
@@ -327,12 +333,6 @@
      "s": "The Motley Fool",
      "d": "24-nov",
      "u": "https://www.fool.com/coverage/stock-market-today/2026/11/24/stock-market-midday-nov-24-nvidia-drops-9-as-wall-street-s-historic-ai-rally-loses-momentum/"
-    },
-    {
-     "t": "Sube ~+1.6% (a ~$492.50) con big tech en el rebote del 'AI trade'.",
-     "s": "The Motley Fool",
-     "d": "23-nov",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-markets-rebound-from-correction-on-ai-relief-rally/"
     }
    ]
   },
@@ -340,6 +340,12 @@
    "trend": "Salto +7.35% el 30-nov por planes de buscador con IA y liderazgo en gasto de modelos (OpenRouter); Berkshire revelo posicion (~$4.3B) en su 13F; 'Gemini 3', TPU de Google, debate de gasto en IA",
    "peak": "30-nov: +7.35% (uno de los grandes ganadores) por mejoras de buscador con IA",
    "news": [
+    {
+     "t": "Sube ~+1.4/1.7% con big tech en el rebote del 'AI trade'; de fondo, su filial Waymo anuncia una alianza plurianual con AMD para los chips embebidos de sus robotaxis.",
+     "s": "The Motley Fool",
+     "d": "1-dic",
+     "u": "https://fool.com/investing/2026/12/01/why-amd-stock-is-up-today"
+    },
     {
      "t": "Salta +7.35% (GOOG +7.1%), uno de los grandes ganadores del dia, por planes de mejoras en su buscador con IA; Alphabet supero a Anthropic en gasto de modelos en OpenRouter por primera vez en el anio. Morgan Stanley (M. Wilson) sugiere anadir Alphabet.",
      "s": "The Motley Fool / Vista Partners",
@@ -357,12 +363,6 @@
      "s": "The Motley Fool",
      "d": "24-nov",
      "u": "https://www.fool.com/coverage/stock-market-today/2026/11/24/stock-market-midday-nov-24-nvidia-drops-9-as-wall-street-s-historic-ai-rally-loses-momentum/"
-    },
-    {
-     "t": "Sube ~+5.9% (a ~$279) con los hyperscalers en el rebote del 'AI trade' por el regreso de Huang.",
-     "s": "The Motley Fool",
-     "d": "23-nov",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-markets-rebound-from-correction-on-ai-relief-rally/"
     }
    ]
   },
@@ -370,6 +370,12 @@
    "trend": "'OpenAI $38B AWS deal', 'AWS +39%', 'Trainium', capex ~$220B; el 27-nov rebota +4% con el consumo discrecional y datos de Black Friday.",
    "peak": "2-nov: maximo historico por el acuerdo con OpenAI",
    "news": [
+    {
+     "t": "Sube ~+1.4% con big tech en el rebote del 'AI trade' del 1-dic.",
+     "s": "The Motley Fool",
+     "d": "1-dic",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+    },
     {
      "t": "Sube ~+1.8% (~$258.74) con big tech en el rebote del 'AI trade' del 30-nov.",
      "s": "The Motley Fool",
@@ -387,12 +393,6 @@
      "s": "The Company Chronicle / Vista Partners",
      "d": "25-nov",
      "u": "https://thecompanychronicle.com/story/stocks-close-dow-erases-1100-point-loss-nasdaq-sp500-slip-november-25-2026"
-    },
-    {
-     "t": "Retrocede ~1.7% (~$251) con big tech en la resaca del rebote del lunes (Nasdaq ~-2.2%).",
-     "s": "The Motley Fool",
-     "d": "24-nov",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/11/24/stock-market-midday-nov-24-nvidia-drops-9-as-wall-street-s-historic-ai-rally-loses-momentum/"
     }
    ]
   },
@@ -400,6 +400,12 @@
    "trend": "'Meta superintelligence', NVIDIA $3B + AMD $1B en su oferta, capex al alza, debate ROI",
    "peak": "Fichajes de IA y guia de capex",
    "news": [
+    {
+     "t": "Sube ~+2.3/2.6% con big tech, entre los lideres de la sesion en el rebote del 'AI trade'.",
+     "s": "The Motley Fool",
+     "d": "1-dic",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+    },
     {
      "t": "Sube ~+0.7% (~$633.47) con big tech en el rebote del 'AI trade' del 30-nov.",
      "s": "The Motley Fool",
@@ -417,12 +423,6 @@
      "s": "The Motley Fool",
      "d": "24-nov",
      "u": "https://www.fool.com/coverage/stock-market-today/2026/11/24/stock-market-midday-nov-24-nvidia-drops-9-as-wall-street-s-historic-ai-rally-loses-momentum/"
-    },
-    {
-     "t": "Sube ~+6.6% (a ~$598) con big tech en el rebote del 'AI trade'.",
-     "s": "The Motley Fool",
-     "d": "23-nov",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-markets-rebound-from-correction-on-ai-relief-rally/"
     }
    ]
   },
@@ -479,6 +479,12 @@
    "peak": "Pruebas de Starship y noticias de Starlink",
    "news": [
     {
+     "t": "Cae -0.30%: de fondo, un proyecto de data center de ~$24,000M en Texas ligado a SpaceX impulsa a su proveedor de energia Bloom Energy (+18%); sin catalizador propio en la accion.",
+     "s": "The Motley Fool",
+     "d": "1-dic",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+    },
+    {
      "t": "De fondo, avanzan las conversaciones de fusion SpaceX-Tesla (podria anunciarse ya en diciembre, en torno a la junta de accionistas de Tesla del 6-dic); Tesla subio el 30-nov por esos reportes.",
      "s": "StockAnalysis / 24-7 Wall St.",
      "d": "30-nov",
@@ -495,12 +501,6 @@
      "s": "The Motley Fool",
      "d": "24-nov",
      "u": "https://www.fool.com/coverage/stock-market-today/2026/11/24/stock-market-midday-nov-24-nvidia-drops-9-as-wall-street-s-historic-ai-rally-loses-momentum/"
-    },
-    {
-     "t": "Sube ~+4.4% en el rebote general del mercado (Dow +3%) por el regreso de Huang a NVIDIA.",
-     "s": "The Motley Fool",
-     "d": "23-nov",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-markets-rebound-from-correction-on-ai-relief-rally/"
     }
    ]
   },
@@ -849,9 +849,15 @@
    ]
   },
   "BE": {
-   "trend": "'Bloom Energy data center', 'fuel cells', 'on-site power'",
-   "peak": "23-nov: ~+18% liderando la energia para IA (regreso de Huang)",
+   "trend": "Salto de ~+18% el 1-dic por un contrato de sistemas de energia para un proyecto de data center de ~$24,000M en Texas (ligado a SpaceX); fuerte apetito en opciones (calls ~2.4x).",
+   "peak": "1-dic: ~+18% (hasta ~+19.5% intradia) por el contrato de energia para el data center de ~$24,000M en Texas",
    "news": [
+    {
+     "t": "Se dispara ~+18% (hasta ~+19.5% intradia): reportes la vinculan a un contrato de sistemas de energia para un proyecto de data center de ~$24,000M en Texas (ligado a SpaceX), en plena demanda de energia para IA. Volumen de calls ~2.4x su promedio.",
+     "s": "The Motley Fool",
+     "d": "1-dic",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+    },
     {
      "t": "Salta ~+18% liderando la energia para IA en el rebote por el regreso de Huang a NVIDIA.",
      "s": "The Motley Fool",
