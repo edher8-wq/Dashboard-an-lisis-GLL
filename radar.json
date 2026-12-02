@@ -1,5 +1,5 @@
 {
- "updated": "1-dic",
+ "updated": "2-dic",
  "source": "SEC EDGAR",
  "tickers": {
   "GOOGL": [
@@ -40,6 +40,28 @@
     "u": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482544/0001193125-26-482544-index.htm"
    }
   ],
+  "MSFT": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "1-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000240/0000789019-26-000240-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "1-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000239/0000789019-26-000239-index.htm"
+   }
+  ],
+  "MRVL": [
+   {
+    "type": "8-K",
+    "t": "8-K: Resultados (earnings); Estados financieros/anexos",
+    "d": "1-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/0001104659-26-133339-index.htm"
+   }
+  ],
   "SNDK": [
    {
     "type": "Form 4",
@@ -61,6 +83,12 @@
    }
   ],
   "WDC": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "1-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/106040/000126682426000263/0001266824-26-000263-index.htm"
+   },
    {
     "type": "Form 4",
     "t": "Form 4",
@@ -90,15 +118,23 @@
     "t": "Form 4",
     "d": "30-nov",
     "u": "https://www.sec.gov/Archives/edgar/data/106040/000126682426000256/0001266824-26-000256-index.htm"
-   },
+   }
+  ],
+  "IREN": [
    {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "30-nov",
-    "u": "https://www.sec.gov/Archives/edgar/data/106040/000126682426000255/0001266824-26-000255-index.htm"
+    "type": "8-K",
+    "t": "8-K: Votacion de accionistas; Estados financieros/anexos",
+    "d": "1-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126046374/0001140361-26-046374-index.htm"
    }
   ],
   "PYPL": [
+   {
+    "type": "Form 3",
+    "t": "Form 3",
+    "d": "1-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1633917/000119312526483774/0001193125-26-483774-index.htm"
+   },
    {
     "type": "Form 3",
     "t": "Form 3",
@@ -107,6 +143,12 @@
    }
   ],
   "COIN": [
+   {
+    "type": "Form 3",
+    "t": "Form 3",
+    "d": "1-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1679788/000195458426000035/0001954584-26-000035-index.htm"
+   },
    {
     "type": "8-K",
     "t": "8-K: Cambio en directivos/consejo",
@@ -156,6 +198,46 @@
     "t": "8-K: Otros eventos relevantes",
     "d": "30-nov",
     "u": "https://www.sec.gov/Archives/edgar/data/1274494/000127449426000215/0001274494-26-000215-index.htm"
+   }
+  ],
+  "OKLO": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "1-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1849056/000216405926000004/0002164059-26-000004-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "1-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1849056/000214682826000016/0002146828-26-000016-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "1-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1849056/000208071726000017/0002080717-26-000017-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "1-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1849056/000216335426000006/0002163354-26-000006-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "1-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1849056/000214768026000022/0002147680-26-000022-index.htm"
+   }
+  ],
+  "HIMS": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "1-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1773751/000183781726000027/0001837817-26-000027-index.htm"
    }
   ],
   "LUMN": [
