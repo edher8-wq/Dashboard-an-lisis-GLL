@@ -1,11 +1,17 @@
 {
- "updated": "1-dic",
- "note": "Martes 1-dic: Wall Street rebota tras el peor noviembre desde 2008 y el 'AI trade' lidera la recuperacion. S&P 500 +0.81% a 7,404.20; Nasdaq Composite +1.31% a 24,800; Dow +0.22% a 50,935. Al frente, semiconductores e infraestructura de IA (NVDA +2.7% ~$156.67 con la alianza Cerebras-NVIDIA, AMD +8.4% a $463.70 por el acuerdo con Waymo, AVGO +5.4%), mientras el software sigue rezagado (MSFT -2.4%). Bloom Energy (BE) se dispara ~+18% por un contrato de sistemas de energia para un proyecto de data center de ~$24,000M en Texas (ligado a SpaceX). Datos macro firmes (ISM manufacturero 55.4; vacantes JOLTS de oct ~7.74M, maximo desde may-2024) refuerzan a una Fed restrictiva de cara al 9-dic (se descuenta +25pb). Bitcoin ~$60,225 (+2.3%); Treasury 10a ~4.93%; oro -0.82% a $3,635.60. Atencion al reporte de empleo del viernes 4-dic. Las entradas sin novedad confirmada hoy se conservan del research previo. El radar SEC (EDGAR) se conservo del proceso automatico del repo del 1-dic (host SEC bloqueado por red en esta sesion).",
+ "updated": "2-dic",
+ "note": "Miercoles 2-dic: el rally del 'AI trade' toma un respiro y los chips cierran a la baja, presionados por la noticia de que el Departamento de Justicia (DOJ) subpoeno a NVIDIA en las investigaciones de contrabando de chips hacia China (ademas, un cofundador y un empleado de Super Micro fueron acusados en el caso). NVDA ~-3.1%, Intel ~-3% (pese a superar un run-rate de ~$5,000M en chips a medida), AMD a la baja; en memoria/almacenamiento SanDisk ~-5%, Micron ~-2% y Seagate ~-3%; tambien caen Applied Materials ~-5% y Arm ~-3%. Marvell reporta un trimestre record (ingresos ~$3,160M) y sube su guia, pero la accion CAE ~4-7% por la dilucion de la compra de Lumentum y un downgrade de analistas. En contraste, cripto e infraestructura de energia para IA sostienen a Wall Street: el Bitcoin recupera ~$61,000 e impulsa a Coinbase y a Strategy (MSTR, que ademas salta tras su salida del indice MSCI); Bloom Energy extiende su rally del contrato con SpaceX (suma ~$10,000M de valor de mercado). En software, Palantir rebota +7.22% a $180.55 por el inicio de cobertura de analistas. Atencion a la decision de tasas de la Fed del 9-dic y al reporte de empleo del 4-dic. El radar SEC (EDGAR) se conservo del proceso previo del repo (host de la SEC bloqueado por red en esta sesion). Las entradas sin novedad confirmada hoy se conservan del research previo.",
  "tickers": {
   "NVDA": {
-   "trend": "Vaiven extremo: tras el salto del lunes por el regreso de Jensen Huang (+31.5%), devuelve terreno con la resaca del 'AI trade'; el 25-nov cae con el PCE caliente pero recorta en la remontada de la tarde.",
+   "trend": "Nuevo foco regulatorio: el DOJ la subpoeno en las pesquisas de contrabando de chips a China (2-dic), detonando una pausa del 'AI trade'. De fondo, la resaca del salto por el regreso de Jensen Huang (+31.5% el 23-nov) y su gira en Washington.",
    "peak": "23-nov: ~+31.5% (~$165) por la reincorporacion de Jensen Huang como CEO",
    "news": [
+    {
+     "t": "Cae ~3.1% al conocerse que el DOJ la subpoeno en las investigaciones por presunto contrabando de chips de IA hacia China (y acusaciones contra un cofundador y un empleado de Super Micro); lidera el retroceso de los chips en un dia de 'respiro' del 'AI trade' de cara a la Fed del 9-dic.",
+     "s": "24/7 Wall St. / Yahoo Finance",
+     "d": "2-dic",
+     "u": "https://247wallst.com/investing/2026/12/02/nvidia-falls-3-as-doj-subpoenas-it-in-china-chip-smuggling-probes-intel-slips-3-despite-topping-a-5b-custom-chip-run-rate-amd-dips/"
+    },
     {
      "t": "Sube ~+2.7% (a ~$156.67) con el rebote del 'AI trade'; impulsada ademas por una alianza estrategica Cerebras-NVIDIA para acelerar el rendimiento de IA (Cerebras +24.9%). De fondo, la gira de Jensen Huang en Washington.",
      "s": "The Motley Fool",
@@ -37,6 +43,12 @@
    "peak": "Dias de earnings",
    "news": [
     {
+     "t": "Cae con el complejo de semiconductores en la pausa del 'AI trade' detonada por la subpoena del DOJ a NVIDIA (contrabando de chips a China).",
+     "s": "Invezz / 24-7 Wall St.",
+     "d": "2-dic",
+     "u": "https://invezz.com/ng/news/2026/12/02/nasdaq-falls-as-nvidia-leads-ai-stock-selloff-ahead-of-feds-rate-decision/"
+    },
+    {
      "t": "Rebota con el complejo de semiconductores/memoria en el rebote del 'AI trade' del 30-nov.",
      "s": "Vista Partners",
      "d": "30-nov",
@@ -66,6 +78,12 @@
    "trend": "UBS reafirma Buy antes del 3T, demanda EUV para IA/HBM satura capacidad",
    "peak": "Dias de earnings y noticias de China",
    "news": [
+    {
+     "t": "Cae con el complejo de semis/EUV en la venta del 'AI trade' por la subpoena del DOJ a NVIDIA.",
+     "s": "Invezz",
+     "d": "2-dic",
+     "u": "https://invezz.com/ng/news/2026/12/02/nasdaq-falls-as-nvidia-leads-ai-stock-selloff-ahead-of-feds-rate-decision/"
+    },
     {
      "t": "Rebota con el complejo de semis/EUV en el rebote del 'AI trade' del 30-nov.",
      "s": "Vista Partners",
@@ -97,6 +115,12 @@
    "peak": "20-nov: -13.26% (segundo dia, ~-20% en dos dias) por el reporte corto de Hunterbrook",
    "news": [
     {
+     "t": "Retrocede con el complejo de chips en la venta del 'AI trade' por la subpoena del DOJ a NVIDIA (contrabando a China), devolviendo parte del salto del 1-dic por la alianza con Waymo.",
+     "s": "24/7 Wall St.",
+     "d": "2-dic",
+     "u": "https://247wallst.com/investing/2026/12/02/nvidia-falls-3-as-doj-subpoenas-it-in-china-chip-smuggling-probes-intel-slips-3-despite-topping-a-5b-custom-chip-run-rate-amd-dips/"
+    },
+    {
      "t": "Salta +8.40% (a $463.70), liderando el rebote de chips, tras anunciar una alianza plurianual con Waymo (Alphabet) para usar sus procesadores embebidos en las computadoras de a bordo de sus robotaxis.",
      "s": "The Motley Fool",
      "d": "1-dic",
@@ -123,9 +147,15 @@
    ]
   },
   "MRVL": {
-   "trend": "Reporto el 3T FY2026 tras el cierre del 1-dic (ingresos $3,155M, BPA $1.11 en linea) con reaccion negativa en el after-hours (~-2.6%) por la dilucion de la compra de Lumentum (~$115B en acciones). Morgan Stanley recorto el PT a $196 (30-nov).",
-   "peak": "1-dic: +6.03% a $153.67 (run-up a resultados); 2-dic: reaccion a los numeros del 3T",
+   "trend": "Reporto el 3T FY2026 (ingresos record ~$3,160M, guia al alza) pero la accion CAE ~4-7% el 2-dic por la dilucion de la compra de Lumentum y un downgrade de analistas. Morgan Stanley ya habia recortado el PT a $196 (30-nov).",
+   "peak": "2-dic: ~-4/-7% (reaccion a resultados); 1-dic: +6.03% a $153.67 (run-up a resultados)",
    "news": [
+    {
+     "t": "Reaccion a resultados: la accion CAE ~4-7% pese a reportar un trimestre record (ingresos ~$3,160M) y subir su guia; pesan la dilucion de la compra de Lumentum (~$115B en acciones) y un downgrade de analistas (gap a la baja). El volumen de calls corrio ~2.1x su promedio.",
+     "s": "Yahoo Finance / 24-7 Wall St. / The Motley Fool",
+     "d": "2-dic",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/marvell-shares-fall-7-lumentum-114716596.html"
+    },
     {
      "t": "Sube +6.03% (a $153.67, volumen ~71% sobre su promedio) de cara a sus resultados; reporta el 3T FY2026 tras el cierre: ingresos $3,155M y BPA ajustado $1.11 (en linea). Cae ~2.6% en el after-hours por temor a dilucion por la compra de Lumentum. El 30-nov Morgan Stanley recorto su PT a $196 (desde $300) por dudas de capacidad de IA.",
      "s": "The Motley Fool",
@@ -157,6 +187,12 @@
    "peak": "Resultados 29-oct (AMC): -18%",
    "news": [
     {
+     "t": "Cae ~3% pese a informar que supero un run-rate de ~$5,000M en su negocio de chips a medida (custom); arrastrada por la venta del complejo tras la subpoena del DOJ a NVIDIA.",
+     "s": "24/7 Wall St.",
+     "d": "2-dic",
+     "u": "https://247wallst.com/investing/2026/12/02/nvidia-falls-3-as-doj-subpoenas-it-in-china-chip-smuggling-probes-intel-slips-3-despite-topping-a-5b-custom-chip-run-rate-amd-dips/"
+    },
+    {
      "t": "Rebota con el complejo de chips en el rebote del 'AI trade' del 30-nov (Nasdaq +1.45%).",
      "s": "The Motley Fool",
      "d": "30-nov",
@@ -187,6 +223,12 @@
    "peak": "Preliminar del 8-oct (titular global)",
    "news": [
     {
+     "t": "Lectura cruzada negativa: el complejo de memoria (Micron, SanDisk, Seagate) cae el 2-dic por la subpoena del DOJ a NVIDIA en las pesquisas de contrabando de chips a China.",
+     "s": "24/7 Wall St.",
+     "d": "2-dic",
+     "u": "https://247wallst.com/investing/2026/12/02/sandisk-falls-5-micron-dips-2-as-dojs-nvidia-subpoena-in-china-smuggling-probes-hits-ai-chip-stocks-seagate-slides-3/"
+    },
+    {
      "t": "Lectura cruzada positiva: SK Hynix sube ~+9% con el rebote de la memoria/chips tras el regreso de Huang a NVIDIA.",
      "s": "Yahoo Finance",
      "d": "23-nov",
@@ -210,6 +252,12 @@
    "trend": "BNP Paribas (Exane) la bajo a 'Neutral' (24-nov); el 27-nov rebota +7.6% con el complejo de memoria liderando; sigue el debate 'superciclo'/'HBM sold out' con alta volatilidad.",
    "peak": "24-nov: ~-11/-12% por el downgrade de BNP Paribas; 23-nov: +19% (rebote)",
    "news": [
+    {
+     "t": "Cae ~2% con el complejo de memoria en la venta de chips por la subpoena del DOJ a NVIDIA; aun asi acumula ~+16% en la semana y el debate 'buy the dip' sigue vivo (BNP Paribas la tiene en 'Neutral').",
+     "s": "24/7 Wall St.",
+     "d": "2-dic",
+     "u": "https://247wallst.com/investing/2026/12/02/sandisk-falls-5-micron-dips-2-as-dojs-nvidia-subpoena-in-china-smuggling-probes-hits-ai-chip-stocks-seagate-slides-3/"
+    },
     {
      "t": "Sube con el complejo de memoria (junto a SK Hynix, Sandisk y Western Digital) en el rebote del 'AI trade'; los analistas reevaluan las valuaciones de los chips de memoria.",
      "s": "Vista Partners / The Motley Fool",
@@ -241,6 +289,12 @@
    "peak": "Reportes de pricing de memoria",
    "news": [
     {
+     "t": "Cae ~5% (la mas castigada de memoria/almacenamiento) con la venta de chips por la subpoena del DOJ a NVIDIA; de fondo, su briefing de NAND 2027 con UBS del 2-dic.",
+     "s": "24/7 Wall St.",
+     "d": "2-dic",
+     "u": "https://247wallst.com/investing/2026/12/02/sandisk-falls-5-micron-dips-2-as-dojs-nvidia-subpoena-in-china-smuggling-probes-hits-ai-chip-stocks-seagate-slides-3/"
+    },
+    {
      "t": "Rebota con el complejo de memoria/almacenamiento (MU, STX, WDC) en el rebote del 'AI trade' del 30-nov.",
      "s": "Vista Partners",
      "d": "30-nov",
@@ -270,6 +324,12 @@
    "trend": "'HDD comeback', 'nearline demand', 'HAMR', cruce con Seagate",
    "peak": "Upgrades de analistas y datos de pricing",
    "news": [
+    {
+     "t": "Retrocede con el grupo de memoria/almacenamiento (Seagate ~-3%) en la venta de chips por la subpoena del DOJ a NVIDIA.",
+     "s": "24/7 Wall St.",
+     "d": "2-dic",
+     "u": "https://247wallst.com/investing/2026/12/02/sandisk-falls-5-micron-dips-2-as-dojs-nvidia-subpoena-in-china-smuggling-probes-hits-ai-chip-stocks-seagate-slides-3/"
+    },
     {
      "t": "Rebota con el grupo de memoria (MU, STX, AVGO) en el rebote del 'AI trade' del 30-nov.",
      "s": "Vista Partners",
@@ -519,6 +579,12 @@
    "peak": "Resultados 3T (2-nov AMC): beat & raise con reaccion negativa",
    "news": [
     {
+     "t": "Rebota +7.22% (cierre ~$180.55) tras el inicio de cobertura de analistas, desmarcandose de la venta de software de los dias previos (Wall Street habia 'tirado' a los ganadores de IA del software).",
+     "s": "JournalArta / Trefis",
+     "d": "2-dic",
+     "u": "https://journalarta.com/en/2026/12/02/palantir-closes-at-180-55-resistance-after-analyst-coverage-begins/"
+    },
+    {
      "t": "Cae en la venta de software/SaaS por el temor a disrupcion por IA (comentarios de Amodei/Anthropic); de fondo, el debate de valuacion.",
      "s": "Investing.com / Vista Partners",
      "d": "30-nov",
@@ -625,6 +691,12 @@
    "peak": "30-nov: upgrade de Jefferies a 'Buy' (PT $151)",
    "news": [
     {
+     "t": "Sube con el Bitcoin de regreso a ~$61,000, en un dia en que cripto e infraestructura de energia para IA sostienen a Wall Street pese a la caida de los chips.",
+     "s": "GuruFocus",
+     "d": "2-dic",
+     "u": "https://www.gurufocus.com/news/9232007/strategy-and-coinbase-rally-as-bitcoin-reclaims-61000"
+    },
+    {
      "t": "Jefferies la SUBE a 'Buy' con precio objetivo $151 (upgrade); de fondo, el Bitcoin de regreso a ~$58,500 (-1.5%, encaminado a su peor mes desde jun-2022) limita el animo.",
      "s": "GuruFocus / CryptoBriefing",
      "d": "30-nov",
@@ -652,8 +724,14 @@
   },
   "MSTR": {
    "trend": "'Saylor', 'MSTR Bitcoin', 'mNAV premium', debate sostenibilidad del apalancamiento",
-   "peak": "23-nov: ~+9% con el BTC de regreso sobre $61,000 (aun -45% en el mes)",
+   "peak": "2-dic: rebota con el BTC ~$61,000 y su salida del MSCI; 23-nov: ~+9% (aun -45% en el mes)",
    "news": [
+    {
+     "t": "Rebota con el Bitcoin de regreso a ~$61,000; ademas salta tras su salida del indice MSCI (menos presion de flujos pasivos de lo temido).",
+     "s": "Bitcoin Magazine / GuruFocus",
+     "d": "2-dic",
+     "u": "https://bitcoinmagazine.com/markets/bitcoin-price-61000-strategy-msci"
+    },
     {
      "t": "Presionada por el Bitcoin de regreso a ~$58,500 (-1.5%), encaminado a su peor mes desde junio de 2022; su apuesta apalancada al BTC sigue bajo presion.",
      "s": "The Motley Fool / Vista Partners",
@@ -849,9 +927,15 @@
    ]
   },
   "BE": {
-   "trend": "Salto de ~+18% el 1-dic por un contrato de sistemas de energia para un proyecto de data center de ~$24,000M en Texas (ligado a SpaceX); fuerte apetito en opciones (calls ~2.4x).",
-   "peak": "1-dic: ~+18% (hasta ~+19.5% intradia) por el contrato de energia para el data center de ~$24,000M en Texas",
+   "trend": "Rally sostenido (~+45% en la semana) por el contrato de sistemas de energia para el data center de ~$24,000M en Texas ligado a SpaceX; reportes elevan un caso alcista 2027 por un catalizador de ~4.3GW. Fuerte apetito en opciones.",
+   "peak": "1-dic: ~+18% por el contrato con SpaceX; 2-dic: extiende (+$10,000M de valor)",
    "news": [
+    {
+     "t": "Extiende su rally del contrato con SpaceX (energia para data centers de IA), sumando ~$10,000M de valor de mercado; acumula ~+45% en la semana. Reportes elevan un caso alcista 2027 por un catalizador de ~4.3GW con SpaceX.",
+     "s": "The Middle East Observer / 24-7 Wall St.",
+     "d": "2-dic",
+     "u": "https://meobserver.news/business-economix/market-updates-finance/2026/12/02/bloom-energy-adds-10bn-in-market-value-as-ai-and-crypto-stocks-lift-wall-street/"
+    },
     {
      "t": "Se dispara ~+18% (hasta ~+19.5% intradia): reportes la vinculan a un contrato de sistemas de energia para un proyecto de data center de ~$24,000M en Texas (ligado a SpaceX), en plena demanda de energia para IA. Volumen de calls ~2.4x su promedio.",
      "s": "The Motley Fool",

@@ -1,27 +1,41 @@
 {
- "updated": "1-dic",
+ "updated": "2-dic",
  "source": "IBKR opciones + social + analistas",
- "note": "Martes 1-dic (rebote del 'AI trade'): dos senales de opciones por volumen inusual de calls, ambas con catalizador confirmado. MRVL con calls ~2.7x su promedio de cara a sus resultados del 3T (reportados tras el cierre) y BE (Bloom Energy) con calls ~2.4x su promedio en el dia de su salto de ~+18% por el contrato de energia para el data center de ~$24,000M en Texas. Ningun subyacente supero el umbral IV anual / HV anual > 1.3 (los mayores por volumen de calls que quedaron por debajo del umbral de 2x: SNDK ~1.74x, UBER ~1.25x). Sin spikes sociales/meme confirmados de forma independiente en 48h. Senal de analista: Morgan Stanley recorto el PT de MRVL a $196 (30-nov).",
+ "note": "Miercoles 2-dic (pausa del 'AI trade' por la subpoena del DOJ a NVIDIA): tres senales de opciones por volumen inusual. HD (Home Depot) con volumen de calls ~3.05x su promedio (56,088 vs ~18,367) sin catalizador de noticias claro — posible apuesta/posicionamiento alcista. MRVL con calls ~2.1x su promedio en el dia de reaccion a sus resultados (record de ingresos pero la accion cae ~4-7% por la dilucion de Lumentum). WYFI (WhiteFiber) con calls ~2.8x y puts ~5.1x su promedio, aunque en un nombre de baja liquidez (volumenes pequenos). Ningun subyacente supero el umbral IV anual / HV anual > 1.3 (los mas tensos: SLS con IV ~98% pero HV ~371%, y WYFI ~0.78x). Senal de analista: inicio de cobertura en PLTR (rebote +7.22% a $180.55) y un downgrade a MRVL (gap a la baja, ademas del recorte de PT de Morgan Stanley a $196 del 30-nov). Sin spikes sociales/meme confirmados de forma independiente en 48h.",
  "tickers": {
+  "HD": [
+   {
+    "type": "Opciones",
+    "t": "Volumen de calls ~3.05x su promedio (56,088 vs ~18,367), con puts planas (3,846) — actividad inusual/apetito alcista sin catalizador de noticias claro en la sesion",
+    "d": "2-dic"
+   }
+  ],
   "MRVL": [
    {
     "type": "Opciones",
-    "t": "Volumen de calls ~2.7x su promedio (221,563 vs ~81,759) — fuerte apetito alcista de cara a los resultados del 3T reportados tras el cierre",
-    "d": "1-dic"
+    "t": "Volumen de calls ~2.1x su promedio (173,663 vs ~84,086) en el dia de reaccion a resultados (trimestre record, pero la accion cae por la dilucion de Lumentum)",
+    "d": "2-dic"
    },
    {
     "type": "Analista",
-    "t": "Morgan Stanley recorta el PT a $196 (desde $300) por dudas de capacidad de IA",
-    "d": "30-nov",
-    "u": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-marvell-technology-surges-6-ahead-of-earnings-on-ai-infrastructure-demand/"
+    "t": "Gap a la baja tras un downgrade de analistas; se suma al recorte de PT de Morgan Stanley a $196 (30-nov) por dudas de capacidad de IA",
+    "d": "2-dic",
+    "u": "https://baseballnewssource.com/2026/12/02/marvell-technology-nasdaqmrvl-shares-gap-down-following-analyst-downgrade/11370987.html"
    }
   ],
-  "BE": [
+  "WYFI": [
    {
     "type": "Opciones",
-    "t": "Volumen de calls ~2.4x su promedio (190,154 vs ~78,133) — apetito alcista en el dia de su salto de ~+18% por el contrato de energia para el data center de ~$24,000M en Texas",
-    "d": "1-dic",
-    "u": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+    "t": "Volumen de calls ~2.8x (2,273 vs ~817) y de puts ~5.1x su promedio (1,941 vs ~383) — actividad inusual, aunque en un nombre de baja liquidez (volumenes pequenos)",
+    "d": "2-dic"
+   }
+  ],
+  "PLTR": [
+   {
+    "type": "Analista",
+    "t": "Inicio de cobertura de analistas; la accion rebota +7.22% a ~$180.55, desmarcandose de la venta de software",
+    "d": "2-dic",
+    "u": "https://journalarta.com/en/2026/12/02/palantir-closes-at-180-55-resistance-after-analyst-coverage-begins/"
    }
   ]
  }
