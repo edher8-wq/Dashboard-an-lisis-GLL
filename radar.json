@@ -288,6 +288,12 @@
    {
     "type": "Form 4",
     "t": "Form 4",
+    "d": "3-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1849056/000185562326000024/0001855623-26-000024-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
     "d": "2-dic",
     "u": "https://www.sec.gov/Archives/edgar/data/1849056/000202178626000025/0002021786-26-000025-index.htm"
    },
@@ -314,12 +320,6 @@
     "t": "Form 4",
     "d": "1-dic",
     "u": "https://www.sec.gov/Archives/edgar/data/1849056/000208071726000017/0002080717-26-000017-index.htm"
-   },
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "1-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1849056/000216335426000006/0002163354-26-000006-index.htm"
    }
   ],
   "HIMS": [
