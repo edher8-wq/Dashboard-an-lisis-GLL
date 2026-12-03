@@ -1,11 +1,17 @@
 {
- "updated": "2-dic",
- "note": "Miercoles 2-dic: el rally del 'AI trade' toma un respiro y los chips cierran a la baja, presionados por la noticia de que el Departamento de Justicia (DOJ) subpoeno a NVIDIA en las investigaciones de contrabando de chips hacia China (ademas, un cofundador y un empleado de Super Micro fueron acusados en el caso). NVDA ~-3.1%, Intel ~-3% (pese a superar un run-rate de ~$5,000M en chips a medida), AMD a la baja; en memoria/almacenamiento SanDisk ~-5%, Micron ~-2% y Seagate ~-3%; tambien caen Applied Materials ~-5% y Arm ~-3%. Marvell reporta un trimestre record (ingresos ~$3,160M) y sube su guia, pero la accion CAE ~4-7% por la dilucion de la compra de Lumentum y un downgrade de analistas. En contraste, cripto e infraestructura de energia para IA sostienen a Wall Street: el Bitcoin recupera ~$61,000 e impulsa a Coinbase y a Strategy (MSTR, que ademas salta tras su salida del indice MSCI); Bloom Energy extiende su rally del contrato con SpaceX (suma ~$10,000M de valor de mercado). En software, Palantir rebota +7.22% a $180.55 por el inicio de cobertura de analistas. Atencion a la decision de tasas de la Fed del 9-dic y al reporte de empleo del 4-dic. El radar SEC (EDGAR) se conservo del proceso previo del repo (host de la SEC bloqueado por red en esta sesion). Las entradas sin novedad confirmada hoy se conservan del research previo.",
+ "updated": "3-dic",
+ "note": "Jueves 3-dic: el 'AI trade' da un giro. Se desploma el software/SaaS por el temor a disrupcion por IA (Salesforce ~-9% por guia floja, C3.ai ~-34% tras retirar sus objetivos 2027) mientras la CIBERSEGURIDAD se dispara (Palo Alto ~+14%, Cisco ~+7.5%) por advertencias federales sobre nuevas vulnerabilidades de cifrado. El CEO de NVIDIA, Jensen Huang, comparecio ante el Congreso por las exportaciones de chips de IA a China y nego que la empresa violara las leyes de exportacion; ademas, reportes la situan bajo investigacion de la SEC por presuntos temas contables (NVDA ~-1%). El BITCOIN se hunde a ~$54,300 (-8.5%), borrando el rebote a $61,000 del 2-dic, y presiona a Coinbase y Strategy (MSTR). Las big tech cierran mixtas-a-la-baja (META -2.9%, MSFT -2.0%, AMZN -1.4%, GOOGL -0.3%). Indices: Nasdaq +0.34% (24,773), S&P 500 +0.07% (7,406), Dow -0.20% (rompe su racha ganadora mas larga desde may-2025); el oro sube ~+2.4% a ~$3,766 y el Tesoro a 10 anos ~5.07%. El mercado descuenta un alza de 25 pb de la Fed el 9-dic; atencion tambien al reporte de empleo del 4-dic. El radar SEC (EDGAR) se conservo del proceso previo del repo (host de la SEC bloqueado por red en esta sesion). Las entradas sin novedad confirmada hoy se conservan del research previo.",
  "tickers": {
   "NVDA": {
-   "trend": "Nuevo foco regulatorio: el DOJ la subpoeno en las pesquisas de contrabando de chips a China (2-dic), detonando una pausa del 'AI trade'. De fondo, la resaca del salto por el regreso de Jensen Huang (+31.5% el 23-nov) y su gira en Washington.",
+   "trend": "Doble foco regulatorio: su CEO Jensen Huang comparece ante el Congreso (3-dic) por el contrabando/exportacion de chips a China y reportes de una investigacion de la SEC por temas contables. De fondo, la resaca del salto por su regreso (+31.5% el 23-nov) y la subpoena del DOJ (2-dic).",
    "peak": "23-nov: ~+31.5% (~$165) por la reincorporacion de Jensen Huang como CEO",
    "news": [
+    {
+     "t": "Cae ~0.8-1.1%: su CEO Jensen Huang comparecio ante el Congreso (paneles de la Camara y audiencia del Senado) por las exportaciones de chips de IA a China y nego que NVIDIA violara las leyes de exportacion; ademas, reportes la situan bajo investigacion de la SEC por presuntos temas contables.",
+     "s": "The Motley Fool / The Wrap",
+     "d": "3-dic",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+    },
     {
      "t": "Cae ~3.1% al conocerse que el DOJ la subpoeno en las investigaciones por presunto contrabando de chips de IA hacia China (y acusaciones contra un cofundador y un empleado de Super Micro); lidera el retroceso de los chips en un dia de 'respiro' del 'AI trade' de cara a la Fed del 9-dic.",
      "s": "24/7 Wall St. / Yahoo Finance",
@@ -29,12 +35,6 @@
      "s": "The Motley Fool",
      "d": "27-nov",
      "u": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-s-and-p-500-posts-best-week-in-19-months-as-ai-stocks-rebound/"
-    },
-    {
-     "t": "Cae -3.9% (a $149.30) en el desplome matinal del 'AI trade' detonado por el PCE caliente y los nuevos aranceles, pero recorta con fuerza desde los minimos en la remontada historica de la tarde. Queda ~18.9% por encima de su cierre del viernes ($125.53).",
-     "s": "The Company Chronicle",
-     "d": "25-nov",
-     "u": "https://thecompanychronicle.com/story/stocks-close-dow-erases-1100-point-loss-nasdaq-sp500-slip-november-25-2026"
     }
    ]
   },
@@ -371,6 +371,12 @@
    "peak": "Resultados 28-oct (AMC): Azure +48%",
    "news": [
     {
+     "t": "Cae ~2.0% en una nueva jornada de presion al software/SaaS por el temor a disrupcion por IA (Salesforce ~-9% por guia floja, C3.ai ~-34% tras retirar sus objetivos 2027).",
+     "s": "The Motley Fool",
+     "d": "3-dic",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/"
+    },
+    {
      "t": "Cae ~-2.4%, rezagada del rebote general: el software sigue presionado tras los comentarios de Amodei (Anthropic) sobre reemplazar herramientas externas por desarrollos internos.",
      "s": "The Motley Fool",
      "d": "1-dic",
@@ -400,6 +406,12 @@
    "trend": "Salto +7.35% el 30-nov por planes de buscador con IA y liderazgo en gasto de modelos (OpenRouter); Berkshire revelo posicion (~$4.3B) en su 13F; 'Gemini 3', TPU de Google, debate de gasto en IA",
    "peak": "30-nov: +7.35% (uno de los grandes ganadores) por mejoras de buscador con IA",
    "news": [
+    {
+     "t": "Cede ~0.3%, resistiendo mejor que el resto de big tech en la jornada de giro del 'AI trade'.",
+     "s": "The Motley Fool",
+     "d": "3-dic",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+    },
     {
      "t": "Sube ~+1.4/1.7% con big tech en el rebote del 'AI trade'; de fondo, su filial Waymo anuncia una alianza plurianual con AMD para los chips embebidos de sus robotaxis.",
      "s": "The Motley Fool",
@@ -431,6 +443,12 @@
    "peak": "2-nov: maximo historico por el acuerdo con OpenAI",
    "news": [
     {
+     "t": "Cae ~1.4% con big tech en la jornada de giro del 'AI trade'.",
+     "s": "The Motley Fool",
+     "d": "3-dic",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+    },
+    {
      "t": "Sube ~+1.4% con big tech en el rebote del 'AI trade' del 1-dic.",
      "s": "The Motley Fool",
      "d": "1-dic",
@@ -460,6 +478,12 @@
    "trend": "'Meta superintelligence', NVIDIA $3B + AMD $1B en su oferta, capex al alza, debate ROI",
    "peak": "Fichajes de IA y guia de capex",
    "news": [
+    {
+     "t": "Cae ~2.9%, de las mas rezagadas de big tech en la jornada de giro del 'AI trade'.",
+     "s": "The Motley Fool",
+     "d": "3-dic",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+    },
     {
      "t": "Sube ~+2.3/2.6% con big tech, entre los lideres de la sesion en el rebote del 'AI trade'.",
      "s": "The Motley Fool",
@@ -615,6 +639,12 @@
    "peak": "Resultados 28-oct (AMC): -17%",
    "news": [
     {
+     "t": "Cae en una nueva jornada de venta de software/SaaS por el temor a disrupcion por IA (Salesforce ~-9%, C3.ai ~-34% tras retirar objetivos).",
+     "s": "The Motley Fool",
+     "d": "3-dic",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/"
+    },
+    {
      "t": "Cae en la venta de software/SaaS tras los comentarios de Amodei (Anthropic) sobre reemplazar herramientas externas por internas (temor a disrupcion por IA).",
      "s": "Vista Partners",
      "d": "30-nov",
@@ -687,9 +717,15 @@
    ]
   },
   "COIN": {
-   "trend": "Jefferies sube a 'Buy' (PT $151) el 30-nov; sensible al precio del Bitcoin (~$58,500, peor mes desde jun-2022); 'USDC', regulacion cripto",
-   "peak": "30-nov: upgrade de Jefferies a 'Buy' (PT $151)",
+   "trend": "Vuelve a mandar el Bitcoin: tras recuperar $61,000 el 2-dic, el BTC se hunde a ~$54,300 el 3-dic (-8.5%). Jefferies la subio a 'Buy' (PT $151) el 30-nov. 'USDC', regulacion cripto.",
+   "peak": "2-dic: rebote con el BTC a $61,000; 3-dic: recaida con el BTC a ~$54,300",
    "news": [
+    {
+     "t": "Presionada por el desplome del Bitcoin a ~$54,300 (-8.5%), que borra el rebote a ~$61,000 del dia previo; la cripto deja de sostener a Wall Street.",
+     "s": "The Motley Fool",
+     "d": "3-dic",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+    },
     {
      "t": "Sube con el Bitcoin de regreso a ~$61,000, en un dia en que cripto e infraestructura de energia para IA sostienen a Wall Street pese a la caida de los chips.",
      "s": "GuruFocus",
@@ -713,19 +749,19 @@
      "s": "24-7 Wall St.",
      "d": "23-nov",
      "u": "https://247wallst.com/investing/2026/11/23/strategy-is-still-down-45-in-a-month-can-mstr-stock-revisit-150-as-bitcoin-holds-60000/"
-    },
-    {
-     "t": "Cae ~2% presionada por el desplome del Bitcoin bajo $59,000 (~$58,000, -6/-7%; ~$1.53B en liquidaciones en 24h, $1.4B de ellas en largos).",
-     "s": "Yahoo Finance",
-     "d": "20-nov",
-     "u": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-drops-below-59k-wiping-183406394.html"
     }
    ]
   },
   "MSTR": {
-   "trend": "'Saylor', 'MSTR Bitcoin', 'mNAV premium', debate sostenibilidad del apalancamiento",
-   "peak": "2-dic: rebota con el BTC ~$61,000 y su salida del MSCI; 23-nov: ~+9% (aun -45% en el mes)",
+   "trend": "'Saylor', 'MSTR Bitcoin', 'mNAV premium': montana rusa con el BTC (rebote a $61,000 el 2-dic y recaida a ~$54,300 el 3-dic). Salio del indice MSCI el 2-dic. Debate de sostenibilidad del apalancamiento.",
+   "peak": "2-dic: rebote con el BTC ~$61,000 y salida del MSCI; 3-dic: recaida con el BTC a ~$54,300",
    "news": [
+    {
+     "t": "Cae con el desplome del Bitcoin a ~$54,300 (-8.5%): su apuesta apalancada al BTC vuelve a sufrir tras el rebote del 2-dic.",
+     "s": "The Motley Fool",
+     "d": "3-dic",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+    },
     {
      "t": "Rebota con el Bitcoin de regreso a ~$61,000; ademas salta tras su salida del indice MSCI (menos presion de flujos pasivos de lo temido).",
      "s": "Bitcoin Magazine / GuruFocus",
@@ -749,12 +785,6 @@
      "s": "24-7 Wall St.",
      "d": "23-nov",
      "u": "https://247wallst.com/investing/2026/11/23/strategy-is-still-down-45-in-a-month-can-mstr-stock-revisit-150-as-bitcoin-holds-60000/"
-    },
-    {
-     "t": "Cae ~6.6% con el desplome del Bitcoin bajo $59,000 (~$58,000): su apuesta apalancada al BTC acumula -44% en el mes y la accion cotiza bajo $100 (mNAV ~1x).",
-     "s": "Yahoo Finance",
-     "d": "20-nov",
-     "u": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-drops-below-59k-wiping-183406394.html"
     }
    ]
   },
