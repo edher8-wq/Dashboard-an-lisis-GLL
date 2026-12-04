@@ -92,6 +92,14 @@
     "u": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126046374/0001140361-26-046374-index.htm"
    }
   ],
+  "SPCX": [
+   {
+    "type": "8-K",
+    "t": "8-K: Deuda/obligacion material",
+    "d": "4-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/0001628280-26-077444-index.htm"
+   }
+  ],
   "WYFI": [
    {
     "type": "8-K",
@@ -191,6 +199,12 @@
    }
   ],
   "NEE": [
+   {
+    "type": "8-K",
+    "t": "8-K: Otros eventos relevantes; Estados financieros/anexos",
+    "d": "4-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000092/0000753308-26-000092-index.htm"
+   },
    {
     "type": "8-K",
     "t": "8-K: Otros eventos relevantes; Estados financieros/anexos",
