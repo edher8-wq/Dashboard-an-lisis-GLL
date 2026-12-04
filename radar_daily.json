@@ -1,13 +1,20 @@
 {
- "updated": "3-dic",
+ "updated": "4-dic",
  "source": "IBKR opciones + social + analistas",
- "note": "Jueves 3-dic (giro del 'AI trade': se desploma el software/SaaS y el Bitcoin cae a ~$54,300). El barrido de opciones de IBKR (umbral: volumen de calls o puts > 2x su promedio, o IV anual / HV anual > 1.3) solo marco UNA senal clara: WYFI (WhiteFiber), con calls ~2.4x y puts ~7.5x su promedio, aunque en un nombre de baja liquidez (volumenes pequenos). Pese al desplome cripto, COIN y MSTR mostraron solo actividad de puts ELEVADA pero por debajo del umbral (COIN puts ~1.6x, MSTR puts ~1.5x su promedio), por lo que no se marcan. Ningun subyacente supero IV anual / HV anual > 1.3 (el mas tenso fue MSTR con IV ~111% vs HV ~99% = ~1.12x). Nota: los volumenes de opciones del dia lucen relativamente ligeros en la mayoria de nombres. Sin spikes sociales/meme confirmados de forma independiente en 48h. Sin cambios NUEVOS de analistas confirmados hoy para las emisoras (el inicio de cobertura de PLTR y el downgrade de MRVL fueron del 2-dic).",
+ "note": "Viernes 4-dic (se profundiza el selloff del 'AI trade'; Nasdaq -2.4%, Bitcoin < $50,000). Barrido de opciones de IBKR (umbral: volumen de calls o puts > 2x su promedio, o IV anual / HV anual > 1.3) sobre 41 emisoras. Dos senales claras: SNDK (Sandisk) con volumen de CALLS ~2.1x su promedio (636k vs ~298k) y WYFI (WhiteFiber) con PUTS ~7.1x y calls ~1.4x, aunque WYFI es un nombre de baja liquidez (volumenes pequenos). Cerca del umbral pero por debajo: MSTR (puts ~1.7x, IV/HV ~1.18x), CEG (puts ~1.5x) y FSLR. Pese al desplome cripto, COIN mostro volumenes de opciones solo ~1.2x. Ningun subyacente supero IV anual / HV anual > 1.3. Sin spikes sociales/meme confirmados de forma independiente en 48h. Sin cambios NUEVOS de analistas confirmados hoy para las emisoras.",
  "tickers": {
+  "SNDK": [
+   {
+    "type": "Opciones",
+    "t": "Volumen de calls ~2.1x su promedio (636,343 vs ~297,629) — apetito alcista inusual en memoria/almacenamiento",
+    "d": "4-dic"
+   }
+  ],
   "WYFI": [
    {
     "type": "Opciones",
-    "t": "Volumen de calls ~2.4x (2,123 vs ~871) y de puts ~7.5x su promedio (2,662 vs ~356) — actividad inusual, aunque en un nombre de baja liquidez (volumenes pequenos)",
-    "d": "3-dic"
+    "t": "Volumen de puts ~7.1x su promedio (3,537 vs ~497) y de calls ~1.4x (1,473 vs ~1,050) — actividad inusual, aunque en un nombre de baja liquidez (volumenes pequenos)",
+    "d": "4-dic"
    }
   ]
  }

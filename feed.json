@@ -1,11 +1,17 @@
 {
- "updated": "3-dic",
- "note": "Jueves 3-dic: el 'AI trade' da un giro. Se desploma el software/SaaS por el temor a disrupcion por IA (Salesforce ~-9% por guia floja, C3.ai ~-34% tras retirar sus objetivos 2027) mientras la CIBERSEGURIDAD se dispara (Palo Alto ~+14%, Cisco ~+7.5%) por advertencias federales sobre nuevas vulnerabilidades de cifrado. El CEO de NVIDIA, Jensen Huang, comparecio ante el Congreso por las exportaciones de chips de IA a China y nego que la empresa violara las leyes de exportacion; ademas, reportes la situan bajo investigacion de la SEC por presuntos temas contables (NVDA ~-1%). El BITCOIN se hunde a ~$54,300 (-8.5%), borrando el rebote a $61,000 del 2-dic, y presiona a Coinbase y Strategy (MSTR). Las big tech cierran mixtas-a-la-baja (META -2.9%, MSFT -2.0%, AMZN -1.4%, GOOGL -0.3%). Indices: Nasdaq +0.34% (24,773), S&P 500 +0.07% (7,406), Dow -0.20% (rompe su racha ganadora mas larga desde may-2025); el oro sube ~+2.4% a ~$3,766 y el Tesoro a 10 anos ~5.07%. El mercado descuenta un alza de 25 pb de la Fed el 9-dic; atencion tambien al reporte de empleo del 4-dic. El radar SEC (EDGAR) se conservo del proceso previo del repo (host de la SEC bloqueado por red en esta sesion). Las entradas sin novedad confirmada hoy se conservan del research previo.",
+ "updated": "4-dic",
+ "note": "Viernes 4-dic: se PROFUNDIZA el selloff del 'AI trade'. Un reporte del WSJ indica que OpenAI cerro noviembre con ~$50B de ingresos anualizados, plano en dos meses y ~20% por debajo de su meta interna del 4T, lo que golpea a todo el complejo de IA: NVIDIA -7.8% (a ~$139; ademas, reporte de Semafor de que volveria a retrasar su 10-Q), Broadcom -7.9%, AMD -8%, CoreWeave -12.2%. El reporte de empleo de noviembre sorprende debil: nomina -6,000 (vs +90,000 esperado), desempleo 4.0%; aun asi el mercado mantiene la expectativa de un alza de 25 pb de la Fed el 9-dic. El Tesoro a 10 anos baja a ~5.01%. El BITCOIN se hunde por debajo de $50,000 por primera vez en mas de dos anos (~$49,400, tras un flash crash de -13% el jueves). Indices: S&P 500 -1.5% (7,297), Nasdaq -2.4% (24,187), Dow -0.8% (50,761); Asia lidero las caidas (Kospi -5%, Nikkei -2.7%). Bill Gates advirtio al Congreso que la IA pronto superara a las personas en la mayoria de tareas; Anthropic se unira al Nasdaq-100 el 21-dic. El radar SEC (EDGAR) se conservo del proceso previo del repo (host de la SEC bloqueado por red en esta sesion). Las entradas sin novedad confirmada hoy se conservan del research previo.",
  "tickers": {
   "NVDA": {
    "trend": "Doble foco regulatorio: su CEO Jensen Huang comparece ante el Congreso (3-dic) por el contrabando/exportacion de chips a China y reportes de una investigacion de la SEC por temas contables. De fondo, la resaca del salto por su regreso (+31.5% el 23-nov) y la subpoena del DOJ (2-dic).",
    "peak": "23-nov: ~+31.5% (~$165) por la reincorporacion de Jensen Huang como CEO",
    "news": [
+    {
+     "t": "Se hunde ~7.8% (a ~$139), el mayor lastre del S&P 500, al profundizarse el selloff de IA. Golpean un reporte del WSJ de que OpenAI cerro noviembre con ~$50B de ingresos anualizados (~20% por debajo de su meta interna del 4T) y un reporte de Semafor de que NVIDIA volveria a retrasar su 10-Q (esperado el viernes); de fondo, el escrutinio a Jensen Huang por chips que terminaron en China.",
+     "s": "Yahoo Finance / The Closing Bell (WPTF)",
+     "d": "4-dic",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    },
     {
      "t": "Cae ~0.8-1.1%: su CEO Jensen Huang comparecio ante el Congreso (paneles de la Camara y audiencia del Senado) por las exportaciones de chips de IA a China y nego que NVIDIA violara las leyes de exportacion; ademas, reportes la situan bajo investigacion de la SEC por presuntos temas contables.",
      "s": "The Motley Fool / The Wrap",
@@ -114,6 +120,12 @@
    "trend": "Reporte bajista de Hunterbrook (19-nov) sobre financiamiento a clientes y riesgo China; de fondo, el upgrade de Oppenheimer (PT $600) y la seleccion por Google Cloud. Alta volatilidad diaria con el 'AI trade'.",
    "peak": "20-nov: -13.26% (segundo dia, ~-20% en dos dias) por el reporte corto de Hunterbrook",
    "news": [
+    {
+     "t": "Cae ~8% arrastrada por el selloff de chips de IA (Broadcom -7.9%, NVIDIA -7.8%) tras el reporte del WSJ sobre los ingresos de OpenAI por debajo de su meta del 4T.",
+     "s": "The Closing Bell (WPTF)",
+     "d": "4-dic",
+     "u": "https://www.wptf.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
+    },
     {
      "t": "Retrocede con el complejo de chips en la venta del 'AI trade' por la subpoena del DOJ a NVIDIA (contrabando a China), devolviendo parte del salto del 1-dic por la alianza con Waymo.",
      "s": "24/7 Wall St.",
@@ -252,6 +264,12 @@
    "trend": "BNP Paribas (Exane) la bajo a 'Neutral' (24-nov); el 27-nov rebota +7.6% con el complejo de memoria liderando; sigue el debate 'superciclo'/'HBM sold out' con alta volatilidad.",
    "peak": "24-nov: ~-11/-12% por el downgrade de BNP Paribas; 23-nov: +19% (rebote)",
    "news": [
+    {
+     "t": "Retrocede con el complejo de memoria/chips de IA en la caida del 4-dic (Nasdaq -2.4%, S&P -1.5%) tras el reporte del WSJ sobre OpenAI; el barrido de opciones de IBKR no mostro actividad inusual (volumenes cerca de su promedio).",
+     "s": "Yahoo Finance",
+     "d": "4-dic",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    },
     {
      "t": "Cae ~2% con el complejo de memoria en la venta de chips por la subpoena del DOJ a NVIDIA; aun asi acumula ~+16% en la semana y el debate 'buy the dip' sigue vivo (BNP Paribas la tiene en 'Neutral').",
      "s": "24/7 Wall St.",
@@ -515,6 +533,12 @@
    "peak": "23-nov: ~+22% (llego a +30% intradia) por el regreso de Huang; 20-nov: ~-12% a minimo de 52 semanas",
    "news": [
     {
+     "t": "Se desploma ~12.2%, el peor desempeno entre las grandes de IA del dia; como arrendadora de acceso a chips de IA en la nube concentra el golpe del giro contra el 'AI trade'.",
+     "s": "The Closing Bell (WPTF)",
+     "d": "4-dic",
+     "u": "https://www.wptf.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
+    },
+    {
      "t": "Cae con fuerza en el desplome matinal de los 'neoclouds'/AI (junto con Oracle y Nebius) por el PCE caliente, antes de recortar perdidas en la remontada de la tarde.",
      "s": "Vista Partners",
      "d": "25-nov",
@@ -721,6 +745,12 @@
    "peak": "2-dic: rebote con el BTC a $61,000; 3-dic: recaida con el BTC a ~$54,300",
    "news": [
     {
+     "t": "Presionada: Bitcoin cae por debajo de $50,000 por primera vez en mas de dos anos (~$49,400, -3.6%), tras un flash crash de -13% el jueves; el BTC acumula ~-60% desde su record de oct-2025.",
+     "s": "Yahoo Finance",
+     "d": "4-dic",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    },
+    {
      "t": "Presionada por el desplome del Bitcoin a ~$54,300 (-8.5%), que borra el rebote a ~$61,000 del dia previo; la cripto deja de sostener a Wall Street.",
      "s": "The Motley Fool",
      "d": "3-dic",
@@ -756,6 +786,12 @@
    "trend": "'Saylor', 'MSTR Bitcoin', 'mNAV premium': montana rusa con el BTC (rebote a $61,000 el 2-dic y recaida a ~$54,300 el 3-dic). Salio del indice MSCI el 2-dic. Debate de sostenibilidad del apalancamiento.",
    "peak": "2-dic: rebote con el BTC ~$61,000 y salida del MSCI; 3-dic: recaida con el BTC a ~$54,300",
    "news": [
+    {
+     "t": "Presionada por el derrumbe de Bitcoin por debajo de $50,000 (~$49,400) por primera vez en mas de dos anos; su gran tesoreria en BTC la deja mas expuesta a la caida.",
+     "s": "Yahoo Finance",
+     "d": "4-dic",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    },
     {
      "t": "Cae con el desplome del Bitcoin a ~$54,300 (-8.5%): su apuesta apalancada al BTC vuelve a sufrir tras el rebote del 2-dic.",
      "s": "The Motley Fool",
