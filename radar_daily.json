@@ -1,20 +1,28 @@
 {
- "updated": "4-dic",
+ "updated": "7-dic",
  "source": "IBKR opciones + social + analistas",
- "note": "Viernes 4-dic (se profundiza el selloff del 'AI trade'; Nasdaq -2.4%, Bitcoin < $50,000). Barrido de opciones de IBKR (umbral: volumen de calls o puts > 2x su promedio, o IV anual / HV anual > 1.3) sobre 41 emisoras. Dos senales claras: SNDK (Sandisk) con volumen de CALLS ~2.1x su promedio (636k vs ~298k) y WYFI (WhiteFiber) con PUTS ~7.1x y calls ~1.4x, aunque WYFI es un nombre de baja liquidez (volumenes pequenos). Cerca del umbral pero por debajo: MSTR (puts ~1.7x, IV/HV ~1.18x), CEG (puts ~1.5x) y FSLR. Pese al desplome cripto, COIN mostro volumenes de opciones solo ~1.2x. Ningun subyacente supero IV anual / HV anual > 1.3. Sin spikes sociales/meme confirmados de forma independiente en 48h. Sin cambios NUEVOS de analistas confirmados hoy para las emisoras.",
+ "note": "Lunes 7-dic (media sesion matutina). Barrido de opciones de IBKR (umbral: volumen de calls o puts > 2x su promedio, o IV anual / HV anual > 1.3) sobre 40 emisoras. NINGUNA cruzo el umbral: a media sesion los volumenes de hoy aun son parciales (todos por debajo de su promedio diario) y ningun subyacente mostro IV anual / HV anual > 1.3 (los mas altos: MSTR ~1.03, META/MSFT/COIN ~0.97). Mas cerca por flujo relativo: META (calls y puts ~1.3x) y CEG/APP (puts ~1.4x). Sin spikes sociales/meme confirmados de forma independiente en 48h. Las senales del dia son de ANALISTAS: Micron (Bernstein baja a Market Perform, PT $760; Goldman sube a Buy, PT $1,100) y NVIDIA (Citi recorta PO a $190).",
  "tickers": {
-  "SNDK": [
+  "MU": [
    {
-    "type": "Opciones",
-    "t": "Volumen de calls ~2.1x su promedio (636,343 vs ~297,629) — apetito alcista inusual en memoria/almacenamiento",
-    "d": "4-dic"
+    "type": "Analista",
+    "t": "Bernstein (Mark Li) BAJA de Outperform a Market Perform y recorta PT de $1,300 a $760 (pico de precios de memoria: NAND ~6 meses, DRAM ~12)",
+    "d": "7-dic",
+    "u": "https://www.vlsi.kr/en/bernstein-micron-citi-nvidia-7-facts-en/"
+   },
+   {
+    "type": "Analista",
+    "t": "Goldman Sachs SUBE a Buy con PT $1,100 (se\u00f1al opuesta al downgrade de Bernstein)",
+    "d": "5-dic",
+    "u": "https://247wallst.com/investing/2026/12/05/micron-is-down-11-in-a-month-goldman-sachs-just-upgraded-it-to-buy-with-a-1100-target-can-mu-get-back-to-800/"
    }
   ],
-  "WYFI": [
+  "NVDA": [
    {
-    "type": "Opciones",
-    "t": "Volumen de puts ~7.1x su promedio (3,537 vs ~497) y de calls ~1.4x (1,473 vs ~1,050) — actividad inusual, aunque en un nombre de baja liquidez (volumenes pequenos)",
-    "d": "4-dic"
+    "type": "Analista",
+    "t": "Citi (Atif Malik) recorta PO de $240 a $190 (mantiene Buy) por gobernanza/cumplimiento: 10-Q atrasado, debilidades materiales y controles de exportacion",
+    "d": "7-dic",
+    "u": "https://www.vlsi.kr/en/bernstein-micron-citi-nvidia-7-facts-en/"
    }
   ]
  }
