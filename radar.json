@@ -2,6 +2,60 @@
  "updated": "8-dic",
  "source": "SEC EDGAR",
  "tickers": {
+  "MSFT": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "8-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000264/0000789019-26-000264-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "8-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000263/0000789019-26-000263-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "8-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000262/0000789019-26-000262-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "8-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000261/0000789019-26-000261-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "8-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000260/0000789019-26-000260-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "8-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000259/0000789019-26-000259-index.htm"
+   }
+  ],
+  "META": [
+   {
+    "type": "8-K",
+    "t": "8-K: Cambio en directivos/consejo",
+    "d": "8-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/0001628280-26-077948-index.htm"
+   }
+  ],
+  "AMD": [
+   {
+    "type": "8-K",
+    "t": "8-K: Cambio en directivos/consejo",
+    "d": "8-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/0000002488-26-000223-index.htm"
+   }
+  ],
   "SNDK": [
    {
     "type": "Form 4",
