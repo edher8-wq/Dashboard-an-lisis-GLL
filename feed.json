@@ -1,11 +1,17 @@
 {
- "updated": "7-dic",
- "note": "Lunes 7-dic: nuevo tramo de venta del 'AI trade' de cara a la Fed del 9-dic (se espera subida de 0.25pp). Nasdaq ~-1.6%, S&P 500 ~-1.1%, Dow ~-0.55%. NVIDIA (-5.7% a ~$130.87) profundiza sus problemas (10-Q atrasado, debilidades de control, SEC) y Citi le recorta el PO a $190. Micron se hunde tras el downgrade de Bernstein (pico de precios de memoria), aunque Goldman la subio a Buy el 5-dic. Se ROMPE la fusion SpaceX-Tesla (Tesla -10%, SPCX -2.9%). En contraste, el Bitcoin rebota ~+3.8% (~$47,819) y levanta a COIN/MSTR, y META (+4%), MSFT (+1.9%) y GOOGL (+0.9%) resisten.",
+ "updated": "8-dic",
+ "note": "Martes 8-dic: rebote del 'AI trade' de cara a la decision de la Fed (miercoles 9-dic). Nasdaq +0.84% (24,026), S&P 500 +0.48% (7,257), Dow +0.63% (50,739). Microsoft lidera (+4%) tras proponer al Congreso un marco de seguridad para IA; fuerte repunte de ciberseguridad (OKTA, PANW, CRWD, SAIL). NVIDIA se estabiliza (~-0.8%) tras el desplome del lunes (-5.7%); Tesla sigue debil y SpaceX (+5.4%) sube al terminar las conversaciones de fusion Tesla-SpaceX. Cripto-acciones (MSTR, HOOD, RIOT) a la baja con Bitcoin. Uber rezagada tras rebajas de analistas.",
  "tickers": {
   "NVDA": {
    "trend": "Doble foco regulatorio: su CEO Jensen Huang comparece ante el Congreso (3-dic) por el contrabando/exportacion de chips a China y reportes de una investigacion de la SEC por temas contables. De fondo, la resaca del salto por su regreso (+31.5% el 23-nov) y la subpoena del DOJ (2-dic).",
    "peak": "23-nov: ~+31.5% (~$165) por la reincorporacion de Jensen Huang como CEO",
    "news": [
+    {
+     "t": "Se estabiliza (~-0.8%) en un dia de rebote del mercado; el 'AI trade' recupera piso de cara a la Fed (9-dic) tras el desplome del lunes (-5.7%). Persiste el lastre regulatorio (10-Q atrasado, escrutinio por exportaciones de chips a China).",
+     "s": "The Motley Fool",
+     "d": "8-dic",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/"
+    },
     {
      "t": "Cae ~5.7% (a ~$130.87, -$7.94): se PROFUNDIZAN sus problemas (10-Q atrasado, debilidades materiales en controles de reporte, escrutinio por exportaciones de chips a China e investigacion de la SEC). Lidera el nuevo tramo de venta del 'AI trade' de cara a la Fed del 9-dic.",
      "s": "The Motley Fool / 24-7 Wall St.",
@@ -35,12 +41,6 @@
      "s": "24/7 Wall St. / Yahoo Finance",
      "d": "2-dic",
      "u": "https://247wallst.com/investing/2026/12/02/nvidia-falls-3-as-doj-subpoenas-it-in-china-chip-smuggling-probes-intel-slips-3-despite-topping-a-5b-custom-chip-run-rate-amd-dips/"
-    },
-    {
-     "t": "Sube ~+2.7% (a ~$156.67) con el rebote del 'AI trade'; impulsada ademas por una alianza estrategica Cerebras-NVIDIA para acelerar el rendimiento de IA (Cerebras +24.9%). De fondo, la gira de Jensen Huang en Washington.",
-     "s": "The Motley Fool",
-     "d": "1-dic",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-midday-dec-1-markets-edge-higher-as-stocks-attempt-recovery-from-worst-november-since-2008/"
     }
    ]
   },
@@ -277,7 +277,7 @@
      "u": "https://www.vlsi.kr/en/bernstein-micron-citi-nvidia-7-facts-en/"
     },
     {
-     "t": "En sentido opuesto, Goldman Sachs la SUBE a Buy con PT $1,100 tras caer ~11% en un mes \u2014 se\u00f1al contraria al downgrade de Bernstein.",
+     "t": "En sentido opuesto, Goldman Sachs la SUBE a Buy con PT $1,100 tras caer ~11% en un mes — señal contraria al downgrade de Bernstein.",
      "s": "24/7 Wall St.",
      "d": "5-dic",
      "u": "https://247wallst.com/investing/2026/12/05/micron-is-down-11-in-a-month-goldman-sachs-just-upgraded-it-to-buy-with-a-1100-target-can-mu-get-back-to-800/"
@@ -407,6 +407,12 @@
    "peak": "Resultados 28-oct (AMC): Azure +48%",
    "news": [
     {
+     "t": "Sube ~4% y lidera el rebote del Nasdaq tras proponer al Congreso un marco de seguridad para la IA ('AI safety framework').",
+     "s": "The Motley Fool",
+     "d": "8-dic",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/"
+    },
+    {
      "t": "Sube ~+1.9% (a ~$458.57), resiliente frente a la caida del Nasdaq (-1.6%).",
      "s": "24/7 Wall St.",
      "d": "7-dic",
@@ -435,12 +441,6 @@
      "s": "The Company Chronicle",
      "d": "25-nov",
      "u": "https://thecompanychronicle.com/story/stocks-close-dow-erases-1100-point-loss-nasdaq-sp500-slip-november-25-2026"
-    },
-    {
-     "t": "Aguanta casi plana (~+0.1%, ~$493) resistiendo mejor que el resto de big tech en la caida del martes.",
-     "s": "The Motley Fool",
-     "d": "24-nov",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/11/24/stock-market-midday-nov-24-nvidia-drops-9-as-wall-street-s-historic-ai-rally-loses-momentum/"
     }
    ]
   },
@@ -448,6 +448,12 @@
    "trend": "Salto +7.35% el 30-nov por planes de buscador con IA y liderazgo en gasto de modelos (OpenRouter); Berkshire revelo posicion (~$4.3B) en su 13F; 'Gemini 3', TPU de Google, debate de gasto en IA",
    "peak": "30-nov: +7.35% (uno de los grandes ganadores) por mejoras de buscador con IA",
    "news": [
+    {
+     "t": "Baja ~1.1% (a ~$284.55), de las rezagadas en un dia de rebote tecnologico amplio.",
+     "s": "vistapglobal",
+     "d": "8-dic",
+     "u": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+    },
     {
      "t": "Sube ~+0.9% (a ~$283.98) en un dia debil para la tecnologia.",
      "s": "24/7 Wall St.",
@@ -477,12 +483,6 @@
      "s": "The Company Chronicle / Vista Partners",
      "d": "25-nov",
      "u": "https://thecompanychronicle.com/story/stocks-close-dow-erases-1100-point-loss-nasdaq-sp500-slip-november-25-2026"
-    },
-    {
-     "t": "Retrocede ~1.7% (~$275) devolviendo parte del rebote del lunes en la jornada de aversion al riesgo (Nasdaq ~-2.2%).",
-     "s": "The Motley Fool",
-     "d": "24-nov",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/11/24/stock-market-midday-nov-24-nvidia-drops-9-as-wall-street-s-historic-ai-rally-loses-momentum/"
     }
    ]
   },
@@ -490,6 +490,12 @@
    "trend": "'OpenAI $38B AWS deal', 'AWS +39%', 'Trainium', capex ~$220B; el 27-nov rebota +4% con el consumo discrecional y datos de Black Friday.",
    "peak": "2-nov: maximo historico por el acuerdo con OpenAI",
    "news": [
+    {
+     "t": "Sube ~1.6-1.7%; inicia una prueba piloto de robots de reparto de cuatro patas en Austin (Texas).",
+     "s": "vistapglobal / The Motley Fool",
+     "d": "8-dic",
+     "u": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+    },
     {
      "t": "Cae ~1.4% con big tech en la jornada de giro del 'AI trade'.",
      "s": "The Motley Fool",
@@ -527,6 +533,12 @@
    "peak": "Fichajes de IA y guia de capex",
    "news": [
     {
+     "t": "Sube ~1.5% acompanando el rebote del Nasdaq de cara a la decision de la Fed.",
+     "s": "The Motley Fool",
+     "d": "8-dic",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/"
+    },
+    {
      "t": "Sube ~+4% (a ~$650.60), desafiando la debilidad tecnologica del dia (Nasdaq -1.6%) y destacando entre las megacaps.",
      "s": "24/7 Wall St.",
      "d": "7-dic",
@@ -555,12 +567,6 @@
      "s": "The Company Chronicle",
      "d": "25-nov",
      "u": "https://thecompanychronicle.com/story/stocks-close-dow-erases-1100-point-loss-nasdaq-sp500-slip-november-25-2026"
-    },
-    {
-     "t": "Cae ~1.5% (~$588) con big tech en la jornada de aversion al riesgo del martes.",
-     "s": "The Motley Fool",
-     "d": "24-nov",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/11/24/stock-market-midday-nov-24-nvidia-drops-9-as-wall-street-s-historic-ai-rally-loses-momentum/"
     }
    ]
   },
@@ -622,6 +628,12 @@
    "trend": "'Starlink subscribers', $40B de deuda para GPUs; el 7-dic se ROMPEN las conversaciones de fusion SpaceX-Tesla (valuacion/terminos). De fondo, satelites de computo orbital.",
    "peak": "Pruebas de Starship y noticias de Starlink",
    "news": [
+    {
+     "t": "Sube ~5.4% (a ~$135.13) tras darse por terminadas las conversaciones de fusion entre Tesla y SpaceX (por valuacion y terminos).",
+     "s": "vistapglobal",
+     "d": "8-dic",
+     "u": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+    },
     {
      "t": "Cae ~2.9% (a ~$128.20, -$3.81) al ROMPERSE las conversaciones de fusion SpaceX-Tesla por desacuerdos de valuacion y terminos; Tesla se desploma ~10% (a ~$368). Es el detonante del dia para el complejo Musk.",
      "s": "The Motley Fool",
@@ -829,6 +841,12 @@
    "peak": "2-dic: rebote con el BTC ~$61,000 y salida del MSCI; 3-dic: recaida con el BTC a ~$54,300",
    "news": [
     {
+     "t": "Retrocede junto con Bitcoin (con HOOD y RIOT) en un dia debil para las cripto-acciones, a contramano del rebote tecnologico.",
+     "s": "vistapglobal",
+     "d": "8-dic",
+     "u": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+    },
+    {
      "t": "Strategy sube ~+7% con el rebote del Bitcoin (~+3.8% a ~$47,819); un criptografo califico de 'ridiculo' el rumor de ruptura de cifrado (Anthropic) que habia golpeado al BTC.",
      "s": "TIKR",
      "d": "7-dic",
@@ -857,12 +875,6 @@
      "s": "The Motley Fool / Vista Partners",
      "d": "30-nov",
      "u": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
-    },
-    {
-     "t": "Cae con el Bitcoin de regreso bajo $60,000 (~$59,663, -2.8%): su apuesta apalancada al BTC vuelve a sufrir tras el rebote del lunes.",
-     "s": "The Motley Fool",
-     "d": "24-nov",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/11/24/stock-market-midday-nov-24-nvidia-drops-9-as-wall-street-s-historic-ai-rally-loses-momentum/"
     }
    ]
   },
@@ -870,6 +882,12 @@
    "trend": "'robotaxi'/'Waymo', run-up a resultados 3T, debate 'value trap vs buy the dip'",
    "peak": "Dia del reporte 2T (5-ago)",
    "news": [
+    {
+     "t": "Rezagada del dia: baja tras rebajas de analistas por la preocupacion de competencia de robotaxis/vehiculos autonomos.",
+     "s": "vistapglobal",
+     "d": "8-dic",
+     "u": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+    },
     {
      "t": "Retrocede ~3% en la jornada de aversion al riesgo; la IV sigue elevada (~37% vs HV 28%) tras resultados",
      "s": "Yahoo Finance",
