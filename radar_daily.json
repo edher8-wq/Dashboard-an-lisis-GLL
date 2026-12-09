@@ -1,37 +1,21 @@
 {
- "updated": "8-dic",
+ "updated": "9-dic",
  "source": "IBKR opciones + social + analistas",
- "note": "Martes 8-dic (cierre). Barrido de opciones IBKR sobre 40 emisoras (umbral: volumen de calls o puts > 2x su promedio, o IV anual / HV anual > 1.3). Solo APP cruzo el umbral (puts 2.7x su promedio). En un dia de rebote moderado del 'AI trade' de cara a la Fed, el resto de volumenes de opciones quedaron por debajo de su promedio diario y ningun subyacente mostro IV anual / HV anual > 1.3 (los mas altos por ese cociente: MSTR ~0.96, COIN ~0.92, MSFT ~1.0). Sin spikes sociales/meme confirmados de forma independiente en 48h. Senales de analistas en ~48h: Uber (rezagada del dia tras rebajas), NVIDIA (Citi recorto PO a $190 el 7-dic) y Micron (Bernstein bajo a Market Perform, PT $760, el 7-dic).",
+ "note": "Miercoles 9-dic (dia de la Fed; datos de opciones intradia). Barrido de opciones IBKR sobre 40 emisoras (umbral: volumen de calls o puts > 2x su promedio, o IV anual / HV anual > 1.3). UBER es la unica cerca del umbral: volumen de calls ~1.95x su promedio ya a media sesion (apetito alcista inusual tras las rebajas por robotaxis). Ningun subyacente mostro IV anual / HV anual > 1.3: la HV sigue inflada por el selloff de IA, por lo que TODOS los cocientes quedaron por debajo de 1.0 (los mas altos: WYFI ~0.84, COIN ~0.96, SMR ~0.94, MSTR ~0.91). Los mayores sesgos de puts (sin cruzar 2x): CEG ~1.2x (puts>calls), APP ~1.2x, MU ~1.1x. Social: fuerte chatter de retail en MU por el muy telegrafiado 'dia Micron' del 9-dic. Sin nuevas señales de analistas confirmadas el 8-9 dic (las de NVDA/MU/UBER son del 7-dic, ya fuera de la ventana de 48h).",
  "tickers": {
-  "APP": [
-   {
-    "type": "Opciones",
-    "t": "Volumen de puts 2.7x su promedio (38.4k vs ~14.2k); hoy los puts superaron a las calls (31.9k), algo inusual en APP (cobertura/sesgo bajista intradia)",
-    "d": "8-dic"
-   }
-  ],
   "UBER": [
    {
-    "type": "Analista",
-    "t": "Rezagada del dia: cae tras rebajas de analistas por la preocupacion de competencia de robotaxis/vehiculos autonomos",
-    "d": "8-dic",
-    "u": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
-   }
-  ],
-  "NVDA": [
-   {
-    "type": "Analista",
-    "t": "Citi (Atif Malik) recorto su precio objetivo de $240 a $190 (mantiene Buy) por gobernanza/cumplimiento: 10-Q atrasado, debilidades materiales y controles de exportacion",
-    "d": "7-dic",
-    "u": "https://www.vlsi.kr/en/bernstein-micron-citi-nvidia-7-facts-en/"
+    "type": "Opciones",
+    "t": "Volumen de calls ~1.95x su promedio ya a media sesion (125.5k vs ~64.4k, antes del cierre); apetito alcista inusual, posible apuesta de 'compra en la caida' tras las rebajas por la competencia de robotaxis",
+    "d": "9-dic"
    }
   ],
   "MU": [
    {
-    "type": "Analista",
-    "t": "Bernstein (Mark Li) bajo de Outperform a Market Perform y recorto PT de $1,300 a $760 (pico de precios de memoria); contrasta con Goldman Sachs, que la subio a Buy con PT $1,100 el 5-dic",
-    "d": "7-dic",
-    "u": "https://www.vlsi.kr/en/bernstein-micron-citi-nvidia-7-facts-en/"
+    "type": "Social",
+    "t": "Chatter de retail disparado por el muy telegrafiado 'dia Micron' (9-dic): expira su restriccion de recompra ligada al CHIPS Act (podria recomprar/retirar hasta ~12% de sus acciones). Multiples notas 'comprar MU antes del 9-dic' y la pregunta de Cramer al CEO alimentaron el interes minorista",
+    "d": "9-dic",
+    "u": "https://www.fool.com/investing/2026/12/01/should-you-buy-micron-stock-before-dec-9/"
    }
   ]
  }
