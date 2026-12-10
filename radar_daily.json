@@ -1,21 +1,14 @@
 {
- "updated": "9-dic",
+ "updated": "10-dic",
  "source": "IBKR opciones + social + analistas",
- "note": "Miercoles 9-dic (dia de la Fed; datos de opciones intradia). Barrido de opciones IBKR sobre 40 emisoras (umbral: volumen de calls o puts > 2x su promedio, o IV anual / HV anual > 1.3). UBER es la unica cerca del umbral: volumen de calls ~1.95x su promedio ya a media sesion (apetito alcista inusual tras las rebajas por robotaxis). Ningun subyacente mostro IV anual / HV anual > 1.3: la HV sigue inflada por el selloff de IA, por lo que TODOS los cocientes quedaron por debajo de 1.0 (los mas altos: WYFI ~0.84, COIN ~0.96, SMR ~0.94, MSTR ~0.91). Los mayores sesgos de puts (sin cruzar 2x): CEG ~1.2x (puts>calls), APP ~1.2x, MU ~1.1x. Social: fuerte chatter de retail en MU por el muy telegrafiado 'dia Micron' del 9-dic. Sin nuevas señales de analistas confirmadas el 8-9 dic (las de NVDA/MU/UBER son del 7-dic, ya fuera de la ventana de 48h).",
+ "note": "Jueves 10-dic (datos de opciones intradia, en pleno selloff -3% con VIX +26.5%). Barrido de opciones IBKR sobre 39 emisoras (Samsung sin opciones; umbral: volumen de calls o puts > 2x su promedio, o IV anual / HV anual > 1.3). Solo WYFI cruza el umbral: volumen de PUTS ~4.9x su promedio ya a media sesion, ligado al estres de financiamiento de su cliente Nscale. Ningun subyacente mostro IV anual / HV anual > 1.3: la HV sigue muy inflada por el selloff de IA, por lo que todos los cocientes quedaron por debajo de 1.0 (los mas altos: META ~0.96, SMR ~0.95, COIN/MSTR ~0.89-0.91, WYFI ~0.91). Cerca del umbral de volumen (sin cruzar 2x): CAT calls ~1.4x (dia de caida -8% por la pausa de Nscale), VST calls ~1.3x, HIMS puts ~1.1x. Social: no hubo un repunte claro de chatter en un solo nombre; dominó el miedo macro amplio (IPC + Fed). Analistas: sin upgrades/downgrades ni cambios de PT nuevos confirmados en la ventana de 48h (el Goldman Buy/PT $1,100 de MU y el downgrade de Bernstein son del 5-7 dic, ya fuera de ventana).",
  "tickers": {
-  "UBER": [
+  "WYFI": [
    {
     "type": "Opciones",
-    "t": "Volumen de calls ~1.95x su promedio ya a media sesion (125.5k vs ~64.4k, antes del cierre); apetito alcista inusual, posible apuesta de 'compra en la caida' tras las rebajas por la competencia de robotaxis",
-    "d": "9-dic"
-   }
-  ],
-  "MU": [
-   {
-    "type": "Social",
-    "t": "Chatter de retail disparado por el muy telegrafiado 'dia Micron' (9-dic): expira su restriccion de recompra ligada al CHIPS Act (podria recomprar/retirar hasta ~12% de sus acciones). Multiples notas 'comprar MU antes del 9-dic' y la pregunta de Cramer al CEO alimentaron el interes minorista",
-    "d": "9-dic",
-    "u": "https://www.fool.com/investing/2026/12/01/should-you-buy-micron-stock-before-dec-9/"
+    "t": "Volumen de PUTS ~4.9x su promedio (5,902 vs ~1,201) ya a media sesion, con calls apenas ~0.36x: fuerte apuesta bajista/cobertura. Coincide con el estres de financiamiento de Nscale (su gran cliente de colocation, contrato ancla ~$865M), que inicio un apagado gestionado de su campus de IA en Virginia Occidental",
+    "d": "10-dic",
+    "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
    }
   ]
  }
