@@ -1,11 +1,17 @@
 {
- "updated": "14-dic",
- "note": "Lunes 14-dic: REVERSION fuerte y el S&P 500 vuelve a CORRECCION. Un rally matinal (hasta ~+1%) se evaporo y los indices cerraron a la baja: S&P 500 6,984.58 (-1.15%), su primer cierre ~10.7% por debajo del record del 6-oct; Dow 48,499.55 (-494 pts, -1.0%); Nasdaq 23,308.75 (-1.18%). El VIX subio a ~24.5. Los BANCOS lideraron el lastre (JPMorgan -2.9%) por el temor a que las tasas altas frenen la economia; 9 de 11 sectores en rojo (comunicaciones y tecnologia ~-1.9% cada uno), con utilities (+0.8%) y consumo discrecional (+0.1%) como unicos refugios. Bristol-Myers -8.4% por datos de ensayos. El rebote matinal de chips se deshizo (Broadcom paso de +4.4% a -0.8%; Micron de +6.6% a -2.3%). NVIDIA (-1.18%) ya devolvio casi todo el salto por el regreso de Huang (cotiza ~$125, cerca del minimo de 52 semanas de $124.50). ORACLE reporto tras el cierre y subio ~+4% en el after-hours (ingresos $22.1B +38%, nube +146%, mantiene capex $90-95B; -50% en el ano). Bitcoin ~$46,400 (-3%), sin sostener los $50,000. Manana (15-dic): PPI de noviembre y vence el lockup de Anthropic (>300M de acciones). Barrido de opciones IBKR (40 emisoras): NINGUNA cruzo el umbral de actividad inusual (volumen de calls/puts >2x su promedio o IV anual/HV anual >1.3); en plena reversion la HV sigue inflada y todos los cocientes IV/HV quedaron <1.1 (el mas alto, NOW ~1.05). Radar SEC/EDGAR: no se pudo actualizar (acceso a sec.gov bloqueado en esta sesion); se conserva el radar previo.",
+ "updated": "15-dic",
+ "note": "Martes 15-dic: nueva jornada BAJISTA y el Dow y el Nasdaq se vuelven NEGATIVOS en el ano. El PPI de noviembre mostro un NUCLEO CALIENTE (+0.4% m/m vs +0.2% esperado; general -0.1%), avivando el temor a mas alzas de la Fed. S&P 500 6,893.46 (-1.30%); Dow 47,713.51 (-786 pts, -1.62%, quinta caida seguida, -0.7% YTD); Nasdaq 23,106.43 (-0.87%, -0.6% YTD); Russell 2000 -1.34%; VIX ~25.4. Los 11 sectores del S&P cerraron en ROJO (energia -2.3%, materiales -2.2%, industriales -1.8%, financieras -1.6%, tecnologia -0.8%): hasta las utilities, refugio de dias previos, cayeron. El sector tecnologico del S&P entro en 'bear market' (-20%, segun Ameriprise). NVIDIA (-3.6% a ~$119.2) marco su cierre mas bajo desde mayo-2025 y nuevo minimo de 52 semanas tras un reporte de Reuters de que SUSPENDIO envios de chips de IA a China; AMD (+1.8%) y Broadcom (+0.5%) se desmarcaron al alza. ORACLE se disparo +9.9% (a ~$108.3) tras resultados (ingresos $22.1B +38%, nube +146%), unico gran verde. Bitcoin cayo a ~$45,357 (-2.1%, minimo intradia ~$43,641, cerca de su piso de ~3 anos), presionando a COIN y MSTR. JPMorgan recorto su objetivo 2027 del S&P 500 a 7,700 (el mas bajo de la banca grande). Barrido de opciones IBKR (40 emisoras): NINGUNA cruzo el umbral (volumen de calls/puts >2x o IV anual/HV anual >1.3); la actividad intradia siguio por debajo del promedio y la HV inflada mantuvo los cocientes IV/HV <1.1 (lo mas alto NOW ~1.06). Lo mas notable (sin cruzar 2x): puts de VST ~1.70x, calls/puts de SLS ~1.69x/1.57x, calls de FSLR ~1.19x y de UPST ~1.15x. Radar SEC/EDGAR: sec.gov no accesible desde esta sesion; se conserva el radar.json previo, ya actualizado hoy (15-dic) por el build automatico de GitHub Actions.",
  "tickers": {
   "NVDA": {
    "trend": "Doble foco regulatorio: su CEO Jensen Huang comparece ante el Congreso (3-dic) por el contrabando/exportacion de chips a China y reportes de una investigacion de la SEC por temas contables. De fondo, la resaca del salto por su regreso (+31.5% el 23-nov) y la subpoena del DOJ (2-dic).",
    "peak": "23-nov: ~+31.5% (~$165) por la reincorporacion de Jensen Huang como CEO",
    "news": [
+    {
+     "t": "Cae ~3.6% (a ~$119.2): su cierre mas bajo desde mayo-2025 y nuevo minimo de 52 semanas. Ya pierde >35% en el ano y borro todo el salto por el regreso de Huang. Detonante: Reuters informa que NVIDIA SUSPENDIO el envio de varios chips de IA a clientes chinos, reavivando el riesgo de exportaciones/regulatorio.",
+     "s": "The Motley Fool / The Company Chronicle",
+     "d": "15-dic",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/"
+    },
     {
      "t": "Cae -1.18% y ya ha devuelto casi todo el salto por el regreso de Huang (23-nov): cotiza en torno a ~$125, de vuelta en sus niveles previos a ese rebote y cerca del minimo de 52 semanas ($124.50). Persiste el lastre regulatorio (10-Q con riesgos, el caso de contrabando de chips -cargos el 8-dic a un ejecutivo ligado a Megaspeed- y controles de exportacion); StoneX mantiene su PT recortado a $200.",
      "s": "Yahoo Finance / 24-7 Wall St.",
@@ -35,12 +41,6 @@
      "s": "The Motley Fool",
      "d": "8-dic",
      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/"
-    },
-    {
-     "t": "Cae ~5.7% (a ~$130.87, -$7.94): se PROFUNDIZAN sus problemas (10-Q atrasado, debilidades materiales en controles de reporte, escrutinio por exportaciones de chips a China e investigacion de la SEC). Lidera el nuevo tramo de venta del 'AI trade' de cara a la Fed del 9-dic.",
-     "s": "The Motley Fool / 24-7 Wall St.",
-     "d": "7-dic",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/"
     }
    ]
   },
@@ -48,6 +48,12 @@
    "trend": "run-up al 3T (15-oct), 'N2/2nm', capacidad reservada, lectura cruzada con superciclo de memoria",
    "peak": "Dias de earnings",
    "news": [
+    {
+     "t": "Jornada mixta de semis en un mercado a la baja (S&P -1.30%, Dow -786 pts, -1.62%): NVIDIA cae a minimo de 52 semanas mientras AMD (+1.8%) y Broadcom (+0.5%) suben; TSM cotiza con el complejo de chips.",
+     "s": "The Company Chronicle",
+     "d": "15-dic",
+     "u": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    },
     {
      "t": "Cae con el complejo de chips en la reversion del 14-dic: el rebote matinal de semis (Broadcom llego a +4.4%, Micron +6.6%) se evaporo y el grupo cerro a la baja con la vuelta del S&P 500 a correccion.",
      "s": "The Company Chronicle",
@@ -77,12 +83,6 @@
      "s": "Vista Partners",
      "d": "30-nov",
      "u": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
-    },
-    {
-     "t": "Rebota con el complejo de semiconductores en el rally del 'AI trade' por el regreso de Huang a NVIDIA.",
-     "s": "Yahoo Finance",
-     "d": "23-nov",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/u-chip-neocloud-stocks-rally-102133642.html"
     }
    ]
   },
@@ -90,6 +90,12 @@
    "trend": "UBS reafirma Buy antes del 3T, demanda EUV para IA/HBM satura capacidad",
    "peak": "Dias de earnings y noticias de China",
    "news": [
+    {
+     "t": "Acompana al complejo de semis/EUV en la caida general del 15-dic (los 11 sectores del S&P en rojo), aunque AMD/Broadcom se desmarcaron al alza.",
+     "s": "The Company Chronicle",
+     "d": "15-dic",
+     "u": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    },
     {
      "t": "Cae con el complejo de semis/EUV en la reversion del 14-dic: el rebote matinal de chips se deshizo y el grupo cerro a la baja.",
      "s": "The Company Chronicle",
@@ -119,12 +125,6 @@
      "s": "Vista Partners",
      "d": "30-nov",
      "u": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
-    },
-    {
-     "t": "Rebota con el complejo de semiconductores/EUV en el rally del 'AI trade' por el regreso de Huang a NVIDIA.",
-     "s": "Yahoo Finance",
-     "d": "23-nov",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/u-chip-neocloud-stocks-rally-102133642.html"
     }
    ]
   },
@@ -132,6 +132,12 @@
    "trend": "Reporte bajista de Hunterbrook (19-nov) sobre financiamiento a clientes y riesgo China; de fondo, el upgrade de Oppenheimer (PT $600) y la seleccion por Google Cloud. Alta volatilidad diaria con el 'AI trade'.",
    "peak": "20-nov: -13.26% (segundo dia, ~-20% en dos dias) por el reporte corto de Hunterbrook",
    "news": [
+    {
+     "t": "Se DESMARCA del selloff de chips: sube +1.78% (a $415.79) junto con Broadcom (+0.53%) mientras NVIDIA se hunde, dejando al complejo de semis mixto en una jornada de fuerte caida general (Dow -786 pts).",
+     "s": "The Motley Fool / The Company Chronicle",
+     "d": "15-dic",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/"
+    },
     {
      "t": "Cae con el complejo de chips en la reversion del 14-dic: el rebote matinal (Broadcom +4.4% intradia) se evaporo al cerrar el mercado a la baja.",
      "s": "The Company Chronicle",
@@ -161,12 +167,6 @@
      "s": "The Closing Bell (WPTF)",
      "d": "4-dic",
      "u": "https://www.wptf.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
-    },
-    {
-     "t": "Retrocede con el complejo de chips en la venta del 'AI trade' por la subpoena del DOJ a NVIDIA (contrabando a China), devolviendo parte del salto del 1-dic por la alianza con Waymo.",
-     "s": "24/7 Wall St.",
-     "d": "2-dic",
-     "u": "https://247wallst.com/investing/2026/12/02/nvidia-falls-3-as-doj-subpoenas-it-in-china-chip-smuggling-probes-intel-slips-3-despite-topping-a-5b-custom-chip-run-rate-amd-dips/"
     }
    ]
   },
@@ -174,6 +174,12 @@
    "trend": "Reporto el 3T FY2026 (ingresos record ~$3,160M, guia al alza) pero la accion CAE ~4-7% el 2-dic por la dilucion de la compra de Lumentum y un downgrade de analistas. Morgan Stanley ya habia recortado el PT a $196 (30-nov).",
    "peak": "2-dic: ~-4/-7% (reaccion a resultados); 1-dic: +6.03% a $153.67 (run-up a resultados)",
    "news": [
+    {
+     "t": "Acompana al complejo de semis en la jornada bajista del 15-dic; NVIDIA marca nuevo minimo mientras AMD/Broadcom suben.",
+     "s": "The Company Chronicle",
+     "d": "15-dic",
+     "u": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    },
     {
      "t": "Cae con el complejo de chips en la reversion del 14-dic, devolviendo el rebote matinal de semis.",
      "s": "The Company Chronicle",
@@ -203,12 +209,6 @@
      "s": "The Motley Fool",
      "d": "1-dic",
      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-marvell-technology-surges-6-ahead-of-earnings-on-ai-infrastructure-demand/"
-    },
-    {
-     "t": "Sube ~+7% de cara a sus resultados: reporta el 3T del ano fiscal 2026 el MARTES 2-dic (AMC). Lider en conectividad optica/silicio a medida para IA.",
-     "s": "Vista Partners / Marvell IR",
-     "d": "30-nov",
-     "u": "https://investor.marvell.com/news-events/ir-calendar/detail/20251202-q3-2026-marvell-technology-inc-earnings-conference-call"
     }
    ]
   },
@@ -216,6 +216,12 @@
    "trend": "'Intel government stake', alianza con Oracle (Xeon/X14), '18A', 'turnaround'",
    "peak": "Resultados 29-oct (AMC): -18%",
    "news": [
+    {
+     "t": "Cotiza con el complejo de chips en la caida general del 15-dic (tecnologia -0.8%); el sector tecnologico del S&P entro en 'bear market' (-20%, segun Ameriprise).",
+     "s": "The Company Chronicle / vistapglobal",
+     "d": "15-dic",
+     "u": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+    },
     {
      "t": "Cae con el complejo de chips en la reversion del 14-dic (tambien baja Qualcomm), devolviendo el rebote matinal.",
      "s": "Yahoo Finance / The Company Chronicle",
@@ -245,12 +251,6 @@
      "s": "The Motley Fool",
      "d": "30-nov",
      "u": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
-    },
-    {
-     "t": "Cae con el complejo de chips (hasta ~-9% intradia) en el desplome por el PCE caliente, recortando perdidas en la remontada de la tarde.",
-     "s": "Vista Partners",
-     "d": "25-nov",
-     "u": "https://vistapglobal.com/stocks-close-mixed-on-wednesday-november-25-2026-as-hot-pce-inflation-new-tariff-plans-and-an-ai-sell-off-test-wall-street-amd-eprx-googl-modd-nvda-ser-spcx-vix/"
     }
    ]
   },
@@ -258,6 +258,12 @@
    "trend": "'100 trillion won', 'supera a NVIDIA', HBM4/Vera Rubin, superciclo de memoria",
    "peak": "Preliminar del 8-oct (titular global)",
    "news": [
+    {
+     "t": "Lectura cruzada positiva: el complejo de memoria aguanto mejor que el mercado el 15-dic (Micron ~+3% intradia) pese a la fuerte caida general.",
+     "s": "vistapglobal",
+     "d": "15-dic",
+     "u": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+    },
     {
      "t": "Lectura cruzada: el complejo de memoria se dio la vuelta el 14-dic (Micron paso de +6.6% intradia a -2.3%) en la reversion general del mercado.",
      "s": "The Company Chronicle",
@@ -287,12 +293,6 @@
      "s": "Yahoo Finance",
      "d": "23-nov",
      "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-23-dow-sp-500-nasdaq-nvidia-reinstates-jensen-huang-141511975.html"
-    },
-    {
-     "t": "Lectura cruzada positiva: SK Hynix se dispara +13.3% tras resultados record del 3T (DRAM/HBM 'agotados' hasta 2029), reforzando el superciclo de memoria que beneficia a Samsung",
-     "s": "The Motley Fool",
-     "d": "28-oct",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/10/28/stock-market-today-oct-28-sk-hynix-surges-on-record-q3-results-and-ai-memory-demand/"
     }
    ]
   },
@@ -300,6 +300,12 @@
    "trend": "Debate 'pico de memoria' abierto: Bernstein la baja a Market Perform (7-dic, pico NAND/DRAM) mientras Goldman la sube a Buy (5-dic). Sigue el cruce 'superciclo'/'HBM sold out' con Samsung/SK Hynix; antes BNP Paribas la bajo a 'Neutral' (24-nov).",
    "peak": "24-nov: ~-11/-12% por el downgrade de BNP Paribas; 23-nov: +19% (rebote)",
    "news": [
+    {
+     "t": "Entre los pocos verdes: sube ~+3% intradia (desmarcandose del selloff) de cara a sus resultados del JUEVES 17-dic (AMC); el complejo de memoria aguanto mejor que el mercado.",
+     "s": "vistapglobal",
+     "d": "15-dic",
+     "u": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+    },
     {
      "t": "Llego a subir ~+6.6% en la apertura (rebote de memoria) pero se dio la vuelta y cerro ~-2.3% con la reversion general; sigue ~38% por debajo de su pico de junio. Reporta resultados el JUEVES 17-dic (AMC).",
      "s": "The Company Chronicle / Yahoo Finance",
@@ -329,12 +335,6 @@
      "s": "CNBC / VLSI",
      "d": "7-dic",
      "u": "https://www.vlsi.kr/en/bernstein-micron-citi-nvidia-7-facts-en/"
-    },
-    {
-     "t": "En sentido opuesto, Goldman Sachs la SUBE a Buy con PT $1,100 tras caer ~11% en un mes — señal contraria al downgrade de Bernstein.",
-     "s": "24/7 Wall St.",
-     "d": "5-dic",
-     "u": "https://247wallst.com/investing/2026/12/05/micron-is-down-11-in-a-month-goldman-sachs-just-upgraded-it-to-buy-with-a-1100-target-can-mu-get-back-to-800/"
     }
    ]
   },
@@ -342,6 +342,12 @@
    "trend": "'NAND shortage', 'SSD pricing', cruce con Micron/Samsung/SK Hynix; el 27-nov es el gran destacado del complejo de memoria con ~+16% en la sesion corta.",
    "peak": "Reportes de pricing de memoria",
    "news": [
+    {
+     "t": "El complejo de memoria/almacenamiento resistio relativamente el 15-dic (Micron ~+3%) en una jornada de fuerte selloff general (S&P -1.30%).",
+     "s": "vistapglobal",
+     "d": "15-dic",
+     "u": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+    },
     {
      "t": "Cae con el complejo de memoria/almacenamiento en la reversion del 14-dic: el pop matinal (Micron +6.6% intradia) se dio la vuelta.",
      "s": "The Company Chronicle",
@@ -371,12 +377,6 @@
      "s": "24/7 Wall St.",
      "d": "2-dic",
      "u": "https://247wallst.com/investing/2026/12/02/sandisk-falls-5-micron-dips-2-as-dojs-nvidia-subpoena-in-china-smuggling-probes-hits-ai-chip-stocks-seagate-slides-3/"
-    },
-    {
-     "t": "Rebota con el complejo de memoria/almacenamiento (MU, STX, WDC) en el rebote del 'AI trade' del 30-nov.",
-     "s": "Vista Partners",
-     "d": "30-nov",
-     "u": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
     }
    ]
   },
@@ -384,6 +384,12 @@
    "trend": "'HDD comeback', 'nearline demand', 'HAMR', cruce con Seagate",
    "peak": "Upgrades de analistas y datos de pricing",
    "news": [
+    {
+     "t": "El complejo de memoria/almacenamiento aguanto mejor que el mercado el 15-dic (Micron ~+3%) pese a la caida general.",
+     "s": "vistapglobal",
+     "d": "15-dic",
+     "u": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+    },
     {
      "t": "Cae con el complejo de memoria/almacenamiento en la reversion del 14-dic, devolviendo el rebote matinal.",
      "s": "The Company Chronicle",
@@ -413,12 +419,6 @@
      "s": "24/7 Wall St.",
      "d": "2-dic",
      "u": "https://247wallst.com/investing/2026/12/02/sandisk-falls-5-micron-dips-2-as-dojs-nvidia-subpoena-in-china-smuggling-probes-hits-ai-chip-stocks-seagate-slides-3/"
-    },
-    {
-     "t": "Rebota con el grupo de memoria (MU, STX, AVGO) en el rebote del 'AI trade' del 30-nov.",
-     "s": "Vista Partners",
-     "d": "30-nov",
-     "u": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
     }
    ]
   },
@@ -436,6 +436,12 @@
    "trend": "'Azure growth', 'Copilot', 'MSFT capex', debate ROI del gasto de IA",
    "peak": "Resultados 28-oct (AMC): Azure +48%",
    "news": [
+    {
+     "t": "Cae con big tech en la jornada bajista del 15-dic (Nasdaq -0.87%); el sector tecnologico del S&P entro en 'bear market' (-20%, segun Ameriprise) tras el nucleo caliente del PPI.",
+     "s": "The Company Chronicle / vistapglobal",
+     "d": "15-dic",
+     "u": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+    },
     {
      "t": "Cae con big tech en la reversion del 14-dic (tecnologia ~-1.9%, de los sectores mas castigados), devolviendo las ganancias de la manana.",
      "s": "The Company Chronicle",
@@ -465,12 +471,6 @@
      "s": "The Motley Fool",
      "d": "8-dic",
      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/"
-    },
-    {
-     "t": "Sube ~+1.9% (a ~$458.57), resiliente frente a la caida del Nasdaq (-1.6%).",
-     "s": "24/7 Wall St.",
-     "d": "7-dic",
-     "u": "https://247wallst.com/investing/2026/12/07/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-5/"
     }
    ]
   },
@@ -478,6 +478,12 @@
    "trend": "Salto +7.35% el 30-nov por planes de buscador con IA y liderazgo en gasto de modelos (OpenRouter); Berkshire revelo posicion (~$4.3B) en su 13F; 'Gemini 3', TPU de Google, debate de gasto en IA",
    "peak": "30-nov: +7.35% (uno de los grandes ganadores) por mejoras de buscador con IA",
    "news": [
+    {
+     "t": "Baja con big tech en la caida general del 15-dic (los 11 sectores del S&P en rojo); la tecnologia quedo entre los sectores mas castigados en la semana.",
+     "s": "vistapglobal",
+     "d": "15-dic",
+     "u": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+    },
     {
      "t": "Baja ~0.8% (a ~$265.59), acompanando la debilidad de big tech en la reversion del 14-dic.",
      "s": "vistapglobal",
@@ -507,12 +513,6 @@
      "s": "24/7 Wall St.",
      "d": "7-dic",
      "u": "https://247wallst.com/investing/2026/12/07/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-5/"
-    },
-    {
-     "t": "Cede ~0.3%, resistiendo mejor que el resto de big tech en la jornada de giro del 'AI trade'.",
-     "s": "The Motley Fool",
-     "d": "3-dic",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
     }
    ]
   },
@@ -520,6 +520,12 @@
    "trend": "'OpenAI $38B AWS deal', 'AWS +39%', 'Trainium', capex ~$220B; el 27-nov rebota +4% con el consumo discrecional y datos de Black Friday.",
    "peak": "2-nov: maximo historico por el acuerdo con OpenAI",
    "news": [
+    {
+     "t": "Cede con big tech en la jornada bajista del 15-dic (S&P -1.30%, Dow -786 pts); de fondo, su lanzamiento de internet satelital del 19-dic en un cohete de SpaceX.",
+     "s": "The Company Chronicle",
+     "d": "15-dic",
+     "u": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    },
     {
      "t": "Cede con big tech en la reversion del 14-dic tras un inicio al alza.",
      "s": "The Company Chronicle",
@@ -549,12 +555,6 @@
      "s": "The Motley Fool",
      "d": "3-dic",
      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
-    },
-    {
-     "t": "Sube ~+1.4% con big tech en el rebote del 'AI trade' del 1-dic.",
-     "s": "The Motley Fool",
-     "d": "1-dic",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
     }
    ]
   },
@@ -562,6 +562,12 @@
    "trend": "'Meta superintelligence', NVIDIA $3B + AMD $1B en su oferta, capex al alza, debate ROI",
    "peak": "Fichajes de IA y guia de capex",
    "news": [
+    {
+     "t": "Resiste mejor que el mercado: sube ~+1% intradia en una jornada de fuerte caida general (S&P -1.30%).",
+     "s": "vistapglobal",
+     "d": "15-dic",
+     "u": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+    },
     {
      "t": "Cae con big tech en la reversion del 14-dic; comunicaciones (~-1.9%) fue uno de los sectores mas castigados.",
      "s": "The Company Chronicle / Yahoo Finance",
@@ -591,12 +597,6 @@
      "s": "The Motley Fool",
      "d": "8-dic",
      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/"
-    },
-    {
-     "t": "Sube ~+4% (a ~$650.60), desafiando la debilidad tecnologica del dia (Nasdaq -1.6%) y destacando entre las megacaps.",
-     "s": "24/7 Wall St.",
-     "d": "7-dic",
-     "u": "https://247wallst.com/investing/2026/12/07/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-5/"
     }
    ]
   },
@@ -604,6 +604,12 @@
    "trend": "El alivio del 3T (10-nov, +21%) se evaporo: el foco vuelve a su elevada carga de deuda y necesidades de financiamiento; alta volatilidad diaria con el 'AI trade'.",
    "peak": "23-nov: ~+22% (llego a +30% intradia) por el regreso de Huang; 20-nov: ~-12% a minimo de 52 semanas",
    "news": [
+    {
+     "t": "Los 'neoclouds' siguen bajo presion en la caida general del 15-dic; persiste el lastre por la pausa de financiamiento de Nscale en su campus de Virginia Occidental.",
+     "s": "The Company Chronicle",
+     "d": "15-dic",
+     "u": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    },
     {
      "t": "Bernstein (SocGen) SUBE su precio objetivo; la accion rebota con el 'AI trade' en el rebote de los semis (SOX +4.24%).",
      "s": "everhint / prensa",
@@ -633,12 +639,6 @@
      "s": "The Motley Fool / Yahoo Finance",
      "d": "23-nov",
      "u": "https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-markets-rebound-from-correction-on-ai-relief-rally/"
-    },
-    {
-     "t": "Se desploma ~12% a un nuevo minimo de 52 semanas en el segundo dia del selloff tecnologico, al volver el foco a su elevada carga de deuda y a sus necesidades de financiamiento.",
-     "s": "GuruFocus",
-     "d": "20-nov",
-     "u": "https://www.gurufocus.com/news/9213331/coreweave-crwv-shares-plunge-1215-amid-tech-selloff-hits-new-52week-low"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "peak": "Pruebas de Starship y noticias de Starlink",
    "news": [
     {
+     "t": "Sube +1.57% (a $149.25), resistiendo la caida general: reportes indican que Siria otorgo una licencia a Starlink; sigue el impulso tras romperse las conversaciones de fusion con Tesla.",
+     "s": "vistapglobal",
+     "d": "15-dic",
+     "u": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+    },
+    {
      "t": "Sube ~+1.5% (a ~$144.95), resistiendo la reversion del mercado; sigue el impulso tras romperse las conversaciones de fusion con Tesla y sus planes de lanzamiento.",
      "s": "vistapglobal",
      "d": "14-dic",
@@ -699,12 +705,6 @@
      "s": "The Motley Fool",
      "d": "7-dic",
      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/"
-    },
-    {
-     "t": "Cae -0.30%: de fondo, un proyecto de data center de ~$24,000M en Texas ligado a SpaceX impulsa a su proveedor de energia Bloom Energy (+18%); sin catalizador propio en la accion.",
-     "s": "The Motley Fool",
-     "d": "1-dic",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
     }
    ]
   },
@@ -728,6 +728,12 @@
    "trend": "'AIP', beat & raise vs valuacion, 'Karp', debate 'mejor negocio de IA vs valuacion absurda'",
    "peak": "Resultados 3T (2-nov AMC): beat & raise con reaccion negativa",
    "news": [
+    {
+     "t": "Cae con el software en la jornada bajista del 15-dic; el sector tecnologico del S&P entro en 'bear market' (-20%) tras el nucleo caliente del PPI.",
+     "s": "vistapglobal",
+     "d": "15-dic",
+     "u": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+    },
     {
      "t": "Rebota +7.22% (cierre ~$180.55) tras el inicio de cobertura de analistas, desmarcandose de la venta de software de los dias previos (Wall Street habia 'tirado' a los ganadores de IA del software).",
      "s": "JournalArta / Trefis",
@@ -764,6 +770,12 @@
    "trend": "'Now Assist', 'agentic AI', escepticismo sobre disrupcion por IA",
    "peak": "Resultados 28-oct (AMC): -17%",
    "news": [
+    {
+     "t": "Acompana la debilidad del software en la caida general del 15-dic (los 11 sectores del S&P en rojo).",
+     "s": "The Company Chronicle",
+     "d": "15-dic",
+     "u": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    },
     {
      "t": "Cae en una nueva jornada de venta de software/SaaS por el temor a disrupcion por IA (Salesforce ~-9%, C3.ai ~-34% tras retirar objetivos).",
      "s": "The Motley Fool",
@@ -821,6 +833,12 @@
    "peak": "Datos macro/tasas de la Fed",
    "news": [
     {
+     "t": "El volumen de calls corrio ~1.15x su promedio (ligero sesgo alcista); la accion cotiza atada al ciclo de tasas en una jornada de temor a mas alzas de la Fed por el nucleo caliente del PPI.",
+     "s": "vistapglobal / IBKR",
+     "d": "15-dic",
+     "u": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+    },
+    {
      "t": "La Fed mantiene tasas (voto 10-2) con diciembre dependiente de datos; UPST, apuesta apalancada al ciclo de tasas, sigue atada a la expectativa de recortes. Originaciones +61%",
      "s": "The Motley Fool",
      "d": "28-oct",
@@ -853,6 +871,12 @@
    "peak": "2-dic: rebote con el BTC a $61,000; 3-dic: recaida con el BTC a ~$54,300",
    "news": [
     {
+     "t": "Presionada con las cripto-acciones: Bitcoin cae ~2.1% (a ~$45,357, minimo intradia ~$43,641, cerca de su piso de ~3 anos). En su negocio, COIN lanzo futuros perpetuos sobre 55 acciones.",
+     "s": "vistapglobal",
+     "d": "15-dic",
+     "u": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+    },
+    {
      "t": "Debil con las cripto-acciones: Bitcoin recae ~3% (a ~$46,400) y no logra sostener los $50,000.",
      "s": "The Company Chronicle",
      "d": "14-dic",
@@ -881,12 +905,6 @@
      "s": "Yahoo Finance",
      "d": "4-dic",
      "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
-    },
-    {
-     "t": "Presionada por el desplome del Bitcoin a ~$54,300 (-8.5%), que borra el rebote a ~$61,000 del dia previo; la cripto deja de sostener a Wall Street.",
-     "s": "The Motley Fool",
-     "d": "3-dic",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
     }
    ]
   },
@@ -894,6 +912,12 @@
    "trend": "'Saylor', 'mNAV premium': montana rusa con el BTC; el 7-dic Strategy rebota ~+7% con el BTC (~$47,819) al desinflarse el susto de cifrado (Anthropic). Salio del indice MSCI el 2-dic.",
    "peak": "2-dic: rebote con el BTC ~$61,000 y salida del MSCI; 3-dic: recaida con el BTC a ~$54,300",
    "news": [
+    {
+     "t": "Cae con el Bitcoin (~$45,357, -2.1%), que toca un minimo intradia de ~$43,641 (cerca de su piso de ~3 anos); su apuesta apalancada al BTC la deja mas expuesta.",
+     "s": "vistapglobal",
+     "d": "15-dic",
+     "u": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+    },
     {
      "t": "Cae con el Bitcoin (~$46,400, -3%), que vuelve a perder los $50,000; su apuesta apalancada al BTC la deja mas expuesta.",
      "s": "The Company Chronicle",
@@ -923,12 +947,6 @@
      "s": "TIKR",
      "d": "7-dic",
      "u": "https://www.tikr.com/blog/strategy-soars-7-as-bitcoin-rebounds-cryptographer-calls-anthropic-encryption-rumor-silly-to-begin-with"
-    },
-    {
-     "t": "Presionada por el derrumbe de Bitcoin por debajo de $50,000 (~$49,400) por primera vez en mas de dos anos; su gran tesoreria en BTC la deja mas expuesta a la caida.",
-     "s": "Yahoo Finance",
-     "d": "4-dic",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
     }
    ]
   },
@@ -936,6 +954,12 @@
    "trend": "'robotaxi'/'Waymo', run-up a resultados 3T, debate 'value trap vs buy the dip'",
    "peak": "Dia del reporte 2T (5-ago)",
    "news": [
+    {
+     "t": "Cotiza debil en la jornada de aversion al riesgo del 15-dic (Dow -786 pts); sigue el lastre de las rebajas de analistas por la amenaza de los robotaxis.",
+     "s": "The Company Chronicle",
+     "d": "15-dic",
+     "u": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    },
     {
      "t": "Cae a un nuevo minimo de 52 semanas tras un doble golpe de analistas: Wells Fargo la BAJA a Equal Weight (PT $64) por la amenaza de los robotaxis de Tesla/Waymo al duopolio del 'ride-hailing' (tambien recorta a Lyft), y Guggenheim recorta su PT a $110 (mantiene Buy).",
      "s": "Benzinga / Investing.com",
@@ -973,6 +997,12 @@
    "peak": "Anuncios de PPAs y avances regulatorios",
    "news": [
     {
+     "t": "Hasta las utilities cayeron el 15-dic: los 11 sectores del S&P cerraron en rojo, perdiendo el refugio defensivo de dias previos.",
+     "s": "The Company Chronicle",
+     "d": "15-dic",
+     "u": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    },
+    {
      "t": "Entre los pocos refugios: las utilities (+0.8%) fueron uno de los dos unicos sectores en verde en la reversion del 14-dic.",
      "s": "The Company Chronicle",
      "d": "14-dic",
@@ -1008,6 +1038,12 @@
    "trend": "'Vistra nuclear', 'data center PPA', 'ERCOT power'",
    "peak": "Anuncios de PPAs y datos de demanda",
    "news": [
+    {
+     "t": "Cae con las utilities (todos los sectores en rojo el 15-dic); el volumen de PUTS salto a ~1.7x su promedio (apuesta bajista/cobertura), aunque sin cruzar el umbral de 2x.",
+     "s": "The Company Chronicle / IBKR",
+     "d": "15-dic",
+     "u": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    },
     {
      "t": "Entre los pocos refugios: las utilities (+0.8%) subieron en un dia de fuerte reversion a la baja del mercado (14-dic).",
      "s": "The Company Chronicle",
@@ -1045,6 +1081,12 @@
    "peak": "10-nov: cargo de SoftBank ($3.7B) y modificacion de contratos (-7%)",
    "news": [
     {
+     "t": "Cae con los industriales (-1.8%) y el complejo de energia para data centers en la jornada bajista del 15-dic; sigue el overhang por la pausa de Nscale.",
+     "s": "The Company Chronicle",
+     "d": "15-dic",
+     "u": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    },
+    {
      "t": "Cae con los nombres de equipo/energia para data centers tras la pausa de Nscale en su campus de IA de Virginia Occidental (financiamiento).",
      "s": "Yahoo Finance",
      "d": "10-dic",
@@ -1075,6 +1117,12 @@
    "peak": "Datos de backlog/capex de hyperscalers",
    "news": [
     {
+     "t": "Baja con los industriales (-1.8%) y los nombres de electrificacion para data centers en la caida general del 15-dic.",
+     "s": "The Company Chronicle",
+     "d": "15-dic",
+     "u": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    },
+    {
      "t": "Rebota con los nombres de energia/electrificacion para data centers en el rally del 'AI trade'.",
      "s": "The Motley Fool",
      "d": "23-nov",
@@ -1098,6 +1146,12 @@
    "trend": "'liquid cooling', 'Vertiv AI', 'data center capex'",
    "peak": "Dia del salto +17% por demanda de IA",
    "news": [
+    {
+     "t": "Cae con los nombres de capex/refrigeracion para data centers el 15-dic; el volumen de PUTS corrio ~1.7x su promedio (cobertura), aunque sin cruzar el umbral de señal.",
+     "s": "The Company Chronicle / IBKR",
+     "d": "15-dic",
+     "u": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    },
     {
      "t": "Cae con los nombres de capex de data centers tras la pausa de Nscale en su campus de IA de Virginia Occidental (financiamiento), que reaviva las dudas sobre la demanda de infraestructura.",
      "s": "Yahoo Finance",
@@ -1129,6 +1183,12 @@
    "peak": "Resultados 29-oct (BMO): -9%",
    "news": [
     {
+     "t": "Presionada: los industriales (-1.8%) y la energia (-2.3%) lideraron la caida del 15-dic; persiste el golpe por la pausa de Nscale en su data center de IA (generadores/energia de respaldo).",
+     "s": "The Company Chronicle",
+     "d": "15-dic",
+     "u": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    },
+    {
      "t": "Se hunde ~6-8% (de los mayores lastres): Nscale PAUSO la construccion de su data center de IA en Virginia Occidental por problemas de financiamiento, un golpe directo para CAT como beneficiaria del build-out (generadores/energia de respaldo). El volumen de calls corrio ~1.4x su promedio.",
      "s": "The Motley Fool",
      "d": "10-dic",
@@ -1158,6 +1218,12 @@
    "trend": "Rally sostenido (~+45% en la semana) por el contrato de sistemas de energia para el data center de ~$24,000M en Texas ligado a SpaceX; reportes elevan un caso alcista 2027 por un catalizador de ~4.3GW. Fuerte apetito en opciones.",
    "peak": "1-dic: ~+18% por el contrato con SpaceX; 2-dic: extiende (+$10,000M de valor)",
    "news": [
+    {
+     "t": "Retrocede con el complejo de energia (-2.3%, sector mas castigado) en la caida general del 15-dic, devolviendo parte de su fuerte rally por el contrato con SpaceX.",
+     "s": "The Company Chronicle",
+     "d": "15-dic",
+     "u": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    },
     {
      "t": "Extiende su rally del contrato con SpaceX (energia para data centers de IA), sumando ~$10,000M de valor de mercado; acumula ~+45% en la semana. Reportes elevan un caso alcista 2027 por un catalizador de ~4.3GW con SpaceX.",
      "s": "The Middle East Observer / 24-7 Wall St.",
@@ -1195,6 +1261,12 @@
    "peak": "Guia y datos de demanda",
    "news": [
     {
+     "t": "Baja con las utilities el 15-dic: los 11 sectores del S&P cerraron en rojo, perdiendo el caracter de refugio de jornadas previas.",
+     "s": "The Company Chronicle",
+     "d": "15-dic",
+     "u": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    },
+    {
      "t": "Entre los pocos refugios: las utilities (+0.8%) fueron uno de los dos unicos sectores en verde en la reversion del 14-dic.",
      "s": "The Company Chronicle",
      "d": "14-dic",
@@ -1231,6 +1303,12 @@
    "peak": "Resultados 29-oct (AMC)",
    "news": [
     {
+     "t": "Cotiza con el complejo solar/energia en la caida del 15-dic (energia -2.3%); el volumen de CALLS corrio ~1.2x su promedio (ligero apetito alcista), sin cruzar el umbral.",
+     "s": "The Company Chronicle / IBKR",
+     "d": "15-dic",
+     "u": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    },
+    {
      "t": "Cae ~6.3% con el complejo solar/energia para IA en la reversion del martes (inflacion caliente y alza de tasas); sin catalizador propio tras el miss del 3T de la semana pasada.",
      "s": "TheStreet",
      "d": "10-nov",
@@ -1254,6 +1332,12 @@
    "trend": "'uranium price', 'nuclear renaissance', 'Cameco Westinghouse'",
    "peak": "Acuerdos nucleares y datos de precio del uranio",
    "news": [
+    {
+     "t": "Presionada con los materiales (-2.2%) y el complejo uranio/nuclear en la caida general del 15-dic.",
+     "s": "The Company Chronicle",
+     "d": "15-dic",
+     "u": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    },
     {
      "t": "Rebota con el complejo de uranio/nuclear en el rally del 'AI trade'.",
      "s": "24-7 Wall St.",
@@ -1279,6 +1363,12 @@
    "peak": "Cada noticia regulatoria o de Altman",
    "news": [
     {
+     "t": "Cae con el complejo nuclear/SMR en la jornada bajista del 15-dic (los 11 sectores en rojo).",
+     "s": "The Company Chronicle",
+     "d": "15-dic",
+     "u": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    },
+    {
      "t": "Rebota con el complejo nuclear/SMR en el rally del 'AI trade' (Oklo, NuScale y Cameco suben con el regreso de Huang a NVIDIA).",
      "s": "24-7 Wall St.",
      "d": "23-nov",
@@ -1302,6 +1392,12 @@
    "trend": "'NuScale SMR', 'small modular reactor', 'nuclear AI'",
    "peak": "23-nov: rebota con el complejo nuclear/SMR; 20-nov: ~-9% (a ~$3.48)",
    "news": [
+    {
+     "t": "Retrocede con el complejo nuclear/SMR en la caida general del 15-dic.",
+     "s": "The Company Chronicle",
+     "d": "15-dic",
+     "u": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    },
     {
      "t": "Rebota con el complejo nuclear/SMR en el rally del 'AI trade' por el regreso de Huang a NVIDIA.",
      "s": "24-7 Wall St.",
@@ -1327,6 +1423,12 @@
    "peak": "10-nov: resultados 3T + recorte de guia EBITDA (-16.5%)",
    "news": [
     {
+     "t": "Cae con el sector salud el 15-dic (el XLV encadeno su septima sesion consecutiva a la baja) en una jornada de fuerte selloff general.",
+     "s": "vistapglobal",
+     "d": "15-dic",
+     "u": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+    },
+    {
      "t": "Wall Street Zen la BAJA a 'Sell' (21-nov); de fondo, tension short (~23%)/retail tras el recorte de guia de EBITDA del 3T (10-nov) y su alianza con Eli Lilly.",
      "s": "MarketBeat / Defense World",
      "d": "21-nov",
@@ -1351,6 +1453,12 @@
    "peak": "17-nov: resultado positivo del Fase 3 REGAL (+156%)",
    "news": [
     {
+     "t": "Jornada activa en opciones: el volumen de calls corrio ~1.69x y el de puts ~1.57x su promedio (fuerte interes de retail/biotech), aunque sin cruzar el umbral de señal; cae con el sector salud (XLV, 7a sesion a la baja).",
+     "s": "vistapglobal / IBKR",
+     "d": "15-dic",
+     "u": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+    },
+    {
      "t": "Sube ~+1.4% intradia: el exito del Fase 3 REGAL (17-nov, +156%) sigue fresco, pero la empresa PROPUSO una oferta de acciones de $150.0M (dilucion) que limita el avance. El volumen de calls corre ~2.8x su promedio.",
      "s": "StockTitan",
      "d": "18-nov",
@@ -1372,6 +1480,12 @@
    "trend": "'Home Depot', 'housing market', 'rate cuts', 'Pro sales'",
    "peak": "17-nov: 3T + anuncio de cambio de CEO (Richard McPhail, 23-nov)",
    "news": [
+    {
+     "t": "Cotiza debil en la jornada de aversion al riesgo del 15-dic; el volumen de PUTS corrio ~0.85x su promedio (ligera cobertura).",
+     "s": "The Company Chronicle / IBKR",
+     "d": "15-dic",
+     "u": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    },
     {
      "t": "Cae ~2.4%: Richard McPhail asumira como CEO el 23-nov; reporto ventas del 3T de $43.4B y su guia anual apunta a un BPA del 4T por debajo del estimado.",
      "s": "StockTitan",

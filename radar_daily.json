@@ -1,15 +1,6 @@
 {
- "updated": "14-dic",
+ "updated": "15-dic",
  "source": "IBKR opciones + social + analistas",
- "note": "Lunes 14-dic (dia de REVERSION: el S&P 500 vuelve a correccion tras evaporarse un rally matinal; VIX ~24.5). Barrido de opciones IBKR sobre 40 emisoras (Samsung sin opciones; umbral: volumen de calls o puts > 2x su promedio, o IV anual / HV anual > 1.3): NINGUNA cruzo el umbral. Con la HV aun inflada por el selloff reciente, todos los cocientes IV anual / HV anual quedaron por debajo de 1.1 (el mas alto: NOW ~1.05, SMR/MSTR ~0.90). La mayor actividad de volumen de opciones (sin llegar a 2x, y con datos intradia por debajo del promedio diario): SLS calls ~1.75x, CEG calls ~1.46x, UPST calls ~1.45x, HIMS puts ~1.53x / calls ~1.38x. Social: sin un repunte claro de chatter concentrado en un solo nombre (dia macro de corrección amplia). Analistas: continua la presion de recortes de precio objetivo sobre NVIDIA (StoneX a $200 el 11-dic) mientras la accion vuelve a cotizar por debajo de sus niveles previos al regreso de Huang.",
- "tickers": {
-  "NVDA": [
-   {
-    "type": "Analista",
-    "t": "Continuan los recortes de precio objetivo: StoneX lo bajo a $200 (mantiene Buy) el 11-dic. La accion ha devuelto casi todo el salto por el regreso de Huang y ronda ~$125, cerca del minimo de 52 semanas ($124.50), con el lastre regulatorio aun presente (10-Q, caso de contrabando de chips, controles de exportacion).",
-    "d": "11-dic",
-    "u": "https://247wallst.com/investing/2026/12/11/nvidia-stock-is-now-back-where-it-was-before-huang-returned/"
-   }
-  ]
- }
+ "note": "Martes 15-dic (jornada BAJISTA: S&P 500 -1.30%, Dow -786 pts/-1.62%, Nasdaq -0.87%; VIX ~25.4; los 11 sectores del S&P en rojo y el nucleo del PPI caliente avivando el temor a la Fed). Barrido de opciones IBKR sobre 40 emisoras (Samsung sin opciones; umbral de señal: volumen de calls o puts > 2x su promedio, o IV anual / HV anual > 1.3): NINGUNA cruzo el umbral. La actividad de opciones siguio por debajo del promedio (datos intradia/retrasados) y, con la HV aun inflada por el selloff reciente, todos los cocientes IV anual / HV anual quedaron por debajo de 1.1 (el mas alto: NOW ~1.06; MSTR/SMR ~0.90-0.94). Lo mas notable SIN cruzar el umbral de 2x: puts de VST ~1.70x (cobertura/bajista), calls de SLS ~1.69x y puts ~1.57x (interes retail/biotech), calls de FSLR ~1.19x, calls de UPST ~1.15x, calls de CAT ~0.92x y puts de UBER ~1.03x. Social: sin un repunte claro de chatter concentrado en un solo nombre (jornada macro de correccion amplia). Analistas: sin cambios de rating o precio objetivo frescos (ultimas ~48h) sobre las emisoras del tablero; a nivel macro, JPMorgan recorto su objetivo 2027 del S&P 500 a 7,700 (el mas bajo de la banca grande).",
+ "tickers": {}
 }
