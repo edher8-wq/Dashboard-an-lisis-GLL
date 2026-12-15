@@ -1,227 +1,51 @@
 {
- "updated": "12-dic",
+ "updated": "15-dic",
  "source": "SEC EDGAR",
  "tickers": {
-  "MSFT": [
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "11-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000286/0000789019-26-000286-index.htm"
-   },
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "11-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000285/0000789019-26-000285-index.htm"
-   },
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "11-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000284/0000789019-26-000284-index.htm"
-   },
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "11-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000283/0000789019-26-000283-index.htm"
-   },
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "11-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000282/0000789019-26-000282-index.htm"
-   },
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "11-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000281/0000789019-26-000281-index.htm"
-   }
-  ],
-  "META": [
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "9-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019066/0000950103-26-019066-index.htm"
-   }
-  ],
-  "NVDA": [
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "11-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1045810/000124382126000011/0001243821-26-000011-index.htm"
-   },
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "11-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000018/0001588670-26-000018-index.htm"
-   },
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "11-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1045810/000215218826000012/0002152188-26-000012-index.htm"
-   },
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "11-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1045810/000128385426000014/0001283854-26-000014-index.htm"
-   },
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "11-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000020/0001696841-26-000020-index.htm"
-   },
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "10-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1045810/000124382126000009/0001243821-26-000009-index.htm"
-   }
-  ],
-  "TSM": [
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "9-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000868/0001046179-26-000868-index.htm"
-   },
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "9-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000867/0001046179-26-000867-index.htm"
-   },
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "9-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000866/0001046179-26-000866-index.htm"
-   },
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "9-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000862/0001046179-26-000862-index.htm"
-   },
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "9-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000861/0001046179-26-000861-index.htm"
-   },
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "9-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000860/0001046179-26-000860-index.htm"
-   }
-  ],
-  "MRVL": [
-   {
-    "type": "8-K",
-    "t": "8-K: Otros eventos relevantes; Estados financieros/anexos",
-    "d": "10-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/0001628280-26-078397-index.htm"
-   }
-  ],
-  "SNDK": [
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "9-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/2023554/000124264826000077/0001242648-26-000077-index.htm"
-   }
-  ],
-  "WDC": [
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "11-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/106040/000126682426000271/0001266824-26-000271-index.htm"
-   }
-  ],
   "CRWV": [
    {
     "type": "8-K",
-    "t": "8-K: Otros eventos relevantes; Estados financieros/anexos",
-    "d": "9-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/0001769628-26-000490-index.htm"
+    "t": "8-K: Acuerdo material nuevo; Deuda/obligacion material; Regulation FD (divulgacion); Estados financieros/anexos",
+    "d": "14-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/0001769628-26-000496-index.htm"
    }
   ],
-  "SPCX": [
+  "UPST": [
    {
     "type": "Form 4",
     "t": "Form 4",
-    "d": "11-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926136663/0001104659-26-136663-index.htm"
+    "d": "14-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1647639/000205170326000011/0002051703-26-000011-index.htm"
    }
   ],
   "MSTR": [
    {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "9-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526492054/0001193125-26-492054-index.htm"
-   }
-  ],
-  "CEG": [
-   {
     "type": "8-K",
-    "t": "8-K: Cambio en directivos/consejo; Estados financieros/anexos",
-    "d": "11-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000130/0001868275-26-000130-index.htm"
-   },
-   {
-    "type": "8-K",
-    "t": "8-K: Cambio en directivos/consejo; Estados financieros/anexos",
-    "d": "9-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/0001868275-26-000125-index.htm"
+    "t": "8-K: Regulation FD (divulgacion); Otros eventos relevantes",
+    "d": "14-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/0001193125-26-495265-index.htm"
    }
   ],
   "OKLO": [
    {
     "type": "Form 4",
     "t": "Form 4",
-    "d": "11-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000039/0002146790-26-000039-index.htm"
+    "d": "14-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1849056/000202143326000027/0002021433-26-000027-index.htm"
    },
    {
     "type": "Form 4",
     "t": "Form 4",
-    "d": "9-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000037/0002146790-26-000037-index.htm"
+    "d": "14-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1849056/000202178626000027/0002021786-26-000027-index.htm"
    }
   ],
-  "SLS": [
+  "MMS": [
    {
     "type": "Form 4",
     "t": "Form 4",
-    "d": "11-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926136632/0001104659-26-136632-index.htm"
-   }
-  ],
-  "LDOS": [
-   {
-    "type": "8-K",
-    "t": "8-K: Otros eventos relevantes; Estados financieros/anexos",
-    "d": "11-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1336920/000119312526494497/0001193125-26-494497-index.htm"
-   }
-  ],
-  "LUMN": [
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "9-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/18926/000183126926000005/0001831269-26-000005-index.htm"
+    "d": "14-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1032220/000119312526495929/0001193125-26-495929-index.htm"
    }
   ]
  }
