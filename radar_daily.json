@@ -1,6 +1,52 @@
 {
- "updated": "15-dic",
+ "updated": "16-dic",
  "source": "IBKR opciones + social + analistas",
- "note": "Martes 15-dic (jornada BAJISTA: S&P 500 -1.30%, Dow -786 pts/-1.62%, Nasdaq -0.87%; VIX ~25.4; los 11 sectores del S&P en rojo y el nucleo del PPI caliente avivando el temor a la Fed). Barrido de opciones IBKR sobre 40 emisoras (Samsung sin opciones; umbral de señal: volumen de calls o puts > 2x su promedio, o IV anual / HV anual > 1.3): NINGUNA cruzo el umbral. La actividad de opciones siguio por debajo del promedio (datos intradia/retrasados) y, con la HV aun inflada por el selloff reciente, todos los cocientes IV anual / HV anual quedaron por debajo de 1.1 (el mas alto: NOW ~1.06; MSTR/SMR ~0.90-0.94). Lo mas notable SIN cruzar el umbral de 2x: puts de VST ~1.70x (cobertura/bajista), calls de SLS ~1.69x y puts ~1.57x (interes retail/biotech), calls de FSLR ~1.19x, calls de UPST ~1.15x, calls de CAT ~0.92x y puts de UBER ~1.03x. Social: sin un repunte claro de chatter concentrado en un solo nombre (jornada macro de correccion amplia). Analistas: sin cambios de rating o precio objetivo frescos (ultimas ~48h) sobre las emisoras del tablero; a nivel macro, JPMorgan recorto su objetivo 2027 del S&P 500 a 7,700 (el mas bajo de la banca grande).",
- "tickers": {}
+ "note": "Miercoles 16-dic (sesion de fuerte REBOTE: S&P 500 +1.11%, Nasdaq +1.44%, SOX ~+7%; chips y memoria al frente por el posible deshielo EEUU-China en exportaciones de semiconductores y el acuerdo Apple-Micron de $8.5B). Barrido de opciones IBKR sobre 40 emisoras (Samsung sin opciones; umbral: volumen de calls o puts >2x su promedio, o IV anual/HV anual >1.3): SOLO cruzaron UPST (puts ~3.3x) y ETN (puts ~3.0x). Con el rebote, la HV sigue inflada y casi todos los cocientes IV anual/HV anual quedaron por debajo de 1.1 (lo mas alto NOW ~1.08, MSTR ~1.01, META ~1.00). Social: fuerte chatter retail en los nombres de memoria/IA que subieron de forma parabolica (MU por el acuerdo con Apple y la vispera de resultados; SNDK/WDC por el 'supercycle' de memoria; CRWV por el rebote de infraestructura de IA). Analistas: sin cambios de rating o precio objetivo frescos y verificados (ultimas ~48h) sobre las emisoras del tablero en esta sesion.",
+ "tickers": {
+  "UPST": [
+   {
+    "type": "Opciones",
+    "t": "Volumen de puts ~3.3x su promedio (cobertura/posicionamiento bajista) pese a subir ~+5% en la sesion",
+    "d": "16-dic"
+   }
+  ],
+  "ETN": [
+   {
+    "type": "Opciones",
+    "t": "Volumen de puts ~3.0x su promedio (cobertura) aun cerrando al alza ~+2.9%",
+    "d": "16-dic"
+   }
+  ],
+  "MU": [
+   {
+    "type": "Social",
+    "t": "Chatter disparado: acuerdo Apple-Micron de $8.5B y vispera de resultados (17-dic); dominante en Reddit/StockTwits",
+    "d": "16-dic",
+    "u": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/"
+   }
+  ],
+  "SNDK": [
+   {
+    "type": "Social",
+    "t": "Chatter disparado por el rally parabolico de memoria (~+12.6% a maximos); retail activo en StockTwits/Reddit",
+    "d": "16-dic",
+    "u": "https://www.local10.com/business/2026/12/16/wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the-way/"
+   }
+  ],
+  "WDC": [
+   {
+    "type": "Social",
+    "t": "Chatter disparado con el 'supercycle' de memoria (~+11.4%); interes retail elevado",
+    "d": "16-dic",
+    "u": "https://www.local10.com/business/2026/12/16/wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the-way/"
+   }
+  ],
+  "CRWV": [
+   {
+    "type": "Social",
+    "t": "Chatter disparado: mayor avance del tablero (~+14.8%) en el rebote de infraestructura de IA",
+    "d": "16-dic"
+   }
+  ]
+ }
 }
