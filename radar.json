@@ -1,8 +1,60 @@
 {
- "updated": "15-dic",
+ "updated": "16-dic",
  "source": "SEC EDGAR",
  "tickers": {
+  "MSFT": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "15-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000292/0000789019-26-000292-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "15-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000291/0000789019-26-000291-index.htm"
+   },
+   {
+    "type": "Form 3",
+    "t": "Form 3",
+    "d": "15-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000290/0000789019-26-000290-index.htm"
+   }
+  ],
+  "AMD": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "15-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000227/0000002488-26-000227-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "15-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000225/0000002488-26-000225-index.htm"
+   }
+  ],
   "CRWV": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "15-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000502/0001769628-26-000502-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "15-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000500/0001769628-26-000500-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "15-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000498/0001769628-26-000498-index.htm"
+   },
    {
     "type": "8-K",
     "t": "8-K: Acuerdo material nuevo; Deuda/obligacion material; Regulation FD (divulgacion); Estados financieros/anexos",
@@ -18,7 +70,21 @@
     "u": "https://www.sec.gov/Archives/edgar/data/1647639/000205170326000011/0002051703-26-000011-index.htm"
    }
   ],
+  "COIN": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "15-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1679788/000195458426000038/0001954584-26-000038-index.htm"
+   }
+  ],
   "MSTR": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "15-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526497483/0001193125-26-497483-index.htm"
+   },
    {
     "type": "8-K",
     "t": "8-K: Regulation FD (divulgacion); Otros eventos relevantes",
@@ -26,7 +92,41 @@
     "u": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/0001193125-26-495265-index.htm"
    }
   ],
+  "GEV": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "15-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1996810/000162828026079346/0001628280-26-079346-index.htm"
+   }
+  ],
+  "VRT": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "15-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1674101/000095014226003292/0000950142-26-003292-index.htm"
+   }
+  ],
   "OKLO": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "15-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1849056/000214768026000026/0002147680-26-000026-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "15-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1849056/000214682826000018/0002146828-26-000018-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "15-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1849056/000214768026000024/0002147680-26-000024-index.htm"
+   },
    {
     "type": "Form 4",
     "t": "Form 4",
