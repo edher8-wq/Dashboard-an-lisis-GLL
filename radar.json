@@ -1,7 +1,45 @@
 {
- "updated": "16-dic",
+ "updated": "17-dic",
  "source": "SEC EDGAR",
  "tickers": {
+  "GOOGL": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "16-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526500080/0001193125-26-500080-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "16-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526499990/0001193125-26-499990-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "16-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526499949/0001193125-26-499949-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "16-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526499948/0001193125-26-499948-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "16-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526499947/0001193125-26-499947-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "16-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526499945/0001193125-26-499945-index.htm"
+   }
+  ],
   "MSFT": [
    {
     "type": "Form 4",
@@ -20,6 +58,22 @@
     "t": "Form 3",
     "d": "15-dic",
     "u": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000290/0000789019-26-000290-index.htm"
+   }
+  ],
+  "META": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "16-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019375/0000950103-26-019375-index.htm"
+   }
+  ],
+  "NVDA": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "16-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/0001696841-26-000022-index.htm"
    }
   ],
   "AMD": [
@@ -90,6 +144,20 @@
     "t": "Form 4",
     "d": "14-dic",
     "u": "https://www.sec.gov/Archives/edgar/data/1647639/000205170326000011/0002051703-26-000011-index.htm"
+   }
+  ],
+  "PYPL": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "16-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1633917/000119312526499437/0001193125-26-499437-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "16-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1633917/000119312526499431/0001193125-26-499431-index.htm"
    }
   ],
   "COIN": [
