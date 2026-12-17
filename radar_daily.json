@@ -1,51 +1,38 @@
 {
- "updated": "16-dic",
+ "updated": "17-dic",
  "source": "IBKR opciones + social + analistas",
- "note": "Miercoles 16-dic (sesion de fuerte REBOTE: S&P 500 +1.11%, Nasdaq +1.44%, SOX ~+7%; chips y memoria al frente por el posible deshielo EEUU-China en exportaciones de semiconductores y el acuerdo Apple-Micron de $8.5B). Barrido de opciones IBKR sobre 40 emisoras (Samsung sin opciones; umbral: volumen de calls o puts >2x su promedio, o IV anual/HV anual >1.3): SOLO cruzaron UPST (puts ~3.3x) y ETN (puts ~3.0x). Con el rebote, la HV sigue inflada y casi todos los cocientes IV anual/HV anual quedaron por debajo de 1.1 (lo mas alto NOW ~1.08, MSTR ~1.01, META ~1.00). Social: fuerte chatter retail en los nombres de memoria/IA que subieron de forma parabolica (MU por el acuerdo con Apple y la vispera de resultados; SNDK/WDC por el 'supercycle' de memoria; CRWV por el rebote de infraestructura de IA). Analistas: sin cambios de rating o precio objetivo frescos y verificados (ultimas ~48h) sobre las emisoras del tablero en esta sesion.",
+ "note": "Jueves 17-dic (segunda sesion de fuerte rally de chips/memoria; S&P ~+3.2%, Nasdaq ~+4%, SOX ~+6%). Barrido de opciones IBKR sobre 40 emisoras (Samsung sin opciones; umbral: volumen de calls o puts >2x su promedio, o IV anual/HV anual >1.3): NINGUNA cruzo el umbral. Con el rally la HV sigue muy inflada y casi todos los cocientes IV anual/HV anual quedaron <1.0 (lo mas alto NOW ~1.03, MSTR ~0.92). Lo mas notable en volumen (sin llegar a 2x): SLS puts ~1.65x, WDC calls ~1.42x, OKLO calls ~1.40x su promedio. Social: fuerte chatter retail en los protagonistas del dia (MU por su noche de resultados; NVDA y AMD por saltos de doble digito; SanDisk por el superciclo de memoria). Analistas: sin cambios de rating o precio objetivo frescos y verificados (ultimas ~48h) sobre las emisoras del tablero.",
  "tickers": {
-  "UPST": [
-   {
-    "type": "Opciones",
-    "t": "Volumen de puts ~3.3x su promedio (cobertura/posicionamiento bajista) pese a subir ~+5% en la sesion",
-    "d": "16-dic"
-   }
-  ],
-  "ETN": [
-   {
-    "type": "Opciones",
-    "t": "Volumen de puts ~3.0x su promedio (cobertura) aun cerrando al alza ~+2.9%",
-    "d": "16-dic"
-   }
-  ],
   "MU": [
    {
     "type": "Social",
-    "t": "Chatter disparado: acuerdo Apple-Micron de $8.5B y vispera de resultados (17-dic); dominante en Reddit/StockTwits",
-    "d": "16-dic",
-    "u": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/"
+    "t": "Chatter retail disparado por su noche de resultados (Q1 FY2027 record pero -5/6% en el after-hours): dominante en Reddit/StockTwits",
+    "d": "17-dic",
+    "u": "https://www.fxleaders.com/news/2026/12/17/micron-tops-estimates-as-revenue-soars-but-mu-dives-after-earnings/"
+   }
+  ],
+  "NVDA": [
+   {
+    "type": "Social",
+    "t": "Chatter disparado tras saltar ~+11.75% (mayor motor del rally de chips), con el overhang regulatorio (Congreso/China) de fondo",
+    "d": "17-dic",
+    "u": "https://eurasiabusinessnews.com/2026/12/17/stock-market-today-december-17-2026-nasdaq-jumps-almost-4-as-chip-rally-powers-wall-street/"
+   }
+  ],
+  "AMD": [
+   {
+    "type": "Social",
+    "t": "Chatter retail elevado tras saltar ~+11.6% (de las grandes ganadoras del rally de chips)",
+    "d": "17-dic",
+    "u": "https://eurasiabusinessnews.com/2026/12/17/stock-market-today-december-17-2026-nasdaq-jumps-almost-4-as-chip-rally-powers-wall-street/"
    }
   ],
   "SNDK": [
    {
     "type": "Social",
-    "t": "Chatter disparado por el rally parabolico de memoria (~+12.6% a maximos); retail activo en StockTwits/Reddit",
-    "d": "16-dic",
-    "u": "https://www.local10.com/business/2026/12/16/wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the-way/"
-   }
-  ],
-  "WDC": [
-   {
-    "type": "Social",
-    "t": "Chatter disparado con el 'supercycle' de memoria (~+11.4%); interes retail elevado",
-    "d": "16-dic",
-    "u": "https://www.local10.com/business/2026/12/16/wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the-way/"
-   }
-  ],
-  "CRWV": [
-   {
-    "type": "Social",
-    "t": "Chatter disparado: mayor avance del tablero (~+14.8%) en el rebote de infraestructura de IA",
-    "d": "16-dic"
+    "t": "Chatter disparado por el 'supercycle' de memoria (rally parabolico, Seagate ~+11%); favorita retail en StockTwits/Reddit",
+    "d": "17-dic",
+    "u": "https://eurasiabusinessnews.com/2026/12/17/stock-market-today-december-17-2026-nasdaq-jumps-almost-4-as-chip-rally-powers-wall-street/"
    }
   ]
  }
