@@ -80,6 +80,18 @@
    {
     "type": "Form 4",
     "t": "Form 4",
+    "d": "17-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000231/0000002488-26-000231-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "17-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000229/0000002488-26-000229-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
     "d": "15-dic",
     "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000227/0000002488-26-000227-index.htm"
    },
@@ -94,6 +106,12 @@
    {
     "type": "Form 4",
     "t": "Form 4",
+    "d": "17-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026080036/0001628280-26-080036-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
     "d": "16-dic",
     "u": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026079636/0001628280-26-079636-index.htm"
    },
@@ -102,6 +120,14 @@
     "t": "Form 4",
     "d": "16-dic",
     "u": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026079582/0001628280-26-079582-index.htm"
+   }
+  ],
+  "MU": [
+   {
+    "type": "8-K",
+    "t": "8-K: Resultados (earnings); Estados financieros/anexos",
+    "d": "17-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/0000723125-26-000042-index.htm"
    }
   ],
   "CRWV": [
@@ -169,6 +195,12 @@
    }
   ],
   "MSTR": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "17-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526501532/0001193125-26-501532-index.htm"
+   },
    {
     "type": "8-K",
     "t": "8-K: Otros eventos relevantes",
