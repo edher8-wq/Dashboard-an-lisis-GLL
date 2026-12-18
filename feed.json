@@ -1,11 +1,17 @@
 {
- "updated": "17-dic",
- "note": "Jueves 17-dic: SEGUNDA sesion de fuerte rally, liderada otra vez por chips y memoria. S&P 500 ~+3.2% (cerca de 7,190); Nasdaq ~+4%; Dow +~1,050 pts; el indice de semiconductores (SOX) subio ~6%. Catalizadores: optimismo por cooperacion EEUU-China en chips, el testimonio del secretario de Comercio Howard Lutnick ante el Senado (tranquilizo a los inversores), apetito por infraestructura de IA y datos de desempleo semanal benignos. Grandes ganadores del dia: NVDA ~+11.75% ($137.77), AMD ~+11.6% ($507.18), Seagate ~+11.1%, Monolithic ~+11.4%; MU cerro ~+7.2% ($859.81) antes de resultados; las megacaps subieron ~+3-5% (GOOGL ~+4.7%, MSFT ~+4.5%, META ~+4.3%, AMZN ~+3.4%). Oro +1.1% a ~$3,683; Tesoro 10 anos ~4.98%; Bitcoin se recupero a ~$46,000 tras tocar ~$42,450 el miercoles. DESPUES DEL CIERRE: MICRON reporto un Q1 FY2027 RECORD (ingresos $63.61B vs ~$62B est.; BPA ajustado $39.93 vs ~$38.4; guia Q2 ~$68B; margen bruto ~87%; recompra +$36B; HBM 'agotada' para 2027) pero la accion CAYO ~5-6% en el after-hours (clasico 'sell the news': la guia solo quedo ligeramente por encima del consenso). Barrido de opciones IBKR (40 emisoras, Samsung sin opciones): NINGUNA cruzo el umbral de 2x ni IV anual/HV anual >1.3; con el rally la HV sigue muy inflada (IV/HV mas alto NOW ~1.03). Lo mas notable: SLS puts ~1.65x, WDC calls ~1.42x, OKLO calls ~1.40x su promedio (sin llegar a 2x). Analistas: sin cambios de rating o PT frescos y verificados en ~48h sobre el tablero. Radar SEC/EDGAR: sec.gov no accesible desde esta sesion; se conserva el radar.json previo (generado por el build automatico de GitHub Actions).",
+ "updated": "18-dic",
+ "note": "Viernes 18-dic (quad witching): el mercado EXTENDIO ganancias pese al desplome de la memoria. Cierres aprox: Dow +1.29% (~49,606), S&P 500 +1.34% (~7,293), Nasdaq +1.55% (~24,798); VIX ~18.03. En la semana: Dow ~+1%, S&P ~+3%, Nasdaq ~+5%. PROTAGONISTA BAJISTA: MICRON cayo ~8% (~$791) en 'sell the news' pese a su Q1 FY2027 record, por una guia Q2 solo algo sobre el consenso y la advertencia del CEO sobre demanda de consumo debil (NAND > DRAM) y controles de exportacion, reavivando el temor de que el ciclo de memoria haya hecho pico; arrastro a SanDisk (~-9%) y Western Digital (~-5%). NVDA abrio en rojo (-1.6%) por el testimonio de Lutnick y un reporte del NYT sobre su lobby, pero recupero; Broadcom tambien reboto. Intel, CoreWeave, Lumentum y Arm bajaron ~2% por el temor a una extension de los controles de exportacion en el Congreso. Fuerte rally cuantico (RGTI, IONQ, QBTS) y de ciberseguridad (CRWD, PANW) por el deshielo EEUU-China. Anthropic salto ~13% antes de entrar al Nasdaq-100. Barrido de opciones IBKR (40 emisoras, Samsung sin opciones): SOLO MICRON cruzo el umbral (calls ~2.06x su promedio); ninguna supero IV anual/HV anual >1.3. Analistas: sin cambios de rating/PT frescos y verificados en ~48h sobre las emisoras del tablero (Wells Fargo subio PT a CRWD y PANW, fuera del tablero).",
  "tickers": {
   "NVDA": {
-   "trend": "Montana rusa con el 'AI trade' y el overhang regulatorio (Congreso/exportaciones a China, pesquisas): salto ~+11.75% el 17-dic con las esperanzas de cooperacion EEUU-China, aunque aun pierde fuerte en el ano.",
+   "trend": "Montana rusa con el 'AI trade' y el overhang regulatorio (Congreso/exportaciones a China, pesquisas): salto ~+11.75% el 17-dic con las esperanzas de cooperacion EEUU-China; el 18-dic abrio en rojo (-1.6%) por el testimonio de Lutnick y un reporte del NYT sobre su lobby, pero recupero. Aun pierde fuerte en el ano.",
    "peak": "23-nov: ~+31.5% (~$165) por la reincorporacion de Jensen Huang como CEO",
    "news": [
+    {
+     "t": "Viernes 18-dic: abre ~-1.6% tras el salto de >10% del jueves (testimonio del secretario de Comercio Lutnick ante el Senado sobre presunto contrabando de chips a China + reporte del NYT sobre su lobby por las reglas de exportacion), pero RECUPERA y vuelve a terreno positivo hacia el mediodia mientras el mercado general sube >1%.",
+     "s": "Schwab / Eurasia Business News",
+     "d": "18-dic",
+     "u": "https://www.schwab.com/learn/story/stock-market-update-open"
+    },
     {
      "t": "Se dispara ~+11.75% (a ~$137.77), el mayor motor del rally de chips, por el optimismo de cooperacion EEUU-China en semiconductores y el testimonio tranquilizador del secretario de Comercio Lutnick ante el Senado. Persisten los riesgos legales/regulatorios de fondo.",
      "s": "Eurasia Business News / 24-7 Wall St.",
@@ -17,12 +23,6 @@
      "s": "The Motley Fool / Yahoo Finance",
      "d": "16-dic",
      "u": "https://finance.yahoo.com/markets/article/nvidia-micron-lead-stocks-bid-to-claw-back-4-trillion-december-wipeout-chart-of-the-day-130225048.html"
-    },
-    {
-     "t": "Cae ~3.6% (a ~$119.2): su cierre mas bajo desde mayo-2025 y nuevo minimo de 52 semanas. Ya pierde >35% en el ano y borro todo el salto por el regreso de Huang. Detonante: Reuters informa que NVIDIA SUSPENDIO el envio de varios chips de IA a clientes chinos, reavivando el riesgo de exportaciones/regulatorio.",
-     "s": "The Motley Fool / The Company Chronicle",
-     "d": "15-dic",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/"
     }
    ]
   },
@@ -127,6 +127,12 @@
    "peak": "Resultados 29-oct (AMC): -18%",
    "news": [
     {
+     "t": "Viernes 18-dic: baja ~2% junto con otros chips (CoreWeave, Lumentum, Arm) por el temor a que el Congreso vote una extension de los controles de exportacion de semiconductores; el resto del mercado subio.",
+     "s": "Schwab",
+     "d": "18-dic",
+     "u": "https://www.schwab.com/learn/story/stock-market-update-open"
+    },
+    {
      "t": "Sube con el complejo de chips en el rally; acumula uno de los mejores desempenos del grupo en el ano.",
      "s": "The Motley Fool",
      "d": "17-dic",
@@ -137,12 +143,6 @@
      "s": "The Motley Fool",
      "d": "16-dic",
      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
-    },
-    {
-     "t": "Cotiza con el complejo de chips en la caida general del 15-dic (tecnologia -0.8%); el sector tecnologico del S&P entro en 'bear market' (-20%, segun Ameriprise).",
-     "s": "The Company Chronicle / vistapglobal",
-     "d": "15-dic",
-     "u": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
     }
    ]
   },
@@ -171,9 +171,15 @@
    ]
   },
   "MU": {
-   "trend": "Reporto un Q1 FY2027 RECORD el 17-dic (ingresos $63.61B, BPA aj. $39.93, guia Q2 ~$68B, recompra +$36B, HBM 'agotada' 2027) pero la accion cayo ~5-6% en el after-hours ('sell the news'). Protagonista del superciclo de memoria con IA y del acuerdo Apple-Micron de $8.5B.",
-   "peak": "17-dic: Q1 FY2027 record pero -5/6% en el after-hours (sell the news); 16-dic ~+8% por el acuerdo con Apple",
+   "trend": "Reporto Q1 FY2027 RECORD el 17-dic (ingresos $63.61B, BPA aj. $39.93, recompra +$36B, HBM 'agotada' 2027) pero el 18-dic CAYO ~8% ('sell the news'): la guia Q2 solo quedo algo sobre el consenso y el CEO aviso de demanda de consumo debil (NAND > DRAM), reavivando el temor de pico del ciclo de memoria. Antes, protagonista del superciclo de memoria con IA y del acuerdo Apple-Micron de $8.5B.",
+   "peak": "18-dic: ~-8% (sell the news tras Q1 record); 17-dic Q1 FY2027 record pero -5/6% en el after-hours; 16-dic ~+8% por el acuerdo con Apple",
    "news": [
+    {
+     "t": "Viernes 18-dic: CAE ~8% (a ~$791.44) en reaccion a resultados ('sell the news'). Pese al beat (BPA aj. $39.93, ingresos $63.61B) y a subir la recompra +$36B, el extremo bajo de la guia Q2 quedo algo por debajo del consenso (unos $2B corto de las esperanzas de >$70B). El CEO cito controles de exportacion y demanda de consumo debil golpeando mas al NAND que al DRAM, avivando el temor de que el ciclo de memoria haya hecho PICO. En opciones el volumen de calls corrio ~2.06x su promedio.",
+     "s": "Finexus / Schwab",
+     "d": "18-dic",
+     "u": "https://api.finexus.net/api/news/earnings/139664/html"
+    },
     {
      "t": "Cierra ~+7.2% ($859.81) y DESPUES DEL CIERRE reporta un Q1 FY2027 RECORD: ingresos $63.61B (vs ~$62B est.), BPA ajustado $39.93, guia Q2 ~$68B, margen bruto ~87%, recompra +$36B y HBM 'agotada' para 2027; pese al beat, la accion CAE ~5-6% en el after-hours ('sell the news', guia solo algo sobre el consenso).",
      "s": "FXLeaders / 24-7 Wall St.",
@@ -185,19 +191,19 @@
      "s": "Invezz",
      "d": "16-dic",
      "u": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/"
-    },
-    {
-     "t": "Entre los pocos verdes: sube ~+3% intradia (desmarcandose del selloff) de cara a sus resultados del JUEVES 17-dic (AMC); el complejo de memoria aguanto mejor que el mercado.",
-     "s": "vistapglobal",
-     "d": "15-dic",
-     "u": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
     }
    ]
   },
   "SNDK": {
-   "trend": "Favorita retail del 'supercycle' de memoria: subidas parabolicas por la escasez de oferta DRAM/NAND y la demanda de IA; lider YTD del tablero (~+212%).",
-   "peak": "16-dic: ~+12.6% (~$92.7), nuevos maximos",
+   "trend": "Favorita retail del 'supercycle' de memoria (subidas parabolicas por escasez DRAM/NAND y demanda de IA; lider YTD del tablero), pero el 18-dic CAYO ~9% por simpatia con la guia floja de Micron (temor de pico del ciclo).",
+   "peak": "18-dic: ~-9% (simpatia con la guia de Micron); 16-dic ~+12.6% (~$92.7), maximos",
    "news": [
+    {
+     "t": "Viernes 18-dic: CAE ~9% (a ~$87.87), el mayor arrastre por simpatia con Micron tras su guia floja; de las mayores perdedoras del dia junto con WDC en el selloff del complejo de memoria.",
+     "s": "Finexus / Schwab",
+     "d": "18-dic",
+     "u": "https://api.finexus.net/api/news/earnings/139664/html"
+    },
     {
      "t": "Extiende el rally parabolico de memoria/almacenamiento (Seagate ~+11.1%) en la segunda sesion alcista de chips; sigue como lider YTD del tablero.",
      "s": "Eurasia Business News",
@@ -209,12 +215,6 @@
      "s": "Wall Street / AI chip rally",
      "d": "16-dic",
      "u": "https://www.local10.com/business/2026/12/16/wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the-way/"
-    },
-    {
-     "t": "El complejo de memoria/almacenamiento resistio relativamente el 15-dic (Micron ~+3%) en una jornada de fuerte selloff general (S&P -1.30%).",
-     "s": "vistapglobal",
-     "d": "15-dic",
-     "u": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
     }
    ]
   },
@@ -222,6 +222,12 @@
    "trend": "'HDD comeback', 'nearline demand', 'HAMR', cruce con Seagate",
    "peak": "Upgrades de analistas y datos de pricing",
    "news": [
+    {
+     "t": "Viernes 18-dic: CAE ~5.2% por simpatia con Micron en el selloff del complejo de memoria/almacenamiento, pese a que el mercado general subio >1% (quad witching).",
+     "s": "Finexus / Schwab",
+     "d": "18-dic",
+     "u": "https://api.finexus.net/api/news/earnings/139664/html"
+    },
     {
      "t": "Sube con el 'supercycle' de memoria/almacenamiento en el rally de chips; en opciones el volumen de calls corrio ~1.42x su promedio (sin cruzar el umbral de 2x).",
      "s": "Eurasia Business News / IBKR",
@@ -233,12 +239,6 @@
      "s": "Wall Street / AI chip rally",
      "d": "16-dic",
      "u": "https://www.local10.com/business/2026/12/16/wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the-way/"
-    },
-    {
-     "t": "El complejo de memoria/almacenamiento aguanto mejor que el mercado el 15-dic (Micron ~+3%) pese a la caida general.",
-     "s": "vistapglobal",
-     "d": "15-dic",
-     "u": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
     }
    ]
   },
@@ -353,6 +353,12 @@
    "peak": "16-dic: ~+14.8% (~$47.3)",
    "news": [
     {
+     "t": "Viernes 18-dic: baja ~2% (junto con Intel, Lumentum y Arm) por el temor a una posible votacion en el Congreso para extender los controles de exportacion de chips, en una sesion por lo demas alcista.",
+     "s": "Schwab",
+     "d": "18-dic",
+     "u": "https://www.schwab.com/learn/story/stock-market-update-open"
+    },
+    {
      "t": "Rebota con los nombres de infraestructura de IA/'neoclouds' en el rally de riesgo.",
      "s": "The Motley Fool",
      "d": "17-dic",
@@ -363,12 +369,6 @@
      "s": "The Motley Fool / Unusual Whales",
      "d": "16-dic",
      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
-    },
-    {
-     "t": "Los 'neoclouds' siguen bajo presion en la caida general del 15-dic; persiste el lastre por la pausa de financiamiento de Nscale en su campus de Virginia Occidental.",
-     "s": "The Company Chronicle",
-     "d": "15-dic",
-     "u": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
     }
    ]
   },
