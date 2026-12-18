@@ -150,6 +150,14 @@
     "u": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000498/0001769628-26-000498-index.htm"
    }
   ],
+  "PLTR": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "17-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1321655/000182395226000028/0001823952-26-000028-index.htm"
+   }
+  ],
   "APP": [
    {
     "type": "8-K",
@@ -216,6 +224,32 @@
     "u": "https://www.sec.gov/Archives/edgar/data/1674101/000095014226003292/0000950142-26-003292-index.htm"
    }
   ],
+  "BE": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "17-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000119312526501851/0001193125-26-501851-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "17-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000119312526501849/0001193125-26-501849-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "17-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000119312526501845/0001193125-26-501845-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "17-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000119312526501844/0001193125-26-501844-index.htm"
+   }
+  ],
   "NEE": [
    {
     "type": "Form 4",
@@ -262,6 +296,14 @@
     "t": "Form 4",
     "d": "16-dic",
     "u": "https://www.sec.gov/Archives/edgar/data/1773751/000196590326000013/0001965903-26-000013-index.htm"
+   }
+  ],
+  "MMS": [
+   {
+    "type": "8-K",
+    "t": "8-K: Cambio en directivos/consejo; Regulation FD (divulgacion); Estados financieros/anexos",
+    "d": "18-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1032220/000103222026000060/0001032220-26-000060-index.htm"
    }
   ]
  }
