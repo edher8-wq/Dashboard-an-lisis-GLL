@@ -98,6 +98,32 @@
     "u": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/0000723125-26-000042-index.htm"
    }
   ],
+  "CRWV": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "18-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1769628/000110465926139258/0001104659-26-139258-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "18-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1769628/000110465926139257/0001104659-26-139257-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "18-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1769628/000110465926139255/0001104659-26-139255-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "18-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1769628/000110465926139254/0001104659-26-139254-index.htm"
+   }
+  ],
   "PLTR": [
    {
     "type": "Form 4",
