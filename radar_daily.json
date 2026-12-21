@@ -1,27 +1,14 @@
 {
- "updated": "18-dic",
+ "updated": "21-dic",
  "source": "IBKR opciones + social + analistas",
- "note": "Viernes 18-dic (quad witching; mercado general +1%+ pero desplome del complejo de memoria). Barrido de opciones IBKR sobre 40 emisoras (Samsung sin opciones; umbral: volumen de calls o puts >2x su promedio, o IV anual/HV anual >1.3): SOLO MICRON cruzo el umbral (calls ~2.06x su promedio, apetito alcista el dia despues de resultados). Notables sin llegar a 2x: SMR calls ~1.95x, PLTR calls ~1.92x, OKLO calls ~1.72x. Ninguna emisora supero IV anual/HV anual >1.3 (lo mas alto NOW ~0.98); con la volatilidad realizada aun alta, casi todos los cocientes quedaron <1.0. Social: chatter retail claramente disparado en el complejo de memoria tras la guia floja de Micron (MU se desploma ~8% 'sell the news'; SanDisk ~-9%). Analistas: sin cambios de rating o precio objetivo frescos y verificados (ultimas ~48h) sobre las emisoras del tablero (Wells Fargo subio PT a CRWD y PANW, fuera del tablero).",
+ "note": "Lunes 21-dic (mercado +0.5%, cuarta sesion al alza). Barrido de opciones IBKR sobre 40 emisoras (Samsung sin opciones; umbral: volumen de calls o puts >2x su promedio, o IV anual/HV anual >1.3): SOLO OKLO cruzo el umbral (calls ~2.04x su promedio, 42,001 vs ~20,542), montada en el rebote nuclear/SMR tras la noticia de Vistra (estudia nuclear en Shippingport con posible energia para Amazon). Notables sin llegar a 2x: WYFI calls ~1.87x, SMR calls ~1.70x, VST calls ~1.50x (con su catalizador nuclear), FSLR calls ~1.44x, GOOGL calls ~1.31x. Ninguna supero IV anual/HV anual >1.3 (la volatilidad realizada sigue alta, dejando casi todos los cocientes <1.0). Social: sesion relativamente tranquila; sin un 'surge' de chatter retail claramente disparado y verificable sobre una emisora concreta del tablero (el foco del dia, GM y Cars.com, quedo fuera del tablero). Analistas: sin cambios de rating o precio objetivo frescos y verificados (ultimas ~48h) sobre las emisoras del tablero.",
  "tickers": {
-  "MU": [
+  "OKLO": [
    {
     "type": "Opciones",
-    "t": "Volumen de calls ~2.06x su promedio (apetito alcista el dia despues del Q1 record, pese a la caida de la accion)",
-    "d": "18-dic"
-   },
-   {
-    "type": "Social",
-    "t": "Chatter retail disparado vs su promedio por el 'sell the news' tras resultados (-8%): dominante en Reddit/StockTwits, con el debate sobre si el ciclo de memoria hizo pico",
-    "d": "18-dic",
-    "u": "https://api.finexus.net/api/news/earnings/139664/html"
-   }
-  ],
-  "SNDK": [
-   {
-    "type": "Social",
-    "t": "Chatter retail disparado vs su promedio al desplomarse ~9% por simpatia con la guia floja de Micron (favorita del 'supercycle' de memoria)",
-    "d": "18-dic",
-    "u": "https://api.finexus.net/api/news/earnings/139664/html"
+    "t": "Volumen de calls ~2.04x su promedio (42,001 vs ~20,542; apetito alcista), montada en el rebote nuclear/SMR tras el anuncio de Vistra (nuclear en Shippingport, posible energia para Amazon)",
+    "d": "21-dic",
+    "u": "https://bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october"
    }
   ]
  }
