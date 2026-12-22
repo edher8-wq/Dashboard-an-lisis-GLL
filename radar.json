@@ -56,6 +56,14 @@
     "u": "https://www.sec.gov/Archives/edgar/data/106040/000126682426000298/0001266824-26-000298-index.htm"
    }
   ],
+  "SPCX": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "21-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926139807/0001104659-26-139807-index.htm"
+   }
+  ],
   "PLTR": [
    {
     "type": "Form 4",
