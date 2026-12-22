@@ -1,5 +1,5 @@
 {
- "updated": "21-dic",
+ "updated": "22-dic",
  "source": "SEC EDGAR",
  "tickers": {
   "MRVL": [
@@ -10,38 +10,58 @@
     "u": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026080638/0001628280-26-080638-index.htm"
    }
   ],
-  "CRWV": [
+  "SNDK": [
    {
     "type": "Form 4",
     "t": "Form 4",
-    "d": "18-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1769628/000110465926139258/0001104659-26-139258-index.htm"
-   },
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "18-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1769628/000110465926139257/0001104659-26-139257-index.htm"
-   },
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "18-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1769628/000110465926139255/0001104659-26-139255-index.htm"
-   },
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "18-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1769628/000110465926139254/0001104659-26-139254-index.htm"
+    "d": "21-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/2023554/000124264826000079/0001242648-26-000079-index.htm"
    }
   ],
-  "APP": [
+  "WDC": [
    {
-    "type": "8-K",
-    "t": "8-K: Otros eventos relevantes; Estados financieros/anexos",
-    "d": "18-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000082/0001751008-26-000082-index.htm"
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "21-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/106040/000126682426000303/0001266824-26-000303-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "21-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/106040/000126682426000302/0001266824-26-000302-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "21-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/106040/000126682426000301/0001266824-26-000301-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "21-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/106040/000126682426000300/0001266824-26-000300-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "21-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/106040/000126682426000299/0001266824-26-000299-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "21-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/106040/000126682426000298/0001266824-26-000298-index.htm"
+   }
+  ],
+  "PLTR": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "21-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1321655/000182394026000016/0001823940-26-000016-index.htm"
    }
   ],
   "MSTR": [
@@ -52,76 +72,12 @@
     "u": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/0001193125-26-504333-index.htm"
    }
   ],
-  "UBER": [
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "18-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1543151/000211186726000016/0002111867-26-000016-index.htm"
-   },
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "18-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1543151/000207176126000015/0002071761-26-000015-index.htm"
-   },
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "18-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1543151/000162620126000026/0001626201-26-000026-index.htm"
-   },
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "18-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1543151/000152532126000013/0001525321-26-000013-index.htm"
-   }
-  ],
   "VST": [
    {
     "type": "8-K",
     "t": "8-K: Regulation FD (divulgacion); Estados financieros/anexos",
     "d": "21-dic",
     "u": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/0001140361-26-048913-index.htm"
-   }
-  ],
-  "VRT": [
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "18-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026080445/0001628280-26-080445-index.htm"
-   },
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "18-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026080444/0001628280-26-080444-index.htm"
-   },
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "18-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026080443/0001628280-26-080443-index.htm"
-   },
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "18-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026080442/0001628280-26-080442-index.htm"
-   },
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "18-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026080441/0001628280-26-080441-index.htm"
-   },
-   {
-    "type": "Form 4",
-    "t": "Form 4",
-    "d": "18-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026080439/0001628280-26-080439-index.htm"
    }
   ],
   "OKLO": [
@@ -138,12 +94,6 @@
     "t": "Form 3",
     "d": "21-dic",
     "u": "https://www.sec.gov/Archives/edgar/data/1032220/000119312526505289/0001193125-26-505289-index.htm"
-   },
-   {
-    "type": "8-K",
-    "t": "8-K: Cambio en directivos/consejo; Regulation FD (divulgacion); Estados financieros/anexos",
-    "d": "18-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1032220/000103222026000060/0001032220-26-000060-index.htm"
    }
   ]
  }
