@@ -1,15 +1,6 @@
 {
- "updated": "21-dic",
+ "updated": "22-dic",
  "source": "IBKR opciones + social + analistas",
- "note": "Lunes 21-dic (mercado +0.5%, cuarta sesion al alza). Barrido de opciones IBKR sobre 40 emisoras (Samsung sin opciones; umbral: volumen de calls o puts >2x su promedio, o IV anual/HV anual >1.3): SOLO OKLO cruzo el umbral (calls ~2.04x su promedio, 42,001 vs ~20,542), montada en el rebote nuclear/SMR tras la noticia de Vistra (estudia nuclear en Shippingport con posible energia para Amazon). Notables sin llegar a 2x: WYFI calls ~1.87x, SMR calls ~1.70x, VST calls ~1.50x (con su catalizador nuclear), FSLR calls ~1.44x, GOOGL calls ~1.31x. Ninguna supero IV anual/HV anual >1.3 (la volatilidad realizada sigue alta, dejando casi todos los cocientes <1.0). Social: sesion relativamente tranquila; sin un 'surge' de chatter retail claramente disparado y verificable sobre una emisora concreta del tablero (el foco del dia, GM y Cars.com, quedo fuera del tablero). Analistas: sin cambios de rating o precio objetivo frescos y verificados (ultimas ~48h) sobre las emisoras del tablero.",
- "tickers": {
-  "OKLO": [
-   {
-    "type": "Opciones",
-    "t": "Volumen de calls ~2.04x su promedio (42,001 vs ~20,542; apetito alcista), montada en el rebote nuclear/SMR tras el anuncio de Vistra (nuclear en Shippingport, posible energia para Amazon)",
-    "d": "21-dic",
-    "u": "https://bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october"
-   }
-  ]
- }
+ "note": "Martes 22-dic (sesion risk-off pre-feriada, volumen ligero). Barrido de opciones IBKR sobre 40 emisoras (Samsung sin opciones; umbral: volumen de calls o puts >2x su promedio, o IV anual/HV anual >1.3): NINGUNA emisora cruzo el umbral hoy. Con el selloff de chips y la sesion de bajo volumen previa a Navidad, los volumenes de opciones corrieron POR DEBAJO de sus promedios en casi todo el tablero. Notables sin llegar a 2x: WYFI calls ~1.66x (1,158 vs ~697), SLS puts ~1.30x, VRT puts ~1.11x, HD calls ~1.09x, FSLR calls ~0.93x. Ninguna supero IV anual/HV anual >1.3 (la volatilidad realizada sigue elevada; max NEE ~1.02, SMR ~0.90). Social: sin un surge de chatter retail claramente disparado y verificable sobre una emisora concreta del tablero. Analistas: sin cambios de rating o precio objetivo frescos y verificados (ultimas ~48h) sobre las emisoras del tablero.",
+ "tickers": {}
 }

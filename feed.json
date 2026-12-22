@@ -1,11 +1,17 @@
 {
- "updated": "21-dic",
- "note": "Lunes 21-dic: Wall Street extiende su racha a la CUARTA sesion al alza (la mas larga desde el record de inicios de octubre), aunque con sesgo mixto y volumen navideno. Cierres: Dow +0.45% (49,799.83), S&P 500 +0.66% (7,349.16), Nasdaq +0.52% (25,017.28); el S&P queda ~6% de su maximo tras casi caer 12% la semana pasada. De fondo, tasas al alza (Treasury a 10a ~5.01%) y crudo mas firme (Brent +0.7% a ~$90.61), con la Fed aun preocupada por la inflacion (varios miembros ven al menos dos alzas en 2027). PROTAGONISTA: VISTRA +6.5% tras informar que estudia sumar energia NUCLEAR en su planta de Shippingport (Pensilvania), con electricidad potencialmente para Amazon; arrastro al complejo nuclear (X-Energy +9.3%). En chips, jornada deslucida: NVIDIA apenas +0.2% (vaiven) bajo el escrutinio del Congreso por si sus chips llegaron a China —el Senado aprobo por unanimidad restringir el flujo de chips de IA avanzada a adversarios—, Broadcom +2.4%, AMD -1.5%, Micron -0.8%. Anthropic -4.2% en su primer dia en el Nasdaq-100 (tras un rally de 6 sesiones); GM +7.4% (entro al Nasdaq-100, la mejor del S&P). Fuerza en Asia por IA (Kospi +2.7%, lectura cruzada para Samsung). Barrido de opciones IBKR (40 emisoras, Samsung sin opciones): SOLO OKLO cruzo el umbral (volumen de calls ~2.04x su promedio, montada en el rebote nuclear); notables sin llegar a 2x: WYFI ~1.87x, SMR ~1.70x, VST ~1.50x, FSLR ~1.44x, GOOGL ~1.31x. Ninguna supero IV anual/HV anual >1.3. Analistas: sin cambios de rating/PT frescos y verificados en las ultimas ~48h sobre las emisoras del tablero. NOTA: el radar SEC/EDGAR se actualizo via el pipeline automatico (GitHub Actions); esta sesion no pudo alcanzar sec.gov directamente (allowlist de red).",
+ "updated": "22-dic",
+ "note": "Martes 22-dic (sesion risk-off, racha alcista rota): el complejo de chips lidera las caidas despues de que la Camara de Representantes aprobara 331-0 (el Senado ya por unanimidad) un proyecto que RESTRINGE la exportacion de chips de IA avanzada a China (obliga a incluir tecnologia de verificacion de ubicacion y endurece los controles sobre equipo de fabricacion de chips); pasa al presidente Trump. Cierres: S&P 500 -0.42% (7,349->~7,318), Nasdaq -1.08% (~24,746), Dow practicamente plano (~49,781). PROTAGONISTAS A LA BAJA: Marvell -9%+, AMD ~-5.8% ($475.64), NVIDIA ~-4.6% ($134.93; su guia 4T de ~$130,000M ya asume CERO ventas de computo DC en China), TSM ~-3% ($347), Micron ~-3% ($774, aun +166% YTD), Intel ~-4/6% (+54% YTD). Megacaps resistieron mejor (Microsoft ~plana $458.91, Alphabet ~plana). Fuera del tablero, Anthropic -7.2% ($137.85) en su segundo dia en el Nasdaq-100 (toma de utilidades + overhang de lockups de enero). BARRIDO DE OPCIONES IBKR (40 emisoras, Samsung sin opciones; umbral: volumen de calls o puts >2x su promedio, o IV anual/HV anual >1.3): NINGUNA emisora cruzo el umbral hoy (sesion pre-feriada de volumen ligero; los volumenes de opciones corrieron POR DEBAJO de sus promedios en casi todo el tablero). Notables sin llegar a 2x: WYFI calls ~1.66x, SLS puts ~1.30x, VRT puts ~1.11x, HD calls ~1.09x, FSLR calls ~0.93x. Ninguna supero IV/HV >1.3 (max NEE ~1.02, SMR ~0.90). Social: sin un surge de chatter retail claramente disparado y verificable sobre una emisora del tablero. Analistas: sin cambios de rating/PT frescos y verificados (ultimas ~48h) sobre las emisoras del tablero. NOTA: el radar SEC/EDGAR no pudo actualizarse en esta sesion (la red de la sesion no alcanza sec.gov por allowlist); se conserva el radar.json previo (actualizado por el pipeline de GitHub Actions).",
  "tickers": {
   "NVDA": {
    "trend": "Montana rusa con el 'AI trade' y el overhang regulatorio (Congreso/exportaciones a China, pesquisas): salto ~+11.75% el 17-dic con las esperanzas de cooperacion EEUU-China; el 18-dic abrio en rojo (-1.6%) por el testimonio de Lutnick y un reporte del NYT sobre su lobby, pero recupero. Aun pierde fuerte en el ano.",
    "peak": "23-nov: ~+31.5% (~$165) por la reincorporacion de Jensen Huang como CEO",
    "news": [
+    {
+     "t": "Martes 22-dic: CAE ~4.6% (a ~$134.93), liderando a la baja el complejo de chips. La Camara de Representantes aprobo 331-0 (el Senado ya por unanimidad) un proyecto que restringe la exportacion de chips de IA avanzada a China (exige verificacion de ubicacion); pasa al presidente Trump. Su guia de ~$130,000M para el 4T ya asume CERO ventas de computo para data centers en China.",
+     "s": "The Motley Fool / 24-7 Wall St.",
+     "d": "22-dic",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/"
+    },
     {
      "t": "Lunes 21-dic: jornada de vaiven, cierra apenas ~+0.2%. Sigue bajo el escrutinio del Congreso por si sus chips avanzados llegaron a China; el Senado aprobo POR UNANIMIDAD una ley para restringir el flujo de chips de IA avanzada a adversarios extranjeros. El complejo de semis quedo mixto (Broadcom +2.4%, AMD -1.5%).",
      "s": "BNN Bloomberg / AP",
@@ -17,12 +23,6 @@
      "s": "Schwab / Eurasia Business News",
      "d": "18-dic",
      "u": "https://www.schwab.com/learn/story/stock-market-update-open"
-    },
-    {
-     "t": "Se dispara ~+11.75% (a ~$137.77), el mayor motor del rally de chips, por el optimismo de cooperacion EEUU-China en semiconductores y el testimonio tranquilizador del secretario de Comercio Lutnick ante el Senado. Persisten los riesgos legales/regulatorios de fondo.",
-     "s": "Eurasia Business News / 24-7 Wall St.",
-     "d": "17-dic",
-     "u": "https://eurasiabusinessnews.com/2026/12/17/stock-market-today-december-17-2026-nasdaq-jumps-almost-4-as-chip-rally-powers-wall-street/"
     }
    ]
   },
@@ -30,6 +30,12 @@
    "trend": "run-up al 3T (15-oct), 'N2/2nm', capacidad reservada, lectura cruzada con superciclo de memoria",
    "peak": "Dias de earnings",
    "news": [
+    {
+     "t": "Martes 22-dic: retrocede ~3% (a ~$347.09) con el selloff de semiconductores por los nuevos controles de exportacion de chips de IA a China; fabrica los aceleradores de NVIDIA y AMD.",
+     "s": "24-7 Wall St.",
+     "d": "22-dic",
+     "u": "https://247wallst.com/investing/2026/12/22/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-12/"
+    },
     {
      "t": "Sube con el complejo de semis en la fuerte sesion alcista (SOX ~+6%) por las esperanzas de cooperacion EEUU-China en chips.",
      "s": "The Motley Fool",
@@ -41,12 +47,6 @@
      "s": "The Motley Fool",
      "d": "16-dic",
      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
-    },
-    {
-     "t": "Jornada mixta de semis en un mercado a la baja (S&P -1.30%, Dow -786 pts, -1.62%): NVIDIA cae a minimo de 52 semanas mientras AMD (+1.8%) y Broadcom (+0.5%) suben; TSM cotiza con el complejo de chips.",
-     "s": "The Company Chronicle",
-     "d": "15-dic",
-     "u": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
     }
    ]
   },
@@ -54,6 +54,12 @@
    "trend": "UBS reafirma Buy antes del 3T, demanda EUV para IA/HBM satura capacidad",
    "peak": "Dias de earnings y noticias de China",
    "news": [
+    {
+     "t": "Martes 22-dic: cotiza a la baja con el equipo de semiconductores; el proyecto aprobado en la Camara tambien endurece los controles sobre equipo de fabricacion de chips (golpea a los fabricantes de herramientas del sector).",
+     "s": "24-7 Wall St.",
+     "d": "22-dic",
+     "u": "https://247wallst.com/investing/2026/12/22/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-12/"
+    },
     {
      "t": "Avanza con el equipo de semiconductores/EUV en el rally del sector impulsado por el deshielo comercial EEUU-China.",
      "s": "The Motley Fool",
@@ -65,12 +71,6 @@
      "s": "Invezz",
      "d": "16-dic",
      "u": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/"
-    },
-    {
-     "t": "Acompana al complejo de semis/EUV en la caida general del 15-dic (los 11 sectores del S&P en rojo), aunque AMD/Broadcom se desmarcaron al alza.",
-     "s": "The Company Chronicle",
-     "d": "15-dic",
-     "u": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
     }
    ]
   },
@@ -78,6 +78,12 @@
    "trend": "Reporte bajista de Hunterbrook (19-nov) sobre financiamiento a clientes y riesgo China; de fondo, el upgrade de Oppenheimer (PT $600) y la seleccion por Google Cloud. Alta volatilidad diaria con el 'AI trade'.",
    "peak": "20-nov: -13.26% (segundo dia, ~-20% en dos dias) por el reporte corto de Hunterbrook",
    "news": [
+    {
+     "t": "Martes 22-dic: CAE ~5.8% (a ~$475.64), de las mas castigadas del complejo de chips tras aprobar la Camara (331-0) los nuevos controles de exportacion de chips de IA a China.",
+     "s": "24-7 Wall St.",
+     "d": "22-dic",
+     "u": "https://247wallst.com/investing/2026/12/22/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-12/"
+    },
     {
      "t": "Lunes 21-dic: baja ~1.5%, rezagada en una sesion de chips mixta (Broadcom +2.4%, NVIDIA ~plana) mientras el mercado general extendia su racha alcista a la cuarta sesion.",
      "s": "BNN Bloomberg / AP",
@@ -89,12 +95,6 @@
      "s": "Eurasia Business News / FXLeaders",
      "d": "17-dic",
      "u": "https://eurasiabusinessnews.com/2026/12/17/stock-market-today-december-17-2026-nasdaq-jumps-almost-4-as-chip-rally-powers-wall-street/"
-    },
-    {
-     "t": "Salta ~+9% (a ~$457), uno de los grandes motores del rebote de chips. Qualcomm +6% y el SOX ~+7% con las esperanzas de mayores exportaciones de chips a China.",
-     "s": "Invezz / The Motley Fool",
-     "d": "16-dic",
-     "u": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/"
     }
    ]
   },
@@ -102,6 +102,12 @@
    "trend": "Reporto el 3T FY2026 (ingresos record ~$3,160M, guia al alza) pero la accion CAE ~4-7% el 2-dic por la dilucion de la compra de Lumentum y un downgrade de analistas. Morgan Stanley ya habia recortado el PT a $196 (30-nov).",
    "peak": "2-dic: ~-4/-7% (reaccion a resultados); 1-dic: +6.03% a $153.67 (run-up a resultados)",
    "news": [
+    {
+     "t": "Martes 22-dic: CAE mas de 9%, de las peores del complejo de semiconductores en el selloff por los nuevos controles de exportacion de chips de IA a China.",
+     "s": "24-7 Wall St.",
+     "d": "22-dic",
+     "u": "https://247wallst.com/investing/2026/12/22/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-12/"
+    },
     {
      "t": "Rebota con fuerza dentro del rally de semiconductores; sigue de las de mejor desempeno YTD del tablero.",
      "s": "The Motley Fool",
@@ -113,12 +119,6 @@
      "s": "The Motley Fool",
      "d": "16-dic",
      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
-    },
-    {
-     "t": "Acompana al complejo de semis en la jornada bajista del 15-dic; NVIDIA marca nuevo minimo mientras AMD/Broadcom suben.",
-     "s": "The Company Chronicle",
-     "d": "15-dic",
-     "u": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
     }
    ]
   },
@@ -126,6 +126,12 @@
    "trend": "'Intel government stake', alianza con Oracle (Xeon/X14), '18A', 'turnaround'",
    "peak": "Resultados 29-oct (AMC): -18%",
    "news": [
+    {
+     "t": "Martes 22-dic: baja ~4-6% con el complejo de chips tras la aprobacion en la Camara (331-0) de los controles de exportacion de chips de IA a China; pese a ello acumula ~+54% en el ano.",
+     "s": "24-7 Wall St.",
+     "d": "22-dic",
+     "u": "https://247wallst.com/investing/2026/12/22/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-12/"
+    },
     {
      "t": "Viernes 18-dic: baja ~2% junto con otros chips (CoreWeave, Lumentum, Arm) por el temor a que el Congreso vote una extension de los controles de exportacion de semiconductores; el resto del mercado subio.",
      "s": "Schwab",
@@ -137,12 +143,6 @@
      "s": "The Motley Fool",
      "d": "17-dic",
      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/"
-    },
-    {
-     "t": "Sube ~+5% (a ~$54) con el rebote de chips y las esperanzas de exportaciones a China; acumula ~+46% en el ano, de las mas fuertes del grupo.",
-     "s": "The Motley Fool",
-     "d": "16-dic",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
     }
    ]
   },
@@ -175,6 +175,12 @@
    "peak": "18-dic: ~-8% (sell the news tras Q1 record); 17-dic Q1 FY2027 record pero -5/6% en el after-hours; 16-dic ~+8% por el acuerdo con Apple",
    "news": [
     {
+     "t": "Martes 22-dic: cae ~3% (a ~$773.92) con el complejo de chips por los nuevos controles de exportacion a China; aun acumula ~+166% en el ano.",
+     "s": "24-7 Wall St.",
+     "d": "22-dic",
+     "u": "https://247wallst.com/investing/2026/12/22/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-12/"
+    },
+    {
      "t": "Lunes 21-dic: cede ~0.8%, digiriendo aun la reaccion 'sell the news' a su Q1 FY2027 record del jueves; el complejo de memoria se estabiliza tras el desplome del viernes.",
      "s": "BNN Bloomberg / AP",
      "d": "21-dic",
@@ -185,12 +191,6 @@
      "s": "Finexus / Schwab",
      "d": "18-dic",
      "u": "https://api.finexus.net/api/news/earnings/139664/html"
-    },
-    {
-     "t": "Cierra ~+7.2% ($859.81) y DESPUES DEL CIERRE reporta un Q1 FY2027 RECORD: ingresos $63.61B (vs ~$62B est.), BPA ajustado $39.93, guia Q2 ~$68B, margen bruto ~87%, recompra +$36B y HBM 'agotada' para 2027; pese al beat, la accion CAE ~5-6% en el after-hours ('sell the news', guia solo algo sobre el consenso).",
-     "s": "FXLeaders / 24-7 Wall St.",
-     "d": "17-dic",
-     "u": "https://www.fxleaders.com/news/2026/12/17/micron-tops-estimates-as-revenue-soars-but-mu-dives-after-earnings/"
     }
    ]
   },
@@ -257,6 +257,12 @@
    "peak": "Resultados 28-oct (AMC): Azure +48%",
    "news": [
     {
+     "t": "Martes 22-dic: practicamente plana (~+0.03%, a ~$458.91), resistiendo mejor que el complejo de chips en la jornada de aversion al riesgo.",
+     "s": "The Motley Fool",
+     "d": "22-dic",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/"
+    },
+    {
      "t": "Rebota ~+4.5% con las megacaps tecnologicas en la mejor sesion del mercado.",
      "s": "The Motley Fool",
      "d": "17-dic",
@@ -267,12 +273,6 @@
      "s": "The Motley Fool",
      "d": "16-dic",
      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
-    },
-    {
-     "t": "Cae con big tech en la jornada bajista del 15-dic (Nasdaq -0.87%); el sector tecnologico del S&P entro en 'bear market' (-20%, segun Ameriprise) tras el nucleo caliente del PPI.",
-     "s": "The Company Chronicle / vistapglobal",
-     "d": "15-dic",
-     "u": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
     }
    ]
   },
@@ -280,6 +280,12 @@
    "trend": "Salto +7.35% el 30-nov por planes de buscador con IA y liderazgo en gasto de modelos (OpenRouter); Berkshire revelo posicion (~$4.3B) en su 13F; 'Gemini 3', TPU de Google, debate de gasto en IA",
    "peak": "30-nov: +7.35% (uno de los grandes ganadores) por mejoras de buscador con IA",
    "news": [
+    {
+     "t": "Martes 22-dic: cierra practicamente plana (~-0.1%, a ~$290) en una sesion de caidas lideradas por los semiconductores.",
+     "s": "The Motley Fool",
+     "d": "22-dic",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/"
+    },
     {
      "t": "Sube ~+4.7%, de las megacaps mas fuertes en el rally amplio del mercado.",
      "s": "The Motley Fool",
@@ -291,12 +297,6 @@
      "s": "The Motley Fool",
      "d": "16-dic",
      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
-    },
-    {
-     "t": "Baja con big tech en la caida general del 15-dic (los 11 sectores del S&P en rojo); la tecnologia quedo entre los sectores mas castigados en la semana.",
-     "s": "vistapglobal",
-     "d": "15-dic",
-     "u": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
     }
    ]
   },
