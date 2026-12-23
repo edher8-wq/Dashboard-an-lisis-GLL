@@ -2,6 +2,20 @@
  "updated": "23-dic",
  "source": "SEC EDGAR",
  "tickers": {
+  "TSM": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "23-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000883/0001046179-26-000883-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "23-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000882/0001046179-26-000882-index.htm"
+   }
+  ],
   "MRVL": [
    {
     "type": "Form 4",
