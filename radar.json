@@ -2,6 +2,14 @@
  "updated": "23-dic",
  "source": "SEC EDGAR",
  "tickers": {
+  "META": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "23-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/0000950103-26-019780-index.htm"
+   }
+  ],
   "TSM": [
    {
     "type": "Form 4",
@@ -70,6 +78,14 @@
     "u": "https://www.sec.gov/Archives/edgar/data/106040/000126682426000298/0001266824-26-000298-index.htm"
    }
   ],
+  "CRWV": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "23-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000504/0001769628-26-000504-index.htm"
+   }
+  ],
   "SPCX": [
    {
     "type": "Form 4",
@@ -79,6 +95,12 @@
    }
   ],
   "WYFI": [
+   {
+    "type": "8-K",
+    "t": "8-K: Otros eventos relevantes; Estados financieros/anexos",
+    "d": "23-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026132512/0001213900-26-132512-index.htm"
+   },
    {
     "type": "8-K",
     "t": "8-K: Deuda/obligacion material; Regulation FD (divulgacion); Estados financieros/anexos",
