@@ -1,5 +1,5 @@
 {
- "updated": "22-dic",
+ "updated": "23-dic",
  "source": "SEC EDGAR",
  "tickers": {
   "MRVL": [
@@ -64,6 +64,14 @@
     "u": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926139807/0001104659-26-139807-index.htm"
    }
   ],
+  "WYFI": [
+   {
+    "type": "8-K",
+    "t": "8-K: Deuda/obligacion material; Regulation FD (divulgacion); Estados financieros/anexos",
+    "d": "22-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026131969/0001213900-26-131969-index.htm"
+   }
+  ],
   "PLTR": [
    {
     "type": "Form 4",
@@ -72,7 +80,33 @@
     "u": "https://www.sec.gov/Archives/edgar/data/1321655/000182394026000016/0001823940-26-000016-index.htm"
    }
   ],
+  "APP": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "22-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1751008/000120918926000011/0001209189-26-000011-index.htm"
+   }
+  ],
   "MSTR": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "22-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526506821/0001193125-26-506821-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "22-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526506825/0001193125-26-506825-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "22-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526506818/0001193125-26-506818-index.htm"
+   },
    {
     "type": "8-K",
     "t": "8-K: Regulation FD (divulgacion); Otros eventos relevantes",
@@ -80,7 +114,27 @@
     "u": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/0001193125-26-504333-index.htm"
    }
   ],
+  "CEG": [
+   {
+    "type": "8-K",
+    "t": "8-K: Otros eventos relevantes",
+    "d": "22-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/0001868275-26-000134-index.htm"
+   }
+  ],
   "VST": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "22-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1692819/000170363426000010/0001703634-26-000010-index.htm"
+   },
+   {
+    "type": "8-K",
+    "t": "8-K: Otros eventos relevantes",
+    "d": "22-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/0001140361-26-049274-index.htm"
+   },
    {
     "type": "8-K",
     "t": "8-K: Regulation FD (divulgacion); Estados financieros/anexos",
@@ -89,6 +143,12 @@
    }
   ],
   "OKLO": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "22-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000043/0002146790-26-000043-index.htm"
+   },
    {
     "type": "Form 4",
     "t": "Form 4",
