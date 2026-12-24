@@ -1,5 +1,5 @@
 {
- "updated": "23-dic",
+ "updated": "24-dic",
  "source": "SEC EDGAR",
  "tickers": {
   "META": [
@@ -30,6 +30,14 @@
     "t": "Form 4",
     "d": "21-dic",
     "u": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026080638/0001628280-26-080638-index.htm"
+   }
+  ],
+  "MU": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "23-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/723125/000135411626000004/0001354116-26-000004-index.htm"
    }
   ],
   "SNDK": [
