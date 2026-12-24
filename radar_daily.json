@@ -1,6 +1,15 @@
 {
- "updated": "23-dic",
+ "updated": "24-dic",
  "source": "IBKR opciones + social + analistas",
- "note": "Miercoles 23-dic (sesion de rebote risk-ON; segunda sesion seguida de volumen pre-feriada ligero). Barrido de opciones IBKR sobre 40 emisoras (Samsung sin opciones; umbral: volumen de calls o puts >2x su promedio, o IV anual/HV anual >1.3): NINGUNA emisora cruzo el umbral hoy. Con el rebote de bajo volumen previo a Navidad, los volumenes de opciones corrieron POR DEBAJO de sus promedios en casi todo el tablero. Notables sin llegar a 2x: WYFI calls ~1.58x (1,303 vs ~826), SPCX calls ~1.55x (1.05M vs ~677k) y puts ~1.11x, OKLO calls ~1.22x, NOW puts ~1.18x (sesgo de cobertura), SLS puts ~1.02x. Ninguna supero IV anual/HV anual >1.3 (la volatilidad realizada sigue elevada; el ratio mas alto fue NEE ~0.98 y SMR ~0.93). Social: sin un surge de chatter retail claramente disparado y verificable sobre una emisora concreta del tablero. Analistas: sin cambios de rating o precio objetivo frescos y verificados (ultimas ~48h) sobre las emisoras del tablero (las llamadas recientes localizadas resultaron ser de fechas previas).",
- "tickers": {}
+ "note": "Jueves 24-dic (sesion ACORTADA de Nochebuena; volumenes muy ligeros). Barrido de opciones IBKR sobre 40 emisoras (Samsung sin opciones; umbral: volumen de calls o puts >2x su promedio, o IV anual/HV anual >1.3): NINGUNA emisora cruzo el umbral hoy. Con la sesion feriada de medio dia, casi todos los volumenes de opciones corrieron MUY por debajo de sus promedios. Notables sin llegar a 2x: MSTR calls ~1.23x, WYFI puts ~1.14x, SMR calls ~1.08x. El ratio IV anual/HV anual mas alto fue NEE ~0.98 y HIMS ~0.95 (ninguno >1.3; la volatilidad realizada sigue elevada). Social: sin un surge de chatter retail claramente disparado y verificable sobre una emisora concreta del tablero (el BTC +4% animo a MSTR/COIN, pero sin dato de chatter verificado). Analistas: AMD — Mizuho (V. Rakesh) subio su precio objetivo a $620 desde $610 (mantiene Outperform) el 22-dic; sin otros cambios de rating o PT frescos y verificados en ~48h sobre las emisoras del tablero.",
+ "tickers": {
+  "AMD": [
+   {
+    "type": "Analista",
+    "t": "Mizuho (V. Rakesh) sube el precio objetivo a $620 desde $610 (mantiene Outperform)",
+    "d": "22-dic",
+    "u": "https://stocktwits.com/news-articles/markets/equity/amd-stock-draws-higher-target-from-mizuho-on-ai-server-strength-while-lrcx-smci-see-sharp-price-cuts/cNdhmgxRaI2"
+   }
+  ]
+ }
 }
