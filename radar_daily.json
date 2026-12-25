@@ -1,15 +1,6 @@
 {
- "updated": "24-dic",
+ "updated": "25-dic",
  "source": "IBKR opciones + social + analistas",
- "note": "Jueves 24-dic (sesion ACORTADA de Nochebuena; volumenes muy ligeros). Barrido de opciones IBKR sobre 40 emisoras (Samsung sin opciones; umbral: volumen de calls o puts >2x su promedio, o IV anual/HV anual >1.3): NINGUNA emisora cruzo el umbral hoy. Con la sesion feriada de medio dia, casi todos los volumenes de opciones corrieron MUY por debajo de sus promedios. Notables sin llegar a 2x: MSTR calls ~1.23x, WYFI puts ~1.14x, SMR calls ~1.08x. El ratio IV anual/HV anual mas alto fue NEE ~0.98 y HIMS ~0.95 (ninguno >1.3; la volatilidad realizada sigue elevada). Social: sin un surge de chatter retail claramente disparado y verificable sobre una emisora concreta del tablero (el BTC +4% animo a MSTR/COIN, pero sin dato de chatter verificado). Analistas: AMD — Mizuho (V. Rakesh) subio su precio objetivo a $620 desde $610 (mantiene Outperform) el 22-dic; sin otros cambios de rating o PT frescos y verificados en ~48h sobre las emisoras del tablero.",
- "tickers": {
-  "AMD": [
-   {
-    "type": "Analista",
-    "t": "Mizuho (V. Rakesh) sube el precio objetivo a $620 desde $610 (mantiene Outperform)",
-    "d": "22-dic",
-    "u": "https://stocktwits.com/news-articles/markets/equity/amd-stock-draws-higher-target-from-mizuho-on-ai-server-strength-while-lrcx-smci-see-sharp-price-cuts/cNdhmgxRaI2"
-   }
-  ]
- }
+ "note": "Viernes 25-dic: MERCADO CERRADO por Navidad (reabre el lunes 28-dic); no hubo sesion de opciones hoy. Barrido de opciones IBKR sobre 40 emisoras (Samsung sin opciones; umbral: volumen de calls o puts hoy >2x su promedio, o IV anual/HV anual >1.3): con el mercado cerrado, el volumen de opciones 'de hoy' fue CERO en las 40 emisoras, por lo que NINGUNA cruza el umbral de volumen. El ratio IV anual/HV anual mas alto fue NOW ~1.03 y NEE ~1.03 (ninguno >1.3; luego HIMS ~0.95, y CCJ/COIN/UBER/FSLR/SMR/HD ~0.84-0.86). Social: sin un surge de chatter retail claramente disparado y verificable sobre una emisora concreta del tablero durante el feriado. Analistas: sin cambios de rating o PT sell-side frescos y verificados en ~48h sobre las emisoras del tablero (el AMD Mizuho PT $620 fue el 22-dic, ya fuera de la ventana de ~48h; circulo via agregadores un upgrade de Zacks Research a MRVL -modelo cuantitativo, sin precio objetivo- que no se pudo verificar de forma fiable). Sin senales de radar hoy por el feriado.",
+ "tickers": {}
 }
