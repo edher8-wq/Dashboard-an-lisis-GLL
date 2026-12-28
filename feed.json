@@ -1,11 +1,17 @@
 {
- "updated": "25-dic",
- "note": "Viernes 25-dic: MERCADO CERRADO por Navidad (NYSE/Nasdaq cerrados; reabre el lunes 28-dic). Resumen de la ultima sesion (jueves 24-dic, media sesion de Nochebuena, cierre 1pm ET): 'Santa Claus rally' con S&P 500 +0.71%, Dow +0.86% y Nasdaq +0.63%, aunque el indice de semiconductores (SOX) cayo ~-0.90% (Wall Street sube con Santa pero los chips resbalan). Catalizador: el presidente Trump dijo que SI firmaria la ley -ya aprobada por el Congreso- que restringe la exportacion de chips de IA avanzada a China; China amenaza con represalias (tierras raras). NVDA reboto (~+0.7% a ~$141.83) ayudada por el reporte del NYT de que SpaceX podria comprar ~$250,000M en chips de NVIDIA en 2027 (ni NVDA ni SpaceX lo confirmaron; el NYT reporta ademas descuentos y acceso prioritario para SpaceX); AMD cayo ~-1.3%. La cripto siguio operando en el feriado: el Bitcoin rebota ~+6% a ~$49,800, impulsando a MSTR (~+7% intradia, +23% en la semana; Saylor siguio comprando BTC) y COIN. WYFI sigue bajo presion tras registrar una colocacion/shelf de hasta $500M y recortar su guia de ingresos de nube. Volumenes muy ligeros por el feriado.",
+ "updated": "28-dic",
+ "note": "Lunes 28-dic: el mercado REABRIO tras el feriado de Navidad (cerro el vie 25). Jornada de aversion al riesgo con los chips a la baja: Trump DEJO que la ley que restringe la exportacion de chips de IA avanzada a China se convirtiera en ley SIN firmarla (revirtiendo su mensaje del 24-dic de que SI la firmaria); la ley prohibe la venta de chips Blackwell a China y entra en vigor el 1-ene. NVDA cayo ~2.2-2.5% (a ~$138), MU ~3.3% (~$734.92), SNDK ~4% (~$84), AMD ~1.7% y CoreWeave ~5%; ASML reboto ~2.7% (~$1,380.93) desde sobreventa. El Pentagono ademas retiro a CXMT (memoria china) de su lista de empresas ligadas al Ejercito chino, presionando a Micron/SK Hynix. En lo geopolitico, EEUU lanzo un ataque contra una instalacion militar y astillero en La Habana (Trump: eliminar el programa de drones/misiles de Cuba); aerolineas cayeron >2% y las tierras raras saltaron (USAR +9%, MP Materials +4%). La cripto retrocedio: Bitcoin ~$48,715 (-1.8%, ~-45% YTD), MSTR ~-4% (pauso su racha de 8 semanas comprando BTC y recompro $243M en preferentes) y COIN ~-4.3%. Indices con caidas modestas: S&P 500 -0.16% (7,418.97), Dow -0.11% (50,481.92), Nasdaq -0.38% (25,090.63). Volumenes ligeros por la semana de fiestas.",
  "tickers": {
   "NVDA": {
-   "trend": "Montana rusa con el 'AI trade' y el overhang regulatorio: Trump dijo el 24-dic que SI firmara la ley que restringe la exportacion de chips de IA a China; siguen pesquisas (SEC). El 24-dic surge un reporte del NYT de que SpaceX compraria ~$250,000M en chips de NVIDIA en 2027 (sin confirmar). Aun pierde fuerte en el ano.",
+   "trend": "Montana rusa con el 'AI trade' y el overhang regulatorio: Trump DEJO que la ley que restringe la exportacion de chips de IA a China se convirtiera en ley SIN firmarla (28-dic); prohibe los chips Blackwell a China, en vigor el 1-ene. Siguen pesquisas (SEC) y el reporte -sin confirmar- del NYT de que SpaceX compraria ~$250,000M en chips de NVIDIA en 2027. Aun pierde fuerte en el ano (~-34% YTD).",
    "peak": "23-nov: ~+31.5% (~$165) por la reincorporacion de Jensen Huang como CEO",
    "news": [
+    {
+     "t": "Lunes 28-dic: CAE ~2.2-2.5% (a ~$138), liderando a la baja el complejo de chips al reabrir el mercado. Trump DEJO que la ley que restringe la exportacion de chips de IA avanzada a China se convirtiera en ley SIN firmarla; prohibe la venta de chips Blackwell a China y entra en vigor el 1-ene. Su guia de ~$130,000M ya asume CERO ingresos de computo para data centers en China (~9.5% de ingresos del 3T venian de China/Hong Kong).",
+     "s": "Premarket Daily / Yahoo Finance",
+     "d": "28-dic",
+     "u": "https://premarketdaily.com/2026/12/28/nvidia-slips-2-5-before-the-bell-as-trump-lets-china-chip-bill-become-law/"
+    },
     {
      "t": "Jueves 24-dic (sesion acortada de Nochebuena): REBOTA ~+0.7% (a ~$141.83), liderando entre los chips. Un reporte del NYT indica que SpaceX podria comprar ~$250,000M en chips de IA de NVIDIA en 2027 (ni NVDA ni SpaceX lo confirmaron). La ganancia se modero tras decir Trump que SI firmara la ley que restringe la exportacion de chips de IA avanzada a China.",
      "s": "The Motley Fool / StockTitan",
@@ -17,12 +23,6 @@
      "s": "StockTitan / The Company Chronicle",
      "d": "23-dic",
      "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
-    },
-    {
-     "t": "Martes 22-dic: CAE ~4.6% (a ~$134.93), liderando a la baja el complejo de chips. La Camara de Representantes aprobo 331-0 (el Senado ya por unanimidad) un proyecto que restringe la exportacion de chips de IA avanzada a China (exige verificacion de ubicacion); pasa al presidente Trump. Su guia de ~$130,000M para el 4T ya asume CERO ventas de computo para data centers en China.",
-     "s": "The Motley Fool / 24-7 Wall St.",
-     "d": "22-dic",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/"
     }
    ]
   },
@@ -55,6 +55,12 @@
    "peak": "Dias de earnings y noticias de China",
    "news": [
     {
+     "t": "Lunes 28-dic: REBOTA ~2.7% (a ~$1,380.93), a contracorriente del selloff de chips, descrito como un rebote desde niveles de sobreventa.",
+     "s": "Everhint",
+     "d": "28-dic",
+     "u": "https://www.everhint.com/stock-market-news-december-28-2026-morning-update-last-12-hours-pacific-time/"
+    },
+    {
      "t": "Miercoles 23-dic: avanza ~1.9% (a ~$1,375) con el equipo de semiconductores/EUV en la sesion de rebote de chips.",
      "s": "The Company Chronicle",
      "d": "23-dic",
@@ -65,12 +71,6 @@
      "s": "24-7 Wall St.",
      "d": "22-dic",
      "u": "https://247wallst.com/investing/2026/12/22/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-12/"
-    },
-    {
-     "t": "Avanza con el equipo de semiconductores/EUV en el rally del sector impulsado por el deshielo comercial EEUU-China.",
-     "s": "The Motley Fool",
-     "d": "17-dic",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/"
     }
    ]
   },
@@ -78,6 +78,12 @@
    "trend": "Reporte bajista de Hunterbrook (19-nov) sobre financiamiento a clientes y riesgo China; de fondo, el upgrade de Oppenheimer (PT $600) y la seleccion por Google Cloud. Alta volatilidad diaria con el 'AI trade'.",
    "peak": "20-nov: -13.26% (segundo dia, ~-20% en dos dias) por el reporte corto de Hunterbrook",
    "news": [
+    {
+     "t": "Lunes 28-dic: CAE ~1.7% en el selloff de semiconductores al reabrir el mercado tras Navidad, luego de que Trump dejara que la ley de restriccion de exportacion de chips de IA a China entrara en vigor sin su firma.",
+     "s": "Everhint",
+     "d": "28-dic",
+     "u": "https://www.everhint.com/stock-market-news-december-28-2026-morning-update-last-12-hours-pacific-time/"
+    },
     {
      "t": "Jueves 24-dic: CAE ~-1.3% (a ~$481.10), rezagada mientras el SOX bajo -0.90% por la ley de exportacion de chips de IA a China que Trump dijo que firmara. (El 22-dic Mizuho habia subido su precio objetivo a $620 desde $610, manteniendo Outperform.)",
      "s": "StockTitan / Stocktwits",
@@ -89,12 +95,6 @@
      "s": "StockTitan",
      "d": "23-dic",
      "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
-    },
-    {
-     "t": "Martes 22-dic: CAE ~5.8% (a ~$475.64), de las mas castigadas del complejo de chips tras aprobar la Camara (331-0) los nuevos controles de exportacion de chips de IA a China.",
-     "s": "24-7 Wall St.",
-     "d": "22-dic",
-     "u": "https://247wallst.com/investing/2026/12/22/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-12/"
     }
    ]
   },
@@ -127,6 +127,12 @@
    "peak": "Resultados 29-oct (AMC): -18%",
    "news": [
     {
+     "t": "Lunes 28-dic: abre a la baja con el complejo de chips (junto con AMD, Oracle y Broadcom) tras entrar en vigor -sin la firma de Trump- la ley de restriccion de exportacion de chips de IA a China.",
+     "s": "Yahoo Finance",
+     "d": "28-dic",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    },
+    {
      "t": "Miercoles 23-dic: sube ~2% (a ~$58) con el rebote de chips; mantiene uno de los mejores desempenos YTD del tablero (~+54%).",
      "s": "The Company Chronicle",
      "d": "23-dic",
@@ -137,12 +143,6 @@
      "s": "24-7 Wall St.",
      "d": "22-dic",
      "u": "https://247wallst.com/investing/2026/12/22/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-12/"
-    },
-    {
-     "t": "Viernes 18-dic: baja ~2% junto con otros chips (CoreWeave, Lumentum, Arm) por el temor a que el Congreso vote una extension de los controles de exportacion de semiconductores; el resto del mercado subio.",
-     "s": "Schwab",
-     "d": "18-dic",
-     "u": "https://www.schwab.com/learn/story/stock-market-update-open"
     }
    ]
   },
@@ -175,6 +175,12 @@
    "peak": "18-dic: ~-8% (sell the news tras Q1 record); 17-dic Q1 FY2027 record pero -5/6% en el after-hours; 16-dic ~+8% por el acuerdo con Apple",
    "news": [
     {
+     "t": "Lunes 28-dic: CAE ~3.3% (a ~$734.92) por los nuevos controles de exportacion de chips a China Y porque el Pentagono retiro a CXMT (fabricante chino de memoria) de su lista de empresas ligadas al Ejercito chino, reavivando el temor competitivo.",
+     "s": "Everhint / Yahoo Finance",
+     "d": "28-dic",
+     "u": "https://www.everhint.com/stock-market-news-december-28-2026-morning-update-last-12-hours-pacific-time/"
+    },
+    {
      "t": "Miercoles 23-dic: cede ~0.5% (a ~$769.55), rezagada frente al rebote de chips; el complejo de memoria sigue digiriendo la reaccion 'sell the news' a su Q1 FY2027 record de la semana pasada.",
      "s": "The Company Chronicle",
      "d": "23-dic",
@@ -185,12 +191,6 @@
      "s": "24-7 Wall St.",
      "d": "22-dic",
      "u": "https://247wallst.com/investing/2026/12/22/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-12/"
-    },
-    {
-     "t": "Lunes 21-dic: cede ~0.8%, digiriendo aun la reaccion 'sell the news' a su Q1 FY2027 record del jueves; el complejo de memoria se estabiliza tras el desplome del viernes.",
-     "s": "BNN Bloomberg / AP",
-     "d": "21-dic",
-     "u": "https://bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october"
     }
    ]
   },
@@ -198,6 +198,12 @@
    "trend": "Favorita retail del 'supercycle' de memoria (subidas parabolicas por escasez DRAM/NAND y demanda de IA; lider YTD del tablero), pero el 18-dic CAYO ~9% por simpatia con la guia floja de Micron (temor de pico del ciclo).",
    "peak": "18-dic: ~-9% (simpatia con la guia de Micron); 16-dic ~+12.6% (~$92.7), maximos",
    "news": [
+    {
+     "t": "Lunes 28-dic: CAE ~4.0% (a ~$84) por el temor a las restricciones de exportacion de chips a China; de las mas castigadas del complejo de memoria/almacenamiento al reabrir el mercado.",
+     "s": "Everhint",
+     "d": "28-dic",
+     "u": "https://www.everhint.com/stock-market-news-december-28-2026-morning-update-last-12-hours-pacific-time/"
+    },
     {
      "t": "Miercoles 23-dic: sube ~1.4% (a ~$87.54) con el complejo de memoria/almacenamiento en la sesion de rebote.",
      "s": "The Company Chronicle",
@@ -209,12 +215,6 @@
      "s": "Finexus / Schwab",
      "d": "18-dic",
      "u": "https://api.finexus.net/api/news/earnings/139664/html"
-    },
-    {
-     "t": "Extiende el rally parabolico de memoria/almacenamiento (Seagate ~+11.1%) en la segunda sesion alcista de chips; sigue como lider YTD del tablero.",
-     "s": "Eurasia Business News",
-     "d": "17-dic",
-     "u": "https://eurasiabusinessnews.com/2026/12/17/stock-market-today-december-17-2026-nasdaq-jumps-almost-4-as-chip-rally-powers-wall-street/"
     }
    ]
   },
@@ -281,6 +281,12 @@
    "peak": "30-nov: +7.35% (uno de los grandes ganadores) por mejoras de buscador con IA",
    "news": [
     {
+     "t": "Lunes 28-dic: CAE ~1.4% (sin catalizador especifico de la empresa) en una sesion de aversion al riesgo liderada por la debilidad de chips y megacaps.",
+     "s": "Everhint",
+     "d": "28-dic",
+     "u": "https://www.everhint.com/stock-market-news-december-28-2026-morning-update-last-12-hours-pacific-time/"
+    },
+    {
      "t": "Jueves 24-dic (sesion acortada): avanza ~+1.3% (a ~$289.20) con las megacaps en el rally de Papa Noel.",
      "s": "The Motley Fool",
      "d": "24-dic",
@@ -291,12 +297,6 @@
      "s": "The Company Chronicle",
      "d": "23-dic",
      "u": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
-    },
-    {
-     "t": "Martes 22-dic: cierra practicamente plana (~-0.1%, a ~$290) en una sesion de caidas lideradas por los semiconductores.",
-     "s": "The Motley Fool",
-     "d": "22-dic",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/"
     }
    ]
   },
@@ -353,6 +353,12 @@
    "peak": "16-dic: ~+14.8% (~$47.3)",
    "news": [
     {
+     "t": "Lunes 28-dic: CAE ~5%, de las mas debiles del tablero, por la debilidad de las acciones de infraestructura de IA/'neoclouds' (no por ventas a China) al reabrir el mercado.",
+     "s": "Premarket Daily",
+     "d": "28-dic",
+     "u": "https://premarketdaily.com/2026/12/28/nvidia-slips-2-5-before-the-bell-as-trump-lets-china-chip-bill-become-law/"
+    },
+    {
      "t": "Miercoles 23-dic: SE DISPARA ~7.4% (a ~$56.15), el mayor avance del tablero hoy, con el fuerte rebote de los nombres de infraestructura de IA/'neoclouds' en la sesion de riesgo-ON.",
      "s": "The Company Chronicle",
      "d": "23-dic",
@@ -363,12 +369,6 @@
      "s": "Schwab",
      "d": "18-dic",
      "u": "https://www.schwab.com/learn/story/stock-market-update-open"
-    },
-    {
-     "t": "Rebota con los nombres de infraestructura de IA/'neoclouds' en el rally de riesgo.",
-     "s": "The Motley Fool",
-     "d": "17-dic",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/"
     }
    ]
   },
@@ -568,6 +568,12 @@
    "peak": "2-dic: rebote con el BTC a $61,000; 3-dic: recaida con el BTC a ~$54,300",
    "news": [
     {
+     "t": "Lunes 28-dic: CAE ~4.3% con el selloff del Bitcoin (BTC ~$48,715, -1.8%, ~-45% YTD) al reabrir el mercado tras Navidad.",
+     "s": "Everhint",
+     "d": "28-dic",
+     "u": "https://www.everhint.com/stock-market-news-december-28-2026-morning-update-last-12-hours-pacific-time/"
+    },
+    {
      "t": "Jueves 24-dic: sube ~+3.5% (intradia) con las cripto-acciones al rebotar el Bitcoin ~+4% (a ~$49,000).",
      "s": "StockTitan",
      "d": "24-dic",
@@ -578,12 +584,6 @@
      "s": "The Company Chronicle",
      "d": "23-dic",
      "u": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
-    },
-    {
-     "t": "Se recupera con las cripto-acciones: el Bitcoin reboto a ~$46,000 tras tocar ~$42,450 el miercoles.",
-     "s": "Eurasia Business News",
-     "d": "17-dic",
-     "u": "https://eurasiabusinessnews.com/2026/12/17/stock-market-today-december-17-2026-nasdaq-jumps-almost-4-as-chip-rally-powers-wall-street/"
     }
    ]
   },
@@ -591,6 +591,12 @@
    "trend": "'Saylor', 'mNAV premium': montana rusa con el BTC; el 7-dic Strategy rebota ~+7% con el BTC (~$47,819) al desinflarse el susto de cifrado (Anthropic). Salio del indice MSCI el 2-dic.",
    "peak": "2-dic: rebote con el BTC ~$61,000 y salida del MSCI; 3-dic: recaida con el BTC a ~$54,300",
    "news": [
+    {
+     "t": "Lunes 28-dic: CAE ~4% con el Bitcoin de nuevo a la baja (~$48,715). La empresa PAUSO su racha de 8 semanas comprando Bitcoin y recompro $243M en acciones preferentes.",
+     "s": "Everhint",
+     "d": "28-dic",
+     "u": "https://www.everhint.com/stock-market-news-december-28-2026-morning-update-last-12-hours-pacific-time/"
+    },
     {
      "t": "Jueves 24-dic: sube con fuerza (~+5% intradia) con el rebote del Bitcoin (~+4% a ~$49,000); su apuesta apalancada al BTC amplifica el movimiento.",
      "s": "StockTitan",
@@ -602,12 +608,6 @@
      "s": "The Company Chronicle",
      "d": "23-dic",
      "u": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
-    },
-    {
-     "t": "Rebota con el Bitcoin (~$46,000, recuperandose desde el minimo intradia de ~$42,450 del miercoles); su apuesta apalancada al BTC amplifica el movimiento.",
-     "s": "Eurasia Business News",
-     "d": "17-dic",
-     "u": "https://eurasiabusinessnews.com/2026/12/17/stock-market-today-december-17-2026-nasdaq-jumps-almost-4-as-chip-rally-powers-wall-street/"
     }
    ]
   },
