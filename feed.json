@@ -1,11 +1,17 @@
 {
- "updated": "29-dic",
- "note": "Martes 29-dic: segunda sesion de baja; Wall Street cerro en rojo con otro retroceso de las grandes tecnologicas. S&P 500 -0.34% (7,393.40), Dow -0.05% (50,455.94), Nasdaq -0.61% (24,936.33). El liderazgo bajista lo llevo la MEMORIA: Micron se desplomo ~4.7% y arrastro al complejo (SK Hynix -3%, SanDisk >-1%) por el temor competitivo tras retirar el Pentagono a CXMT (memoria china) de su lista de empresas ligadas al Ejercito chino; de fondo sigue la ley de restriccion de exportacion de chips de IA a China en vigor el 1-ene. NVDA -1.23%, AMD ~-1%, INTC -1.6%. ALPHABET cayo -1.59% tras revelar en un filing a la SEC (8-K) una intrusion en la que un atacante copio codigo de dos modelos de IA Gemini en un entorno de pruebas (Google dice que no hubo acceso a datos de clientes, usuarios ni de entrenamiento). La CRIPTO siguio floja: Bitcoin ~$48,178 (-1%); Coinbase cayo >2% por la tarde despues de que un juez frenara las aprobaciones de la CFTC para los 'stock perpetuals' (tambien golpeo a Robinhood). SpaceX subio >2% tras un filing a la FCC para una red lunar de 605 satelites. Uber -3.29% ($58.86). Los rendimientos del Tesoro subieron (10 anos 5.06%, maximo desde principios de dic) y el mercado descuenta ~82-85% de probabilidad de subida de tasas de la Fed en enero. Volumenes ligeros por la semana de fiestas.",
+ "updated": "30-dic",
+ "note": "Miercoles 30-dic: TERCERA sesion consecutiva de baja; Wall Street cerro en rojo tras unas actas de la Fed de diciembre que mostraron a casi todos los funcionarios esperando mas subidas graduales de tasas (el dot plot apunta a 2-3 alzas en 2027), reavivando el temor a tasas altas. S&P 500 -0.84% (7,331.17), Dow -0.98% (49,961.35), Nasdaq -0.83% (24,729.82), Russell 2000 -1.63%; el VIX salto +8.6% (a 16.89). Las megacaps volvieron a liderar la baja (NVDA y META ~-2% intradia) y la memoria siguio floja (Micron >-1%). SPACEX cayo mas de 3% tras informar el NYT que Anthropic corto el acceso a empleados de SpaceX que usaban sus modelos para entrenar el chatbot Grok (de xAI). En sentido contrario, la ciberseguridad subio (Palo Alto >+3%, CrowdStrike ~+4%) y Snap ~+2% por un acuerdo de hasta $500M sobre seguridad infantil. SK Hynix (+<1%) anuncio ~$7,000M en compras de equipos de litografia EUV (proveedor clave: ASML). El 10 anos del Tesoro ronda 5.06-5.08% (maximo de ~4 semanas); Bitcoin ~$48,194 (+0.6%); el Brent cayo ~2% (~$85). Volumenes ligeros por la semana de fiestas.",
  "tickers": {
   "NVDA": {
    "trend": "Montana rusa con el 'AI trade' y el overhang regulatorio: Trump DEJO que la ley que restringe la exportacion de chips de IA a China se convirtiera en ley SIN firmarla (28-dic); prohibe los chips Blackwell a China, en vigor el 1-ene. Siguen pesquisas (SEC) y el reporte -sin confirmar- del NYT de que SpaceX compraria ~$250,000M en chips de NVIDIA en 2027. Aun pierde fuerte en el ano (~-34% YTD).",
    "peak": "23-nov: ~+31.5% (~$165) por la reincorporacion de Jensen Huang como CEO",
    "news": [
+    {
+     "t": "Miercoles 30-dic: CAE ~2% (intradia) en la tercera sesion de baja; las actas de la Fed de diciembre mostraron a casi todos los funcionarios esperando mas subidas de tasas (dot plot: 2-3 alzas en 2027), avivando la aversion al riesgo en tecnologia; sigue el overhang de la ley de chips a China (en vigor el 1-ene).",
+     "s": "Yahoo Finance",
+     "d": "30-dic",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
     {
      "t": "Martes 29-dic: CAE ~1.23% (al cierre) en la segunda sesion de baja de los chips, con la memoria liderando las perdidas; de fondo sigue la ley de restriccion de exportacion de chips de IA a China que entra en vigor el 1-ene.",
      "s": "Yahoo Finance / StockTitan",
@@ -17,12 +23,6 @@
      "s": "Premarket Daily / Yahoo Finance",
      "d": "28-dic",
      "u": "https://premarketdaily.com/2026/12/28/nvidia-slips-2-5-before-the-bell-as-trump-lets-china-chip-bill-become-law/"
-    },
-    {
-     "t": "Jueves 24-dic (sesion acortada de Nochebuena): REBOTA ~+0.7% (a ~$141.83), liderando entre los chips. Un reporte del NYT indica que SpaceX podria comprar ~$250,000M en chips de IA de NVIDIA en 2027 (ni NVDA ni SpaceX lo confirmaron). La ganancia se modero tras decir Trump que SI firmara la ley que restringe la exportacion de chips de IA avanzada a China.",
-     "s": "The Motley Fool / StockTitan",
-     "d": "24-dic",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/"
     }
    ]
   },
@@ -55,6 +55,12 @@
    "peak": "Dias de earnings y noticias de China",
    "news": [
     {
+     "t": "Miercoles 30-dic: lectura cruzada positiva: SK Hynix subio <1% tras anunciar ~$7,000M en compras de equipos de litografia EUV (proveedor clave: ASML), senal de demanda sostenida de EUV para HBM/DRAM de IA.",
+     "s": "Yahoo Finance",
+     "d": "30-dic",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
      "t": "Lunes 28-dic: REBOTA ~2.7% (a ~$1,380.93), a contracorriente del selloff de chips, descrito como un rebote desde niveles de sobreventa.",
      "s": "Everhint",
      "d": "28-dic",
@@ -65,12 +71,6 @@
      "s": "The Company Chronicle",
      "d": "23-dic",
      "u": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
-    },
-    {
-     "t": "Martes 22-dic: cotiza a la baja con el equipo de semiconductores; el proyecto aprobado en la Camara tambien endurece los controles sobre equipo de fabricacion de chips (golpea a los fabricantes de herramientas del sector).",
-     "s": "24-7 Wall St.",
-     "d": "22-dic",
-     "u": "https://247wallst.com/investing/2026/12/22/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-12/"
     }
    ]
   },
@@ -175,6 +175,12 @@
    "peak": "18-dic: ~-8% (sell the news tras Q1 record); 17-dic Q1 FY2027 record pero -5/6% en el after-hours; 16-dic ~+8% por el acuerdo con Apple",
    "news": [
     {
+     "t": "Miercoles 30-dic: CAE >1% (intradia) con el complejo de memoria aun debil, en una sesion de aversion al riesgo por las actas de la Fed (dot plot: 2-3 alzas de tasas en 2027); sigue el temor de pico del ciclo de memoria.",
+     "s": "Yahoo Finance",
+     "d": "30-dic",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
      "t": "Martes 29-dic: SE DESPLOMA ~4.7% (al cierre), la peor del complejo de chips, por el temor competitivo tras retirar el Pentagono a CXMT (fabricante chino de memoria) de su lista de empresas ligadas al Ejercito chino (arrastro tambien a SK Hynix, -3%).",
      "s": "Yahoo Finance / StockTitan",
      "d": "29-dic",
@@ -185,12 +191,6 @@
      "s": "Everhint / Yahoo Finance",
      "d": "28-dic",
      "u": "https://www.everhint.com/stock-market-news-december-28-2026-morning-update-last-12-hours-pacific-time/"
-    },
-    {
-     "t": "Miercoles 23-dic: cede ~0.5% (a ~$769.55), rezagada frente al rebote de chips; el complejo de memoria sigue digiriendo la reaccion 'sell the news' a su Q1 FY2027 record de la semana pasada.",
-     "s": "The Company Chronicle",
-     "d": "23-dic",
-     "u": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
     }
    ]
   },
@@ -329,6 +329,12 @@
    "peak": "Fichajes de IA y guia de capex",
    "news": [
     {
+     "t": "Miercoles 30-dic: CAE ~2% con las megacaps en la tercera sesion de baja, presionada por las actas de la Fed (dot plot: 2-3 subidas de tasas en 2027) y el salto del VIX (+8.6% a 16.89).",
+     "s": "Yahoo Finance",
+     "d": "30-dic",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
      "t": "Jueves 24-dic: sube ~+0.9% (a ~$736.89) con las megacaps en la sesion verde acortada de Nochebuena.",
      "s": "The Motley Fool",
      "d": "24-dic",
@@ -339,12 +345,6 @@
      "s": "The Company Chronicle",
      "d": "23-dic",
      "u": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
-    },
-    {
-     "t": "Sube ~+4.3% con las megacaps tecnologicas en la fuerte sesion de rebote.",
-     "s": "The Motley Fool",
-     "d": "17-dic",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/"
     }
    ]
   },
@@ -353,10 +353,10 @@
    "peak": "16-dic: ~+14.8% (~$47.3)",
    "news": [
     {
-     "t": "Lunes 28-dic: CAE ~5%, de las mas debiles del tablero, por la debilidad de las acciones de infraestructura de IA/'neoclouds' (no por ventas a China) al reabrir el mercado.",
-     "s": "Premarket Daily",
+     "t": "Lunes 28-dic: CAE ~5.6% (premarket) tras informar el Financial Times que los resultados del 4T de OpenAI quedaron por debajo de sus metas internas (ingresos desacelerando, cash burn ~$13,500M en el trimestre); CoreWeave es uno de los proveedores de nube de OpenAI (Nebius -5.1%, Oracle -3.6%).",
+     "s": "Stocktwits / Financial Times",
      "d": "28-dic",
-     "u": "https://premarketdaily.com/2026/12/28/nvidia-slips-2-5-before-the-bell-as-trump-lets-china-chip-bill-become-law/"
+     "u": "https://stocktwits.com/news-articles/markets/equity/crwv-nbis-orcl-open-ai-suppliers-plunge-premarket-as-ai-lab-reportedly-misses-internal-q4-target/cNdMinYRa91"
     },
     {
      "t": "Miercoles 23-dic: SE DISPARA ~7.4% (a ~$56.15), el mayor avance del tablero hoy, con el fuerte rebote de los nombres de infraestructura de IA/'neoclouds' en la sesion de riesgo-ON.",
@@ -401,6 +401,12 @@
    "peak": "Pruebas de Starship y noticias de Starlink",
    "news": [
     {
+     "t": "Miercoles 30-dic: CAE mas de 3% (intradia) tras informar el NYT que Anthropic corto el acceso a empleados de SpaceX que usaban sus modelos para entrenar el chatbot Grok (de xAI).",
+     "s": "Yahoo Finance / NYT",
+     "d": "30-dic",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
      "t": "Martes 29-dic: SUBE >2%, a contracorriente del mercado, tras un filing a la FCC para una red lunar de 605 satelites. Sigue de fondo el reporte -sin confirmar- del NYT de que compraria ~$250,000M en chips de IA de NVIDIA en 2027.",
      "s": "Yahoo Finance",
      "d": "29-dic",
@@ -411,12 +417,6 @@
      "s": "The Motley Fool",
      "d": "24-dic",
      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/"
-    },
-    {
-     "t": "Miercoles 23-dic: sube ~3.4% (a ~$155.45) en la sesion de rebote; en opciones corrio fuerte volumen (calls ~1.55x su promedio) sin cruzar el umbral de 2x.",
-     "s": "The Company Chronicle / IBKR",
-     "d": "23-dic",
-     "u": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
     }
    ]
   },

@@ -1,13 +1,13 @@
 {
- "updated": "29-dic",
+ "updated": "30-dic",
  "source": "IBKR opciones + social + analistas",
- "note": "Martes 29-dic: barrido de opciones IBKR sobre 40 emisoras (Samsung sin opciones; umbral: volumen de calls o puts hoy >2x su promedio, o IV anual/HV anual >1.3) en una jornada tranquila de semana de fiestas. NINGUNA emisora cruzo el umbral por VOLUMEN: el volumen de opciones corrio por debajo de su promedio en casi todas (~0.2-0.7x), incluso en Micron pese a su caida de ~4.7% (calls ~0.62x, puts ~0.65x: fue una venta por noticia, no un posicionamiento inusual en opciones). UNICA senal del dia: NOW (ServiceNow) por un salto de VOLATILIDAD (IV anual 63% vs HV anual 48%, ratio ~1.32 >1.3). Mayores acercamientos por volumen: WYFI calls ~1.05x y SPCX calls ~0.96x. Social: sin un surge de chatter retail claramente disparado y verificable sobre una emisora del tablero (las historias del dia -Micron/CXMT, la intrusion en Gemini de Alphabet, el fallo de la CFTC sobre 'stock perpetuals' en COIN- fueron reaccion a noticias, no meme/retail). Analistas: sin cambios de rating o PT sell-side frescos y verificados en ~48h sobre las emisoras del tablero.",
+ "note": "Miercoles 30-dic: barrido de opciones IBKR sobre 40 emisoras (Samsung sin opciones; umbral: volumen de calls o puts hoy >2x su promedio, o IV anual/HV anual >1.3) en otra jornada tranquila de semana de fiestas. NINGUNA emisora cruzo el umbral por VOLUMEN: el volumen de opciones corrio por debajo de su promedio en casi todas (~0.3-0.8x de su promedio de calls/puts). UNICA senal del dia: NOW (ServiceNow), de nuevo, por un salto de VOLATILIDAD implicita (IV anual ~68% vs HV anual ~47%, ratio ~1.44 >1.3; ayer ~1.32). Mayores acercamientos por volumen de puts: UBER ~1.45x, PLTR ~1.40x, MU ~1.30x e INTC ~1.28x, todos sin cruzar el 2x. NEE rozo el umbral de volatilidad (IV/HV ~1.26). Social: sin un surge de chatter retail claramente disparado y verificable sobre una emisora del tablero (las historias del dia -actas de la Fed, SpaceX/Anthropic-Grok, debilidad de memoria y cripto- fueron reaccion a noticias, no meme/retail). Analistas: sin cambios de rating o PT sell-side frescos y verificados dentro de ~48h sobre las emisoras del tablero (el ultimo barrido verificado -SPCX a Buy por Erste, COIN a Market Perform con PT $104 por KBW- es del 24-dic, fuera de la ventana de 48h).",
  "tickers": {
   "NOW": [
    {
     "type": "Opciones",
-    "t": "IV anual 63% vs HV anual 48% (ratio ~1.32) -- salto de volatilidad implicita, unica senal del tablero hoy (posible evento proximo; reporta resultados a fines de enero)",
-    "d": "29-dic"
+    "t": "IV anual ~68% vs HV anual ~47% (ratio ~1.44) -- salto de volatilidad implicita, unica senal del tablero hoy (segundo dia consecutivo, ayer ~1.32); posible evento proximo (reporta resultados a fines de enero)",
+    "d": "30-dic"
    }
   ]
  }
