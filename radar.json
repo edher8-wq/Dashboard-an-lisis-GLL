@@ -4,10 +4,40 @@
  "tickers": {
   "GOOGL": [
    {
-    "type": "8-K",
-    "t": "8-K: 1.05",
+    "type": "Form 4",
+    "t": "Form 4",
     "d": "29-dic",
-    "u": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/0001652044-26-000091-index.htm"
+    "u": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526513823/0001193125-26-513823-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "29-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526513822/0001193125-26-513822-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "29-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526513821/0001193125-26-513821-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "29-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526513820/0001193125-26-513820-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "29-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526513819/0001193125-26-513819-index.htm"
+   },
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "29-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526513818/0001193125-26-513818-index.htm"
    }
   ],
   "NVDA": [
