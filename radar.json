@@ -1,5 +1,5 @@
 {
- "updated": "30-dic",
+ "updated": "31-dic",
  "source": "SEC EDGAR",
  "tickers": {
   "GOOGL": [
@@ -38,6 +38,14 @@
     "t": "Form 4",
     "d": "29-dic",
     "u": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526513818/0001193125-26-513818-index.htm"
+   }
+  ],
+  "META": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "30-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/0000950103-26-020033-index.htm"
    }
   ],
   "NVDA": [
@@ -96,6 +104,14 @@
     "t": "Form 4",
     "d": "28-dic",
     "u": "https://www.sec.gov/Archives/edgar/data/18230/000110465926140909/0001104659-26-140909-index.htm"
+   }
+  ],
+  "OKLO": [
+   {
+    "type": "Form 4",
+    "t": "Form 4",
+    "d": "30-dic",
+    "u": "https://www.sec.gov/Archives/edgar/data/1849056/000185562326000027/0001855623-26-000027-index.htm"
    }
   ],
   "SLS": [
