@@ -1,11 +1,17 @@
 {
- "updated": "30-dic",
- "note": "Miercoles 30-dic: TERCERA sesion consecutiva de baja; Wall Street cerro en rojo tras unas actas de la Fed de diciembre que mostraron a casi todos los funcionarios esperando mas subidas graduales de tasas (el dot plot apunta a 2-3 alzas en 2027), reavivando el temor a tasas altas. S&P 500 -0.84% (7,331.17), Dow -0.98% (49,961.35), Nasdaq -0.83% (24,729.82), Russell 2000 -1.63%; el VIX salto +8.6% (a 16.89). Las megacaps volvieron a liderar la baja (NVDA y META ~-2% intradia) y la memoria siguio floja (Micron >-1%). SPACEX cayo mas de 3% tras informar el NYT que Anthropic corto el acceso a empleados de SpaceX que usaban sus modelos para entrenar el chatbot Grok (de xAI). En sentido contrario, la ciberseguridad subio (Palo Alto >+3%, CrowdStrike ~+4%) y Snap ~+2% por un acuerdo de hasta $500M sobre seguridad infantil. SK Hynix (+<1%) anuncio ~$7,000M en compras de equipos de litografia EUV (proveedor clave: ASML). El 10 anos del Tesoro ronda 5.06-5.08% (maximo de ~4 semanas); Bitcoin ~$48,194 (+0.6%); el Brent cayo ~2% (~$85). Volumenes ligeros por la semana de fiestas.",
+ "updated": "31-dic",
+ "note": "Jueves 31-dic (ultima sesion de 2026): Wall Street cerro en rojo por CUARTA sesion, despidiendo su peor ano desde 2022 aunque con ganancia anual positiva (S&P 500 ~+6.1% en 2026, cuarto mes seguido de caida). S&P 500 -0.90% (7,265.61), Dow -0.88% (~49,521), Nasdaq -0.96% (~24,493), Russell 2000 ~-1.6%; el VIX salto ~+14% (intradia ~19.3). Tres golpes a la vez: el PETROLEO se disparo ~6-7% (Brent $90.33, +7.13%; WTI $80.87, +5.91%) por temor a nuevos ataques de EEUU a Iran -el ejercito irani reporto 7 barcos danados por minas cerca del Estrecho de Ormuz-; Trump anuncio un ARANCEL del 15% al cobre refinado desde el 1-ene (sube a 30% en 2028), disparando a las mineras de cobre (Freeport-McMoRan +12.5%); y el rendimiento del Tesoro a 10 anos subio a ~5.21% (desde 5.06%), su nivel de cierre de ano mas alto desde 1999. Los chips volvieron a pesar (NVDA -1.3%, AMD -1.4%, Micron -2.6%), con la ley que prohibe los chips Blackwell a China entrando en vigor el 1-ene. En el balance del ano, NVIDIA perdio el trono de empresa mas valiosa de EEUU (termino 4a, ~$1.2 billones mas liviana) y la memoria (MU/SanDisk) fue la gran ganadora (~+140% de media). Bitcoin ~$49,000 (+1%); oro +1.5% (~$3,586). Volumen fino por la semana de fiestas.",
  "tickers": {
   "NVDA": {
    "trend": "Montana rusa con el 'AI trade' y el overhang regulatorio: Trump DEJO que la ley que restringe la exportacion de chips de IA a China se convirtiera en ley SIN firmarla (28-dic); prohibe los chips Blackwell a China, en vigor el 1-ene. Siguen pesquisas (SEC) y el reporte -sin confirmar- del NYT de que SpaceX compraria ~$250,000M en chips de NVIDIA en 2027. Aun pierde fuerte en el ano (~-34% YTD).",
    "peak": "23-nov: ~+31.5% (~$165) por la reincorporacion de Jensen Huang como CEO",
    "news": [
+    {
+     "t": "Jueves 31-dic (ultima sesion del ano): CAE ~1.33% (a ~$134.85), de nuevo entre los lastres del mercado con el complejo de chips, en una jornada golpeada por el salto del petroleo (~+6%), el arancel al cobre y el alza de rendimientos (10 anos ~5.21%). La ley que prohibe los chips Blackwell a China entra en vigor manana 1-ene; en el balance de 2026 perdio el trono de empresa mas valiosa de EEUU (termino 4a, ~$1.2 billones mas liviana).",
+     "s": "StockTitan / Yahoo Finance",
+     "d": "31-dic",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    },
     {
      "t": "Miercoles 30-dic: CAE ~2% (intradia) en la tercera sesion de baja; las actas de la Fed de diciembre mostraron a casi todos los funcionarios esperando mas subidas de tasas (dot plot: 2-3 alzas en 2027), avivando la aversion al riesgo en tecnologia; sigue el overhang de la ley de chips a China (en vigor el 1-ene).",
      "s": "Yahoo Finance",
@@ -17,12 +23,6 @@
      "s": "Yahoo Finance / StockTitan",
      "d": "29-dic",
      "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
-    },
-    {
-     "t": "Lunes 28-dic: CAE ~2.2-2.5% (a ~$138), liderando a la baja el complejo de chips al reabrir el mercado. Trump DEJO que la ley que restringe la exportacion de chips de IA avanzada a China se convirtiera en ley SIN firmarla; prohibe la venta de chips Blackwell a China y entra en vigor el 1-ene. Su guia de ~$130,000M ya asume CERO ingresos de computo para data centers en China (~9.5% de ingresos del 3T venian de China/Hong Kong).",
-     "s": "Premarket Daily / Yahoo Finance",
-     "d": "28-dic",
-     "u": "https://premarketdaily.com/2026/12/28/nvidia-slips-2-5-before-the-bell-as-trump-lets-china-chip-bill-become-law/"
     }
    ]
   },
@@ -79,6 +79,12 @@
    "peak": "20-nov: -13.26% (segundo dia, ~-20% en dos dias) por el reporte corto de Hunterbrook",
    "news": [
     {
+     "t": "Jueves 31-dic: CAE ~1.41% con el complejo de semiconductores en la ultima sesion del ano, presionada por el alza de rendimientos y el lastre de la ley de exportacion de chips de IA a China (en vigor el 1-ene).",
+     "s": "StockTitan",
+     "d": "31-dic",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    },
+    {
      "t": "Martes 29-dic: baja ~1% con el complejo de semiconductores en la segunda sesion de retroceso de big tech; sigue el lastre de la ley de exportacion de chips de IA a China.",
      "s": "Yahoo Finance",
      "d": "29-dic",
@@ -89,12 +95,6 @@
      "s": "Everhint",
      "d": "28-dic",
      "u": "https://www.everhint.com/stock-market-news-december-28-2026-morning-update-last-12-hours-pacific-time/"
-    },
-    {
-     "t": "Jueves 24-dic: CAE ~-1.3% (a ~$481.10), rezagada mientras el SOX bajo -0.90% por la ley de exportacion de chips de IA a China que Trump dijo que firmara. (El 22-dic Mizuho habia subido su precio objetivo a $620 desde $610, manteniendo Outperform.)",
-     "s": "StockTitan / Stocktwits",
-     "d": "24-dic",
-     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
     }
    ]
   },
@@ -175,6 +175,12 @@
    "peak": "18-dic: ~-8% (sell the news tras Q1 record); 17-dic Q1 FY2027 record pero -5/6% en el after-hours; 16-dic ~+8% por el acuerdo con Apple",
    "news": [
     {
+     "t": "Jueves 31-dic: CAE ~2.61% (al cierre), de las mas debiles del complejo de chips/memoria en la ultima sesion del ano, en una jornada de aversion al riesgo por el salto del petroleo y el alza de rendimientos. Aun asi, la memoria (MU/SanDisk) fue la gran ganadora de 2026 (~+140% de media).",
+     "s": "StockTitan",
+     "d": "31-dic",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    },
+    {
      "t": "Miercoles 30-dic: CAE >1% (intradia) con el complejo de memoria aun debil, en una sesion de aversion al riesgo por las actas de la Fed (dot plot: 2-3 alzas de tasas en 2027); sigue el temor de pico del ciclo de memoria.",
      "s": "Yahoo Finance",
      "d": "30-dic",
@@ -185,12 +191,6 @@
      "s": "Yahoo Finance / StockTitan",
      "d": "29-dic",
      "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
-    },
-    {
-     "t": "Lunes 28-dic: CAE ~3.3% (a ~$734.92) por los nuevos controles de exportacion de chips a China Y porque el Pentagono retiro a CXMT (fabricante chino de memoria) de su lista de empresas ligadas al Ejercito chino, reavivando el temor competitivo.",
-     "s": "Everhint / Yahoo Finance",
-     "d": "28-dic",
-     "u": "https://www.everhint.com/stock-market-news-december-28-2026-morning-update-last-12-hours-pacific-time/"
     }
    ]
   },
@@ -257,6 +257,12 @@
    "peak": "Resultados 28-oct (AMC): Azure +48%",
    "news": [
     {
+     "t": "Jueves 31-dic: CAE ~1.1% (a ~$457.31) con las megacaps en la cuarta sesion de baja del mercado, en una jornada de aversion al riesgo (petroleo +6%, 10 anos ~5.21%).",
+     "s": "Yahoo Finance",
+     "d": "31-dic",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    },
+    {
      "t": "Jueves 24-dic: sube ~+1.4% (a ~$466.63), de las megacaps mas firmes en el rally de Nochebuena.",
      "s": "The Motley Fool",
      "d": "24-dic",
@@ -267,12 +273,6 @@
      "s": "The Company Chronicle",
      "d": "23-dic",
      "u": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
-    },
-    {
-     "t": "Martes 22-dic: practicamente plana (~+0.03%, a ~$458.91), resistiendo mejor que el complejo de chips en la jornada de aversion al riesgo.",
-     "s": "The Motley Fool",
-     "d": "22-dic",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/"
     }
    ]
   },
@@ -280,6 +280,12 @@
    "trend": "'Gemini 3', buscador con IA y TPU de Google; overhang nuevo (29-dic) por una intrusion -revelada en un 8-K- en la que se copio codigo de dos modelos Gemini en un entorno de pruebas. De fondo: Berkshire revelo posicion (~$4.3B) en su 13F y el debate de gasto en IA.",
    "peak": "30-nov: +7.35% (uno de los grandes ganadores) por mejoras de buscador con IA",
    "news": [
+    {
+     "t": "Jueves 31-dic: cede ~0.3% (intradia, a ~$277.68), resistiendo mejor que el resto de megacaps en la ultima sesion del ano.",
+     "s": "Yahoo Finance",
+     "d": "31-dic",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    },
     {
      "t": "Martes 29-dic: CAE ~1.59% tras revelar en un filing a la SEC (8-K) una intrusion en la que un atacante copio codigo de DOS modelos de IA Gemini en un entorno de pruebas; Google afirma que no vio indicios de acceso a datos de clientes, usuarios ni de entrenamiento.",
      "s": "Yahoo Finance / StockTitan",
@@ -291,12 +297,6 @@
      "s": "Everhint",
      "d": "28-dic",
      "u": "https://www.everhint.com/stock-market-news-december-28-2026-morning-update-last-12-hours-pacific-time/"
-    },
-    {
-     "t": "Jueves 24-dic (sesion acortada): avanza ~+1.3% (a ~$289.20) con las megacaps en el rally de Papa Noel.",
-     "s": "The Motley Fool",
-     "d": "24-dic",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/"
     }
    ]
   },
@@ -304,6 +304,12 @@
    "trend": "'OpenAI $38B AWS deal', 'AWS +39%', 'Trainium', capex ~$220B; el 27-nov rebota +4% con el consumo discrecional y datos de Black Friday.",
    "peak": "2-nov: maximo historico por el acuerdo con OpenAI",
    "news": [
+    {
+     "t": "Jueves 31-dic: cede ~0.7% (intradia, a ~$270.02) con las megacaps en la sesion de aversion al riesgo de cierre de ano.",
+     "s": "Yahoo Finance",
+     "d": "31-dic",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    },
     {
      "t": "Jueves 24-dic: sube ~+0.4% (a ~$274.21) en la sesion acortada de Nochebuena.",
      "s": "The Motley Fool",
@@ -315,12 +321,6 @@
      "s": "The Company Chronicle",
      "d": "23-dic",
      "u": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
-    },
-    {
-     "t": "Avanza ~+3.4% con el rebote de big tech en la sesion alcista.",
-     "s": "The Motley Fool",
-     "d": "17-dic",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/"
     }
    ]
   },
@@ -328,6 +328,12 @@
    "trend": "'Meta superintelligence', NVIDIA $3B + AMD $1B en su oferta, capex al alza, debate ROI",
    "peak": "Fichajes de IA y guia de capex",
    "news": [
+    {
+     "t": "Jueves 31-dic: cede ~0.3% (intradia, a ~$703.13) con las megacaps en la cuarta sesion de baja del mercado.",
+     "s": "Yahoo Finance",
+     "d": "31-dic",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    },
     {
      "t": "Miercoles 30-dic: CAE ~2% con las megacaps en la tercera sesion de baja, presionada por las actas de la Fed (dot plot: 2-3 subidas de tasas en 2027) y el salto del VIX (+8.6% a 16.89).",
      "s": "Yahoo Finance",
@@ -339,12 +345,6 @@
      "s": "The Motley Fool",
      "d": "24-dic",
      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/"
-    },
-    {
-     "t": "Miercoles 23-dic: cede ~0.3% (a ~$730), rezagada entre las megacaps en una sesion liderada por chips.",
-     "s": "The Company Chronicle",
-     "d": "23-dic",
-     "u": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
     }
    ]
   },
@@ -401,6 +401,12 @@
    "peak": "Pruebas de Starship y noticias de Starlink",
    "news": [
     {
+     "t": "Jueves 31-dic: SUBE ~0.9% (a ~$152.34), a contracorriente del mercado en rojo; sigue de fondo el reporte -sin confirmar- del NYT de que compraria ~$250,000M en chips de IA de NVIDIA en 2027.",
+     "s": "Yahoo Finance",
+     "d": "31-dic",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    },
+    {
      "t": "Miercoles 30-dic: CAE mas de 3% (intradia) tras informar el NYT que Anthropic corto el acceso a empleados de SpaceX que usaban sus modelos para entrenar el chatbot Grok (de xAI).",
      "s": "Yahoo Finance / NYT",
      "d": "30-dic",
@@ -411,12 +417,6 @@
      "s": "Yahoo Finance",
      "d": "29-dic",
      "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
-    },
-    {
-     "t": "Jueves 24-dic: practicamente plana (~+0.2%, a ~$155.15). Un reporte del NYT indica que SpaceX podria gastar ~$250,000M comprando chips de IA de NVIDIA en 2027 (sin confirmar por ninguna de las dos partes).",
-     "s": "The Motley Fool",
-     "d": "24-dic",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/"
     }
    ]
   },
@@ -448,6 +448,12 @@
    "peak": "Resultados 3T (2-nov AMC): beat & raise con reaccion negativa",
    "news": [
     {
+     "t": "Miercoles 30-dic: marco un maximo historico y acumulaba ~+24% en el mes, de las grandes ganadoras del tablero en diciembre pese a la debilidad general del mercado.",
+     "s": "Yahoo Finance",
+     "d": "30-dic",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    },
+    {
      "t": "Miercoles 23-dic: sube ~1% (a ~$207.70) con el software en la sesion de rebote.",
      "s": "The Company Chronicle",
      "d": "23-dic",
@@ -458,12 +464,6 @@
      "s": "The Motley Fool",
      "d": "17-dic",
      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/"
-    },
-    {
-     "t": "Sube ~+2.8% (a ~$183) con el rebote del mercado; de las pocas del tablero en verde en el ano (~+3% YTD).",
-     "s": "The Motley Fool",
-     "d": "16-dic",
-     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
     }
    ]
   },
@@ -568,6 +568,12 @@
    "peak": "2-dic: rebote con el BTC a $61,000; 3-dic: recaida con el BTC a ~$54,300",
    "news": [
     {
+     "t": "Jueves 31-dic: sube >1% con las cripto-acciones al estabilizarse el Bitcoin (~$49,000, +1%) en la ultima sesion del ano.",
+     "s": "Yahoo Finance",
+     "d": "31-dic",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    },
+    {
      "t": "Martes 29-dic: CAE >2% (por la tarde) despues de que un juez frenara las aprobaciones de la CFTC para los 'stock perpetuals' (tambien golpeo a Robinhood); de fondo el Bitcoin sigue flojo (~$48,178, -1%).",
      "s": "Yahoo Finance",
      "d": "29-dic",
@@ -578,12 +584,6 @@
      "s": "Everhint",
      "d": "28-dic",
      "u": "https://www.everhint.com/stock-market-news-december-28-2026-morning-update-last-12-hours-pacific-time/"
-    },
-    {
-     "t": "Jueves 24-dic: sube ~+3.5% (intradia) con las cripto-acciones al rebotar el Bitcoin ~+4% (a ~$49,000).",
-     "s": "StockTitan",
-     "d": "24-dic",
-     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
     }
    ]
   },
@@ -591,6 +591,12 @@
    "trend": "'Saylor', 'mNAV premium': montana rusa con el BTC; el 7-dic Strategy rebota ~+7% con el BTC (~$47,819) al desinflarse el susto de cifrado (Anthropic). Salio del indice MSCI el 2-dic.",
    "peak": "2-dic: rebote con el BTC ~$61,000 y salida del MSCI; 3-dic: recaida con el BTC a ~$54,300",
    "news": [
+    {
+     "t": "Jueves 31-dic: sube ~2.69% (al cierre), de las ganadoras del dia, con el rebote del Bitcoin (~$49,000). Segun un 8-K (28-dic), mantiene 855,000 bitcoin al 27-dic y no compro ni vendio BTC entre el 21 y el 27-dic.",
+     "s": "StockTitan",
+     "d": "31-dic",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    },
     {
      "t": "Martes 29-dic: cotiza presionada con el Bitcoin de nuevo a la baja (~$48,178, -1%); su apuesta apalancada al BTC la mantiene atada a la cripto en la recta final de un 2026 muy negativo para el sector.",
      "s": "Yahoo Finance",
@@ -602,12 +608,6 @@
      "s": "Everhint",
      "d": "28-dic",
      "u": "https://www.everhint.com/stock-market-news-december-28-2026-morning-update-last-12-hours-pacific-time/"
-    },
-    {
-     "t": "Jueves 24-dic: sube con fuerza (~+5% intradia) con el rebote del Bitcoin (~+4% a ~$49,000); su apuesta apalancada al BTC amplifica el movimiento.",
-     "s": "StockTitan",
-     "d": "24-dic",
-     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
     }
    ]
   },
