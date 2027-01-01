@@ -1,13 +1,20 @@
 {
- "updated": "31-dic",
+ "updated": "01-ene",
  "source": "IBKR opciones + social + analistas",
- "note": "Jueves 31-dic (ultima sesion de 2026): barrido de opciones IBKR sobre 40 emisoras (Samsung sin opciones; umbral: volumen de calls o puts hoy >2x su promedio, o IV anual/HV anual >1.3) en una sesion de fiestas con volumen fino. Por VOLUMEN, NINGUNA emisora cruzo el umbral: el volumen de opciones corrio claramente por debajo de su promedio en casi todo el tablero (~0.4-0.9x de calls/puts). UNICA senal del dia (tercer dia consecutivo): NOW (ServiceNow), por un salto de VOLATILIDAD implicita (IV anual ~69% vs HV anual ~47%, ratio ~1.47 >1.3; 30-dic ~1.44, 29-dic ~1.32). Mayores acercamientos sin cruzar: NEE (volumen de calls ~1.39x su promedio e IV/HV ~1.29, al borde del umbral), PLTR (puts ~1.45x), FSLR (puts ~1.33x), HD (puts ~1.23x) y MU (puts ~1.02x). Social: sin un surge de chatter retail claramente disparado y verificable sobre una emisora del tablero (las historias del dia -petroleo/Iran, arancel al cobre, alza de rendimientos- fueron macro, no meme/retail; las ganadoras del dia -mineras de cobre como Freeport- no estan en el tablero). Analistas: sin cambios de rating o PT sell-side frescos y verificados dentro de ~48h sobre las emisoras del tablero.",
+ "note": "Jueves 01-ene (Ano Nuevo, mercado CERRADO): barrido de opciones IBKR sobre 40 emisoras (Samsung sin opciones). Al ser feriado NO hubo sesion, por lo que el volumen de opciones de HOY es 0 en todo el tablero y el umbral de volumen (calls o puts >2x su promedio) NO es evaluable hoy. Solo aplica el umbral de VOLATILIDAD (IV anual / HV anual >1.3), con IV y HV arrastradas del cierre del 31-dic. Cruzan el umbral DOS emisoras: NOW (ServiceNow, IV ~69% vs HV ~46%, ratio ~1.50; ya venia senalando desde fines de dic) y NEE (NextEra, IV ~23% vs HV ~17%, ratio ~1.33; el 31-dic rondaba el borde ~1.29 y ahora cruza). Mayores acercamientos sin cruzar: MSFT (~1.18), HD (~1.13), META (~1.09), UBER (~1.01). Social: sin surge de chatter retail claramente disparado y verificable sobre una emisora del tablero en el feriado (las historias vivas -petroleo/Iran, arancel al cobre, prohibicion de chips Blackwell a China en vigor hoy- son macro, no meme/retail). Analistas: sin cambios de rating o PT sell-side frescos y verificados dentro de ~48h sobre el tablero (semana de fiestas/fin de ano).",
  "tickers": {
   "NOW": [
    {
     "type": "Opciones",
-    "t": "IV anual ~69% vs HV anual ~47% (ratio ~1.47) -- salto de volatilidad implicita, unica senal del tablero hoy (tercer dia consecutivo: 30-dic ~1.44, 29-dic ~1.32); posible evento proximo (reporta resultados a fines de enero)",
-    "d": "31-dic"
+    "t": "IV anual ~69% vs HV anual ~46% (ratio ~1.50) -- salto de volatilidad implicita sostenido (senal recurrente desde fines de dic); posible evento proximo (reporta resultados a fines de enero). Volumen no evaluable hoy por feriado.",
+    "d": "01-ene"
+   }
+  ],
+  "NEE": [
+   {
+    "type": "Opciones",
+    "t": "IV anual ~23% vs HV anual ~17% (ratio ~1.33) -- cruza el umbral de volatilidad (>1.3) tras rondar el borde el 31-dic (~1.29); salto de IV relativo a una HV baja. Volumen no evaluable hoy por feriado.",
+    "d": "01-ene"
    }
   ]
  }
